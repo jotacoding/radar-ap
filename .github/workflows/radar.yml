@@ -34,22 +34,26 @@ jobs:
           pip install -r requirements.txt
           python -m playwright install --with-deps chromium
 
+      # Os números de WhatsApp cadastrados pelo site ficam em segredos WHATSAPP_*;
+      # SECRETS_JSON entrega todos eles ao radar sem precisar listar um por um aqui.
       - name: Teste do WhatsApp
-        if: ${{ inputs.teste_whatsapp }}
+        if: ${{ format('{0}', inputs.teste_whatsapp) == 'true' }}
         env:
+          SECRETS_JSON: ${{ toJSON(secrets) }}
           CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
         run: python radar.py --teste-whatsapp
 
       - name: Rodar o radar
-        if: ${{ !inputs.teste_whatsapp }}
+        if: ${{ format('{0}', inputs.teste_whatsapp) != 'true' }}
         env:
+          SECRETS_JSON: ${{ toJSON(secrets) }}
           CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
         run: python radar.py
 
       - name: Salvar resultados
-        if: ${{ !inputs.teste_whatsapp }}
+        if: ${{ format('{0}', inputs.teste_whatsapp) != 'true' }}
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"

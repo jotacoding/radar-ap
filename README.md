@@ -54,8 +54,17 @@ Pronto: ele roda sozinho a cada 15 minutos, mesmo com seu computador desligado.
 
 ---
 
+## O site
+- Fotos passam direto na miniatura (deslize no celular, setas no computador).
+- No computador, parar o mouse sobre um anúncio mostra custos, observações e características.
+- Filtros (total, quartos, vagas, área, setor, site, mobiliado, pet), busca, favoritos e descartar.
+  Ficam salvos no aparelho.
+- **Configurações** (engrenagem): com um token do GitHub guardado só no aparelho, dá para mudar os
+  critérios dos avisos, ligar/desligar sites, adicionar ou remover números de WhatsApp, enviar teste e
+  rodar a busca na hora. Cada número vira um segredo criptografado `WHATSAPP_<ID>` no repositório.
+
 ## Ajustes
-Tudo fica no `config.json` (dá para editar pelo próprio GitHub):
+Também dá para editar direto o `config.json`:
 - `orcamento_ideal` / `orcamento_limite`: os valores da tabela acima.
 - `quartos_minimo`, `vagas_minimo`, `area_minima`: use um número ou `null` (tanto faz).
 - `bairros_excluidos`: por exemplo `["areal", "arniqueira"]` se não quiser esses setores vizinhos.

@@ -323,24 +323,53 @@ def enrich(br: Browser, item: dict) -> None:
 
 # ----------------------------------------------------------------------------- WhatsApp
 
+def whatsapp_recipients() -> list[tuple[str, str, str]]:
+    """Lista (nome, telefone, apikey) de quem recebe os avisos.
+
+    Cada número cadastrado pelo site vira um segredo do GitHub chamado WHATSAPP_<ID>
+    com o valor "telefone:apikey". O workflow repassa todos os segredos em SECRETS_JSON.
+    Os segredos antigos CALLMEBOT_PHONE / CALLMEBOT_APIKEY continuam valendo.
+    """
+    found: list[tuple[str, str, str]] = []
+    try:
+        secrets = json.loads(os.environ.get("SECRETS_JSON") or "{}")
+    except json.JSONDecodeError:
+        secrets = {}
+    for name, value in sorted(secrets.items()):
+        if not name.startswith("WHATSAPP_") or ":" not in str(value):
+            continue
+        phone, key = str(value).split(":", 1)
+        phone = re.sub(r"\D", "", phone)
+        if phone and key.strip():
+            found.append((name[len("WHATSAPP_"):], phone, key.strip()))
+    legacy_phone = re.sub(r"\D", "", os.environ.get("CALLMEBOT_PHONE", ""))
+    legacy_key = os.environ.get("CALLMEBOT_APIKEY", "").strip()
+    if legacy_phone and legacy_key and all(p != legacy_phone for _, p, _ in found):
+        found.append(("principal", legacy_phone, legacy_key))
+    return found
+
+
 def send_whatsapp(text: str) -> bool:
-    phone = os.environ.get("CALLMEBOT_PHONE", "").strip()
-    key = os.environ.get("CALLMEBOT_APIKEY", "").strip()
-    if not phone or not key:
-        log("WhatsApp não configurado (faltam CALLMEBOT_PHONE / CALLMEBOT_APIKEY) — mensagem:")
+    recipients = whatsapp_recipients()
+    if not recipients:
+        log("Nenhum WhatsApp cadastrado — mensagem que seria enviada:")
         print(text)
         return False
-    url = "https://api.callmebot.com/whatsapp.php?" + urllib.parse.urlencode(
-        {"phone": phone, "text": text, "apikey": key})
-    try:
-        with urllib.request.urlopen(url, timeout=30) as r:
-            body = r.read().decode("utf-8", "ignore")
-        ok = r.status == 200 and "error" not in body.lower()
-        log("WhatsApp enviado" if ok else f"WhatsApp respondeu: {body[:200]}")
-        return ok
-    except Exception as e:
-        log(f"Falha ao enviar WhatsApp: {e}")
-        return False
+    any_ok = False
+    for name, phone, key in recipients:
+        url = "https://api.callmebot.com/whatsapp.php?" + urllib.parse.urlencode(
+            {"phone": phone, "text": text, "apikey": key})
+        try:
+            with urllib.request.urlopen(url, timeout=30) as r:
+                body = r.read().decode("utf-8", "ignore")
+                status = r.status
+            ok = status == 200 and "error" not in body.lower()
+            log(f"WhatsApp para {name} (final {phone[-4:]}): " + ("enviado" if ok else f"resposta {body[:160]}"))
+            any_ok = any_ok or ok
+        except Exception as e:
+            log(f"Falha ao enviar WhatsApp para {name} (final {phone[-4:]}): {e}")
+        time.sleep(2)  # o CallMeBot não gosta de rajadas
+    return any_ok
 
 
 def build_message(new_items: list[dict], cfg: dict) -> str:

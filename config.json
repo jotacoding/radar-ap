@@ -18,6 +18,9 @@
 
   "url_do_site": "https://jotacoding.github.io/radar-ap/",
 
+  "_contatos": "Lista mostrada no site. Os números completos e as chaves ficam só nos segredos WHATSAPP_* do GitHub.",
+  "contatos": [],
+
   "fontes": {
     "dfimoveis": {
       "_obs": "Desligado: o DF Imóveis bloqueia acessos vindos dos servidores do GitHub. Funciona rodando num computador de casa.",
