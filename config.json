@@ -31,6 +31,14 @@
       "ativo": true,
       "busca": "https://www.olx.com.br/imoveis/aluguel/apartamentos/estado-df/brasilia?pe=2600&sf=1&o={pagina}"
     },
+    "zap": {
+      "ativo": true,
+      "busca": "https://www.zapimoveis.com.br/aluguel/apartamentos/df+brasilia++aguas-claras/?transacao=aluguel&precoMaximo=2600&ordem=MOST_RECENT"
+    },
+    "chavesnamao": {
+      "ativo": true,
+      "busca": "https://www.chavesnamao.com.br/apartamentos-para-alugar/df-brasilia/aguas-claras/?filtro=pmax:2600"
+    },
     "quintoandar": {
       "ativo": true,
       "buscas": [

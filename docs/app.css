@@ -184,7 +184,10 @@ input[type="range"] { flex: 1; accent-color: var(--agua); height: 28px; }
 .result-line { margin: 14px 2px 14px; color: var(--ink-2); font-size: 14px; }
 
 /* ------------------------------------------------------------------ grade de cards */
-.grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); align-items: start; }
+/* todas as linhas com a mesma altura: todos os cards ficam do mesmo tamanho,
+   e os botões ficam sempre alinhados no rodapé */
+.grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); grid-auto-rows: 1fr; }
+.grid > .empty { grid-row: span 1; }
 
 .card {
   position: relative; display: flex; flex-direction: column; background: var(--surface);
@@ -256,10 +259,16 @@ input[type="range"] { flex: 1; accent-color: var(--agua); height: 28px; }
 .facts { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; color: var(--ink); }
 .facts span { display: inline-flex; align-items: center; gap: 6px; }
 .facts [data-icon] { color: var(--ink-3); width: 17px; height: 17px; }
-.place { display: flex; gap: 6px; align-items: flex-start; font-size: 13.5px; color: var(--ink-2); }
-.place [data-icon] { width: 16px; height: 16px; margin-top: 2px; color: var(--ink-3); }
-.title { margin: 0; font-size: 14px; font-weight: 600; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.place { display: flex; gap: 6px; align-items: center; font-size: 13.5px; color: var(--ink-2); min-width: 0; }
+.place span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.place [data-icon] { width: 16px; height: 16px; color: var(--ink-3); }
+.title { margin: 0; font-size: 14px; font-weight: 600; line-height: 1.4; min-height: 2.8em; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .note { display: flex; gap: 8px; font-size: 13px; color: var(--roxo); background: var(--roxo-soft); padding: 8px 10px; border-radius: 10px; }
+.card .note span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.pubdate { display: flex; align-items: center; gap: 7px; font-size: 13.5px; font-weight: 600; color: var(--ink); }
+.pubdate [data-icon] { width: 16px; height: 16px; color: var(--agua); }
+.pubdate.unknown { font-weight: 500; color: var(--ink-3); }
+.pubdate.unknown [data-icon] { color: var(--ink-3); }
 .note [data-icon] { width: 16px; height: 16px; margin-top: 1px; }
 .card-actions { display: flex; gap: 8px; padding: 10px 16px 16px; }
 .card-actions .btn-primary { flex: 1; }

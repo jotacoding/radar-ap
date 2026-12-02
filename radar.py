@@ -33,7 +33,8 @@ EXTRACTORS = ROOT / "extractors"
 DATA_FILE = ROOT / "docs" / "data" / "listings.json"
 CONFIG_FILE = ROOT / "config.json"
 
-SOURCE_NAMES = {"dfimoveis": "DF Imóveis", "olx": "OLX", "quintoandar": "QuintoAndar"}
+SOURCE_NAMES = {"dfimoveis": "DF Imóveis", "olx": "OLX", "quintoandar": "QuintoAndar",
+                "zap": "ZAP Imóveis", "chavesnamao": "Chaves na Mão"}
 BLOCK_MARKERS = ("just a moment", "attention required", "access denied", "verifique se você é humano",
                  "acesso negado", "um momento")
 
@@ -188,7 +189,9 @@ class Browser:
     def __init__(self):
         from playwright.sync_api import sync_playwright
         self._pw = sync_playwright().start()
-        args = ["--disable-blink-features=AutomationControlled", "--no-sandbox"]
+        # Navegador comum, sem truques para esconder que é automatizado: se um site
+        # decidir bloquear robôs, o radar respeita e mostra a fonte como bloqueada.
+        args = ["--no-sandbox"]
         try:
             self.browser = self._pw.chromium.launch(channel="chrome", headless=True, args=args)
         except Exception:
@@ -197,10 +200,7 @@ class Browser:
             locale="pt-BR",
             timezone_id="America/Sao_Paulo",
             viewport={"width": 1366, "height": 900},
-            user_agent=("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-                        "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"),
         )
-        self.ctx.add_init_script("Object.defineProperty(navigator,'webdriver',{get:()=>undefined});")
         self.page = self.ctx.new_page()
 
     def open(self, url: str, wait_selector: str | None = None) -> bool:
@@ -293,11 +293,69 @@ def collect_quintoandar(br: Browser, cfg: dict, src_cfg: dict) -> tuple[list, st
     return items, status
 
 
-COLLECTORS = {"dfimoveis": collect_dfimoveis, "olx": collect_olx, "quintoandar": collect_quintoandar}
+def _collect_single(js_name: str, label: str, wait_selector: str | None):
+    def collect(br: Browser, cfg: dict, src_cfg: dict) -> tuple[list, str]:
+        js = load_js(js_name)
+        items, ok_any, opened = [], False, False
+        for url in src_cfg.get("buscas") or [src_cfg["busca"]]:
+            log(f"  {label}")
+            if not br.open(url, wait_selector):
+                continue
+            opened = True
+            page_items = br.run(js) or []
+            ok_any = ok_any or bool(page_items)
+            items.extend(page_items)
+        status = "ok" if ok_any else ("sem_resultados" if opened else "bloqueado")
+        return items, status
+    return collect
+
+
+COLLECTORS = {
+    "dfimoveis": collect_dfimoveis,
+    "olx": collect_olx,
+    "quintoandar": collect_quintoandar,
+    "zap": _collect_single("zap_list.js", "ZAP Imóveis", '[data-cy="rp-property-cd"]'),
+    "chavesnamao": _collect_single("chavesnamao_list.js", "Chaves na Mão", 'div[id^="rc-"]'),
+}
+
+
+REL_RE = re.compile(r"(\d+)\s*(minuto|hora|dia|semana|m[eê]s)", re.IGNORECASE)
+DATE_RE = re.compile(r"(\d{1,2})/(\d{1,2})(?:/(\d{2,4}))?(?:\D+(\d{1,2}):(\d{2}))?")
+
+
+def published_from_text(text: str | None, ref: datetime | None = None) -> str | None:
+    """Converte "1 dia", "3 horas" ou "02/12/2026 14:30" (horário de Brasília) em data ISO."""
+    if not text:
+        return None
+    ref = ref or datetime.now(timezone.utc)
+    m = REL_RE.search(text)
+    if m:
+        n, unit = int(m.group(1)), norm(m.group(2))
+        delta = {"minuto": timedelta(minutes=n), "hora": timedelta(hours=n), "dia": timedelta(days=n),
+                 "semana": timedelta(weeks=n), "mes": timedelta(days=30 * n)}.get(unit)
+        return (ref - delta).isoformat(timespec="seconds") if delta else None
+    m = DATE_RE.search(text)
+    if m:
+        d, mo = int(m.group(1)), int(m.group(2))
+        y = int(m.group(3)) if m.group(3) else datetime.now(BRT).year
+        y = y + 2000 if y < 100 else y
+        hh, mm = int(m.group(4) or 12), int(m.group(5) or 0)
+        try:
+            return datetime(y, mo, d, hh, mm, tzinfo=BRT).astimezone(timezone.utc).isoformat(timespec="seconds")
+        except ValueError:
+            return None
+    return None
+
+
+def fill_published(item: dict) -> None:
+    """Garante published_at em ISO quando o site informou alguma data."""
+    if not item.get("published_at") and item.get("published_text"):
+        item["published_at"] = published_from_text(item["published_text"])
+        item["published_approx"] = bool(REL_RE.search(item["published_text"] or ""))
 
 
 def enrich(br: Browser, item: dict) -> None:
-    """Abre o anúncio para pegar o que falta (condomínio no DF Imóveis, descrição em todos)."""
+    """Abre o anúncio para pegar o que falta (condomínio no DF Imóveis, descrição e data em todos)."""
     if item["source"] == "dfimoveis":
         if not br.open(item["url"]):
             return
@@ -319,6 +377,14 @@ def enrich(br: Browser, item: dict) -> None:
         d = br.run(load_js("generic_detail.js")) or {}
         if d.get("description"):
             item["description"] = d["description"][:2500]
+        if len(d.get("images") or []) > len(item.get("images") or []):
+            item["images"] = d["images"][:12]
+        if d.get("published_at") and not item.get("published_at"):
+            item["published_at"] = d["published_at"]
+        if d.get("published_text") and not item.get("published_text"):
+            item["published_text"] = d["published_text"]
+    item["detailed"] = True
+    fill_published(item)
 
 
 # ----------------------------------------------------------------------------- WhatsApp
@@ -493,6 +559,20 @@ def main() -> int:
                 "fails": fails, "read": len(raw), "in_area": len(candidates),
                 "alerted": prev.get("alerted", False) if fails else False,
             }
+
+        # Completa anúncios antigos que ainda não têm data de publicação/descrição
+        # (os da primeira execução), alguns por vez para não pesar.
+        backfill = [x for x in state["listings"]
+                    if not x.get("detailed") and not x.get("published_at")
+                    and cfg["fontes"].get(x["source"], {}).get("ativo") and x["source"] != "dfimoveis"]
+        for old in backfill[:max(0, min(12, details_budget))]:
+            try:
+                enrich(br, old)
+            except Exception as e:
+                log(f"  detalhe falhou {old['id']}: {e}")
+                old["detailed"] = True  # não tenta de novo para sempre
+        for it in new_found:
+            fill_published(it)
     finally:
         br.close()
 

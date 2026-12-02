@@ -51,12 +51,38 @@ const ICONS = {
   send: '<path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/>',
   refresh: '<path d="M21 12a9 9 0 0 1-15.5 6.2L3 16M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M3 21v-5h5"/>',
   plus: '<path d="M12 5v14M5 12h14"/>',
+  calendar: '<rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/>',
 };
 const icon = (name, extra = '') => `<span data-icon="${name}" ${extra}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name] || ''}</svg></span>`;
 const hydrateIcons = (root = document) => $$('[data-icon]:empty', root).forEach(el => { el.outerHTML = icon(el.dataset.icon); });
 
 // ------------------------------------------------------------------ estado
-const SOURCE_NAMES = { dfimoveis: 'DF Imóveis', olx: 'OLX', quintoandar: 'QuintoAndar' };
+const SOURCE_NAMES = { dfimoveis: 'DF Imóveis', olx: 'OLX', quintoandar: 'QuintoAndar', zap: 'ZAP Imóveis', chavesnamao: 'Chaves na Mão' };
+
+// Datas sempre no horário de Brasília
+const TZ = 'America/Sao_Paulo';
+const dayKey = d => d.toLocaleDateString('pt-BR', { timeZone: TZ });
+function whenLabel(iso, approx) {
+  if (!iso) return '';
+  const d = new Date(iso);
+  if (isNaN(d)) return '';
+  const now = new Date();
+  const yest = new Date(now.getTime() - 864e5);
+  const time = d.toLocaleTimeString('pt-BR', { timeZone: TZ, hour: '2-digit', minute: '2-digit' });
+  const date = d.toLocaleDateString('pt-BR', { timeZone: TZ, day: '2-digit', month: '2-digit' });
+  if (approx) {
+    if (dayKey(d) === dayKey(now)) return 'hoje';
+    if (dayKey(d) === dayKey(yest)) return 'ontem';
+    return `em ${date}`;
+  }
+  if (dayKey(d) === dayKey(now)) return `hoje às ${time}`;
+  if (dayKey(d) === dayKey(yest)) return `ontem às ${time}`;
+  return `em ${date} às ${time}`;
+}
+function publishedLine(it) {
+  if (it.published_at) return { text: `Publicado ${whenLabel(it.published_at, it.published_approx)}`, known: true };
+  return { text: `Sem data no anúncio. No radar desde ${whenLabel(it.first_seen).replace(/^em /, '')}`, known: false };
+}
 const SECTORS = ['Norte', 'Sul', 'Areal', 'Arniqueira', 'ADE', 'Sem setor'];
 const DEFAULT_FILTERS = {
   maxTotal: null, minBeds: 0, minParking: 0, minArea: 0, status: 'all',
@@ -131,6 +157,9 @@ function applyFilters() {
   });
   const sorters = {
     recent: (a, b) => (b.first_seen || '').localeCompare(a.first_seen || ''),
+    // com data primeiro (mais nova no topo); sem data depois, pela chegada no radar
+    published: (a, b) => (!!b.published_at - !!a.published_at)
+      || (b.published_at || b.first_seen || '').localeCompare(a.published_at || a.first_seen || ''),
     cheap: (a, b) => a.total - b.total,
     sqm: (a, b) => (a._sqm ?? 1e9) - (b._sqm ?? 1e9),
     area: (a, b) => (b.area || 0) - (a.area || 0),
@@ -218,6 +247,11 @@ function factsHTML(it) {
   return parts.length ? `<div class="facts">${parts.join('')}</div>` : '';
 }
 
+function pubHTML(it) {
+  const p = publishedLine(it);
+  return `<div class="pubdate ${p.known ? '' : 'unknown'}">${icon('calendar')}<span>${esc(p.text)}</span></div>`;
+}
+
 function cardHTML(it) {
   const n = isNew(it);
   const isFav = fav.has(it.id);
@@ -233,12 +267,12 @@ function cardHTML(it) {
     <div class="card-body">
       <div class="price-row"><span class="price">${brl(it.total)}</span><span class="per">por mês</span>
         <span class="status ${esc(it.tier)}">${it.tier === 'ok' ? 'No ideal' : 'Atenção'}</span></div>
+      ${pubHTML(it)}
       ${rulerHTML(it)}
       ${factsHTML(it)}
       <div class="place">${icon('pin')}<span>${esc(placeOf(it) || 'Águas Claras')}</span></div>
       <p class="title">${esc(niceTitle(it))}</p>
       ${firstNote ? `<div class="note">${icon('alert')}<span>${esc(firstNote)}</span></div>` : ''}
-      <span class="found">Encontrado ${esc(ago(it.first_seen))}${it.published_text ? `, publicado há ${esc(it.published_text)}` : ''}</span>
     </div>
     <div class="card-actions">
       <button class="btn btn-quiet" type="button" data-act="detail">Detalhes</button>
@@ -350,7 +384,8 @@ function peekHTML(it) {
   const uniq = [...new Set(feats)].slice(0, 10);
   const desc = (it.description || '').replace(/\s+/g, ' ').trim();
   return `<h3>${esc(niceTitle(it))}</h3>
-    <table class="costs"><tbody>
+    ${pubHTML(it)}
+    <table class="costs" style="margin-top:10px"><tbody>
       ${rows.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}
       ${it.iptu && !it.condo_includes_iptu ? `<tr class="muted"><td>IPTU (fora da conta)</td><td>${brl(it.iptu)}</td></tr>` : ''}
       <tr class="total"><td>Total por mês</td><td>${brl(it.total)}</td></tr>
@@ -414,7 +449,8 @@ function openDetail(id, startAt = 0) {
           <button class="btn btn-quiet" style="flex:1" type="button" data-dact="fav">${icon('star')}${fav.has(it.id) ? 'Favorito' : 'Favoritar'}</button>
           <button class="btn btn-quiet" style="flex:1" type="button" data-dact="hide">${icon(hidden.has(it.id) ? 'show' : 'hide')}${hidden.has(it.id) ? 'Trazer de volta' : 'Descartar'}</button>
         </div>
-        <span class="found">Encontrado ${esc(ago(it.first_seen))}${it.published_text ? `, publicado há ${esc(it.published_text)}` : ''}.</span>
+        ${pubHTML(it)}
+        <span class="found">O radar encontrou este anúncio ${esc(whenLabel(it.first_seen))}.</span>
       </div>
     </div>`;
   dlg.dataset.id = id;
@@ -689,7 +725,7 @@ const Settings = (() => {
       <span class="f-label">Setores vizinhos que entram</span>
       <div class="chips">${exChip('areal', 'Areal')}${exChip('arniqueira', 'Arniqueira')}${exChip('desenvolvimento economico', 'ADE')}</div>
       <span class="f-label">Sites monitorados</span>
-      <div class="chips">${srcChip('olx')}${srcChip('quintoandar')}${srcChip('dfimoveis')}</div>
+      <div class="chips">${srcChip('olx')}${srcChip('quintoandar')}${srcChip('zap')}${srcChip('chavesnamao')}${srcChip('dfimoveis')}</div>
       ${src.dfimoveis && !src.dfimoveis.ativo ? '<p class="hint">O DF Imóveis bloqueia acessos dos servidores do GitHub; ligado aqui, ele vai falhar. Use o "Criar Alerta" do próprio site.</p>' : ''}
       ${token ? '<button class="btn btn-primary" type="button" data-s="saveCriteria">Salvar critérios</button>' : '<p class="hint">Conecte ao GitHub acima para editar.</p>'}
     </section>`;
