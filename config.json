@@ -1,0 +1,38 @@
+{
+  "_leia_me": "Edite os valores abaixo para mudar os critérios. Valores em reais. Use null para 'tanto faz'.",
+
+  "orcamento_ideal": 2570,
+  "orcamento_limite": 2600,
+  "margem_quintoandar": 200,
+
+  "bairros_aceitos": ["aguas claras"],
+  "bairros_excluidos": [],
+
+  "quartos_minimo": null,
+  "vagas_minimo": null,
+  "area_minima": null,
+
+  "paginas_por_site": 3,
+  "detalhes_por_execucao": 40,
+  "dias_para_manter": 30,
+
+  "url_do_site": "https://SEU-USUARIO.github.io/radar-ap/",
+
+  "fontes": {
+    "dfimoveis": {
+      "ativo": true,
+      "busca": "https://www.dfimoveis.com.br/aluguel/df/aguas-claras/apartamento?valorinicial=0&valorfinal=2600&ordenamento=mais-recente&pagina={pagina}"
+    },
+    "olx": {
+      "ativo": true,
+      "busca": "https://www.olx.com.br/imoveis/aluguel/apartamentos/estado-df/brasilia?pe=2600&sf=1&o={pagina}"
+    },
+    "quintoandar": {
+      "ativo": true,
+      "buscas": [
+        "https://www.quintoandar.com.br/alugar/imovel/aguas-claras-brasilia-df-brasil/apartamento/de-500-a-2600-reais",
+        "https://www.quintoandar.com.br/alugar/imovel/aguas-claras-brasilia-df-brasil/apartamento/de-500-a-3000-reais"
+      ]
+    }
+  }
+}

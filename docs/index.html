@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Águas Claras</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f5f4f0; --surface: #ffffff; --ink: #1b1d1f; --muted: #6a6f75; --line: #e4e2dc;
+    --accent: #0f6e5c; --accent-soft: #e2f1ec;
+    --warn: #9a5b00; --warn-soft: #fdf0d9;
+    --new: #c2410c;
+    --olx: #6e0ad6; --dfimoveis: #133769; --quintoandar: #1c4ed8;
+    --shadow: 0 1px 2px rgba(0,0,0,.05), 0 4px 16px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #121416; --surface: #1b1e21; --ink: #ecedee; --muted: #9aa0a6; --line: #2c3035;
+      --accent: #4cc3a5; --accent-soft: #163a31; --warn: #f2b45a; --warn-soft: #3a2a12; --new: #fb923c;
+      --olx: #b07cff; --dfimoveis: #7aa7e8; --quintoandar: #7ea2ff;
+      --shadow: none;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #121416; --surface: #1b1e21; --ink: #ecedee; --muted: #9aa0a6; --line: #2c3035;
+    --accent: #4cc3a5; --accent-soft: #163a31; --warn: #f2b45a; --warn-soft: #3a2a12; --new: #fb923c;
+    --olx: #b07cff; --dfimoveis: #7aa7e8; --quintoandar: #7ea2ff; --shadow: none;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 Inter, system-ui, sans-serif; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 20px 16px 60px; }
+  header h1 { font-size: 22px; margin: 0 0 2px; letter-spacing: -.01em; }
+  header p { margin: 0; color: var(--muted); font-size: 13.5px; }
+  .status { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 12px 0 16px; font-size: 12.5px; color: var(--muted); }
+  .status span::before { content: "●"; margin-right: 5px; color: var(--accent); }
+  .status span.bad::before { color: var(--warn); }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 18px;
+    background: var(--bg); padding: 8px 0; z-index: 5; }
+  @media (min-width: 760px) { .toolbar { position: sticky; top: 0; } }
+  .chip { border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px;
+    padding: 6px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .toolbar .spacer { flex: 1; }
+  select.chip { padding-right: 8px; }
+  .count { color: var(--muted); font-size: 13px; margin: 0 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+  @media (max-width: 400px) { .grid { grid-template-columns: 1fr; } }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
+    box-shadow: var(--shadow); display: flex; flex-direction: column; }
+  .card.is-new { outline: 2px solid var(--new); outline-offset: -1px; }
+  .photos { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; aspect-ratio: 3/2; background: var(--line); position: relative; }
+  .photos img { flex: 0 0 100%; width: 100%; height: 100%; object-fit: cover; scroll-snap-align: start; }
+  .photos .nophoto { margin: auto; color: var(--muted); font-size: 13px; }
+  .badges { position: absolute; }
+  .top { position: relative; }
+  .tags { position: absolute; left: 10px; top: 10px; display: flex; gap: 6px; z-index: 2; }
+  .tag { font-size: 11.5px; font-weight: 600; padding: 3px 8px; border-radius: 6px; background: rgba(255,255,255,.95); color: #1b1d1f; }
+  .tag.new { background: var(--new); color: #fff; }
+  .tag.src-olx { color: #6e0ad6; } .tag.src-dfimoveis { color: #133769; } .tag.src-quintoandar { color: #1c4ed8; }
+  .photo-count { position: absolute; right: 10px; bottom: 10px; font-size: 11.5px; background: rgba(0,0,0,.6); color: #fff; padding: 2px 7px; border-radius: 6px; }
+  .body { padding: 14px 14px 12px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .price { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .price strong { font-size: 22px; letter-spacing: -.01em; }
+  .price small { color: var(--muted); font-size: 12.5px; }
+  .tier { font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; }
+  .tier.ok { background: var(--accent-soft); color: var(--accent); }
+  .tier.atencao { background: var(--warn-soft); color: var(--warn); }
+  .breakdown { font-size: 12.5px; color: var(--muted); }
+  .facts { font-size: 13.5px; }
+  .where { font-size: 13px; color: var(--muted); }
+  .title { font-weight: 600; font-size: 14px; }
+  .notes { background: var(--warn-soft); color: var(--warn); border-radius: 8px; padding: 8px 10px; font-size: 12.5px; }
+  .notes p { margin: 0; } .notes p + p { margin-top: 4px; }
+  details { font-size: 13px; }
+  details summary { cursor: pointer; color: var(--accent); font-weight: 500; }
+  details .desc { white-space: pre-line; margin-top: 6px; color: var(--ink); max-height: 320px; overflow: auto; }
+  .feat { font-size: 12px; color: var(--muted); }
+  .actions { display: flex; gap: 8px; padding: 0 14px 14px; }
+  .btn { flex: 1; text-align: center; text-decoration: none; background: var(--ink); color: var(--bg); border-radius: 10px; padding: 10px; font-weight: 600; font-size: 14px; border: 0; cursor: pointer; font-family: inherit; }
+  .btn.ghost { flex: 0 0 auto; background: transparent; color: var(--muted); border: 1px solid var(--line); }
+  .meta { font-size: 11.5px; color: var(--muted); }
+  .empty { text-align: center; color: var(--muted); padding: 60px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Radar de apartamentos · Águas Claras</h1>
+    <p id="sub">Carregando…</p>
+  </header>
+  <div class="status" id="status"></div>
+
+  <div class="toolbar" id="toolbar">
+    <button class="chip" data-filter="new" aria-pressed="false">Novos desde a última visita</button>
+    <button class="chip" data-filter="ok" aria-pressed="false">Só dentro do ideal</button>
+    <button class="chip" data-src="dfimoveis" aria-pressed="true">DF Imóveis</button>
+    <button class="chip" data-src="olx" aria-pressed="true">OLX</button>
+    <button class="chip" data-src="quintoandar" aria-pressed="true">QuintoAndar</button>
+    <span class="spacer"></span>
+    <select class="chip" id="sort" aria-label="Ordenar">
+      <option value="recent">Mais recentes</option>
+      <option value="cheap">Menor total</option>
+      <option value="area">Maior área</option>
+    </select>
+    <button class="chip" id="showHidden" aria-pressed="false">Mostrar descartados</button>
+  </div>
+
+  <p class="count" id="count"></p>
+  <div class="grid" id="grid"></div>
+</div>
+
+<script>
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
+};
+const brl = v => v == null ? '?' : 'R$ ' + Math.round(v).toLocaleString('pt-BR');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ago = iso => {
+  if (!iso) return '';
+  const m = Math.round((Date.now() - new Date(iso)) / 60000);
+  if (m < 1) return 'agora'; if (m < 60) return `há ${m} min`;
+  const h = Math.round(m / 60); if (h < 24) return `há ${h} h`;
+  const d = Math.round(h / 24); return `há ${d} dia${d > 1 ? 's' : ''}`;
+};
+
+const prevVisit = store.get('radar:lastVisit', null);
+const hidden = new Set(store.get('radar:hidden', []));
+const state = { onlyNew: false, onlyOk: false, showHidden: false, srcs: new Set(['dfimoveis','olx','quintoandar']), sort: 'recent' };
+let DATA = { listings: [], sources: {} };
+
+function isNew(it) { return prevVisit ? it.first_seen > prevVisit : (Date.now() - new Date(it.first_seen)) < 864e5; }
+
+function card(it) {
+  const imgs = (it.images || []).filter(Boolean);
+  const photos = imgs.length
+    ? imgs.map((src, i) => `<img src="${esc(src)}" alt="Foto ${i+1}" loading="lazy" referrerpolicy="no-referrer">`).join('')
+    : '<span class="nophoto">Sem foto</span>';
+  const facts = [
+    it.bedrooms != null ? `${it.bedrooms} quarto${it.bedrooms == 1 ? '' : 's'}` : null,
+    it.area ? `${it.area} m²` : null,
+    it.parking != null ? `${it.parking} vaga${it.parking == 1 ? '' : 's'}` : null,
+  ].filter(Boolean).join(' · ');
+  const condoLabel = it.condo_includes_iptu ? 'cond.+IPTU' : 'cond.';
+  const breakdown = it.condo
+    ? `Aluguel ${brl(it.rent)} + ${condoLabel} ${brl(it.condo)}${it.iptu ? ` · IPTU ${brl(it.iptu)} (ignorado)` : ''}`
+    : `Aluguel ${brl(it.rent)} · condomínio não informado`;
+  const notes = (it.notes || []).length ? `<div class="notes">${it.notes.map(n => `<p>${esc(n)}</p>`).join('')}</div>` : '';
+  const desc = it.description ? `<details><summary>Ver descrição</summary><div class="desc">${esc(it.description)}</div></details>` : '';
+  const feat = it.features ? `<div class="feat">${esc(it.features)}</div>` : '';
+  const isHidden = hidden.has(it.id);
+  return `<article class="card ${isNew(it) ? 'is-new' : ''}" data-id="${esc(it.id)}">
+    <div class="top">
+      <div class="tags">${isNew(it) ? '<span class="tag new">NOVO</span>' : ''}<span class="tag src-${esc(it.source)}">${esc(it.source_name || it.source)}</span></div>
+      <div class="photos">${photos}</div>
+      ${imgs.length > 1 ? `<span class="photo-count">${imgs.length} fotos ›</span>` : ''}
+    </div>
+    <div class="body">
+      <div class="price"><strong>${brl(it.total)}</strong><small>/mês</small>
+        <span class="tier ${esc(it.tier)}">${it.tier === 'ok' ? 'Dentro do ideal' : 'Atenção'}</span></div>
+      <div class="breakdown">${esc(breakdown)}</div>
+      ${facts ? `<div class="facts">${esc(facts)}</div>` : ''}
+      <div class="where">${esc(it.neighborhood || it.address || '')}</div>
+      <div class="title">${esc(it.title || '')}</div>
+      ${notes}${desc}${feat}
+      <div class="meta">Encontrado ${ago(it.first_seen)}${it.published_text ? ` · publicado há ${esc(it.published_text)}` : ''}</div>
+    </div>
+    <div class="actions">
+      <a class="btn" href="${esc(it.url)}" target="_blank" rel="noopener">Abrir no ${esc(it.source_name || 'site')}</a>
+      <button class="btn ghost" data-hide="${esc(it.id)}">${isHidden ? 'Restaurar' : 'Descartar'}</button>
+    </div>
+  </article>`;
+}
+
+function render() {
+  let list = DATA.listings.filter(it => state.srcs.has(it.source));
+  if (state.onlyNew) list = list.filter(isNew);
+  if (state.onlyOk) list = list.filter(it => it.tier === 'ok');
+  if (!state.showHidden) list = list.filter(it => !hidden.has(it.id));
+  const sorters = {
+    recent: (a, b) => (b.first_seen || '').localeCompare(a.first_seen || ''),
+    cheap: (a, b) => (a.total || 1e9) - (b.total || 1e9),
+    area: (a, b) => (b.area || 0) - (a.area || 0),
+  };
+  list.sort(sorters[state.sort]);
+  const nNew = DATA.listings.filter(isNew).length;
+  document.getElementById('count').textContent =
+    `${list.length} anúncio${list.length === 1 ? '' : 's'}` + (nNew ? ` · ${nNew} novo${nNew === 1 ? '' : 's'}` : '');
+  document.getElementById('grid').innerHTML = list.length ? list.map(card).join('')
+    : '<div class="empty">Nenhum anúncio com esses filtros por enquanto.</div>';
+}
+
+function renderHeader() {
+  const c = DATA.config || { ideal: 2570, limite: 2600 };
+  document.getElementById('sub').textContent =
+    `Aluguel + condomínio até ${brl(c.ideal)} (aviso até ${brl(c.limite)}) · IPTU ignorado · atualizado ${ago(DATA.updated_at)}`;
+  const labels = { ok: 'ok', bloqueado: 'bloqueado', sem_resultados: 'sem resultados', erro: 'erro' };
+  document.getElementById('status').innerHTML = Object.values(DATA.sources || {}).map(s =>
+    `<span class="${s.status === 'ok' ? '' : 'bad'}">${esc(s.name)}: ${labels[s.status] || esc(s.status)}${s.status !== 'ok' && s.last_ok ? ` (último ok ${ago(s.last_ok)})` : ''}</span>`
+  ).join('');
+}
+
+document.getElementById('toolbar').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const on = b.getAttribute('aria-pressed') !== 'true';
+  if (b.dataset.src) { on ? state.srcs.add(b.dataset.src) : state.srcs.delete(b.dataset.src); }
+  else if (b.dataset.filter === 'new') state.onlyNew = on;
+  else if (b.dataset.filter === 'ok') state.onlyOk = on;
+  else if (b.id === 'showHidden') state.showHidden = on;
+  else return;
+  b.setAttribute('aria-pressed', on);
+  render();
+});
+document.getElementById('sort').addEventListener('change', e => { state.sort = e.target.value; render(); });
+document.getElementById('grid').addEventListener('click', e => {
+  const b = e.target.closest('[data-hide]'); if (!b) return;
+  const id = b.dataset.hide;
+  hidden.has(id) ? hidden.delete(id) : hidden.add(id);
+  store.set('radar:hidden', [...hidden]);
+  render();
+});
+
+fetch('data/listings.json?t=' + Date.now())
+  .then(r => r.json())
+  .then(d => { DATA = d; renderHeader(); render(); setTimeout(() => store.set('radar:lastVisit', new Date().toISOString()), 4000); })
+  .catch(() => { document.getElementById('sub').textContent = 'Ainda não há dados — o radar roda a cada 15 minutos.'; });
+</script>
+</body>
+</html>
