@@ -388,6 +388,9 @@ def main() -> int:
     state = load_state()
     seen: dict = state.setdefault("seen", {})
     sources: dict = state.setdefault("sources", {})
+    for key in list(sources):  # tira do site o status de fontes desligadas no config
+        if not cfg["fontes"].get(key, {}).get("ativo"):
+            del sources[key]
     first_run = not state.get("seeded")
     run_at = now_iso()
 
