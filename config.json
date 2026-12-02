@@ -20,7 +20,8 @@
 
   "fontes": {
     "dfimoveis": {
-      "ativo": true,
+      "_obs": "Desligado: o DF Imóveis bloqueia acessos vindos dos servidores do GitHub. Funciona rodando num computador de casa.",
+      "ativo": false,
       "busca": "https://www.dfimoveis.com.br/aluguel/df/aguas-claras/apartamento?valorinicial=0&valorfinal=2600&ordenamento=mais-recente&pagina={pagina}"
     },
     "olx": {
