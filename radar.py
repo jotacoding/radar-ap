@@ -375,6 +375,10 @@ def enrich(br: Browser, item: dict) -> None:
         if not br.open(item["url"]):
             return
         d = br.run(load_js("generic_detail.js")) or {}
+        if d.get("unavailable"):
+            item["unavailable"] = True  # já alugado ou removido: sai do site
+            item["detailed"] = True
+            return
         if d.get("description"):
             item["description"] = d["description"][:2500]
         if len(d.get("images") or []) > len(item.get("images") or []):
@@ -384,6 +388,7 @@ def enrich(br: Browser, item: dict) -> None:
         if d.get("published_text") and not item.get("published_text"):
             item["published_text"] = d["published_text"]
     item["detailed"] = True
+    item["checked_at"] = now_iso()
     fill_published(item)
 
 
@@ -560,17 +565,20 @@ def main() -> int:
                 "alerted": prev.get("alerted", False) if fails else False,
             }
 
-        # Completa anúncios antigos que ainda não têm data de publicação/descrição
-        # (os da primeira execução), alguns por vez para não pesar.
-        backfill = [x for x in state["listings"]
-                    if not x.get("detailed") and not x.get("published_at")
-                    and cfg["fontes"].get(x["source"], {}).get("ativo") and x["source"] != "dfimoveis"]
-        for old in backfill[:max(0, min(12, details_budget))]:
+        # Revisita anúncios já no site, alguns por vez: completa data/descrição dos antigos
+        # e descobre os que já foram alugados. Cada anúncio é revisto no máximo 1x por dia.
+        day_ago = (datetime.now(timezone.utc) - timedelta(hours=24)).isoformat()
+        recheck = sorted(
+            (x for x in state["listings"]
+             if x["source"] != "dfimoveis" and cfg["fontes"].get(x["source"], {}).get("ativo")
+             and (x.get("checked_at") or "") < day_ago),
+            key=lambda x: (x.get("checked_at") or "", x.get("published_at") is not None))
+        for old in recheck[:max(0, min(12, details_budget))]:
             try:
                 enrich(br, old)
             except Exception as e:
-                log(f"  detalhe falhou {old['id']}: {e}")
-                old["detailed"] = True  # não tenta de novo para sempre
+                log(f"  revisão falhou {old['id']}: {e}")
+            old["checked_at"] = run_at
         for it in new_found:
             fill_published(it)
     finally:
@@ -578,7 +586,12 @@ def main() -> int:
 
     # junta, remove antigos e salva
     cutoff = (datetime.now(timezone.utc) - timedelta(days=cfg["dias_para_manter"])).isoformat()
-    state["listings"] = new_found + [x for x in state["listings"] if x.get("last_seen", "") >= cutoff]
+    gone = [x for x in state["listings"] + new_found if x.get("unavailable")]
+    if gone:
+        log(f"{len(gone)} anúncios saíram do ar (alugados ou removidos) e foram tirados do site")
+    new_found = [x for x in new_found if not x.get("unavailable")]
+    state["listings"] = new_found + [x for x in state["listings"]
+                                     if x.get("last_seen", "") >= cutoff and not x.get("unavailable")]
     state["listings"].sort(key=lambda x: x.get("first_seen", ""), reverse=True)
     old_seen_cut = (datetime.now(timezone.utc) - timedelta(days=90)).isoformat()
     state["seen"] = {k: v for k, v in seen.items() if v >= old_seen_cut}

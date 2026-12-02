@@ -1,6 +1,7 @@
 # Radar de apartamentos · Águas Claras
 
-A cada 15 minutos, um robô na nuvem (gratuito, no GitHub) olha **DF Imóveis, OLX e QuintoAndar**,
+A cada 15 minutos, um robô na nuvem (gratuito, no GitHub) olha **OLX, QuintoAndar, ZAP Imóveis e
+Chaves na Mão** (o DF Imóveis fica desligado porque bloqueia robôs vindos dos servidores do GitHub),
 pega os anúncios novos de apartamento para alugar em Águas Claras e aplica a regra:
 
 | Aluguel + condomínio (IPTU ignorado) | O que acontece |

@@ -39,5 +39,9 @@
   const pm = body.match(/(?:Publicado|Anunciado|Criado)\s+(?:em|h[áa])\s*:?\s*(\d{1,2}\/\d{1,2}(?:\/\d{2,4})?(?:\s+(?:às\s+)?\d{1,2}:\d{2})?|\d+\s+(?:minutos?|horas?|dias?|semanas?|m[eê]s(?:es)?))/i);
   if (pm) published_text = pm[1];
 
-  return { description: clean(description), images: [...new Set(images)].slice(0, 12), published_at, published_text };
+  // Anúncio que já saiu do ar (alugado ou removido)
+  const unavailable = /indisponivel|removido|expirado|nao-encontrado|not-found/i.test(location.pathname)
+    || /indispon[ií]vel|n[ãa]o est[áa] mais dispon[ií]vel|an[úu]ncio (foi )?(removido|desativado|expirado)|an[úu]ncio n[ãa]o encontrado|p[áa]gina n[ãa]o encontrada/i.test(document.title);
+
+  return { description: clean(description), images: [...new Set(images)].slice(0, 12), published_at, published_text, unavailable };
 }
