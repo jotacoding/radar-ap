@@ -25,7 +25,7 @@
    "total": 2569,
    "notes": [],
    "first_seen": "2026-12-02T21:01:20+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "Chaves na Mão"
   },
   {
@@ -53,7 +53,7 @@
    "total": 2409,
    "notes": [],
    "first_seen": "2026-12-02T21:01:20+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "Chaves na Mão"
   },
   {
@@ -81,474 +81,8 @@
    "total": 2447,
    "notes": [],
    "first_seen": "2026-12-02T21:01:20+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "Chaves na Mão"
-  },
-  {
-   "source": "quintoandar",
-   "id": "quintoandar-128395042",
-   "url": "https://www.quintoandar.com.br/imovel/128395042/alugar",
-   "title": "Apartamento — Rua 16 Sul",
-   "rent": 2600,
-   "condo": 0,
-   "condo_includes_iptu": true,
-   "iptu": null,
-   "total_site": 2600,
-   "area": 37,
-   "bedrooms": 1,
-   "parking": 1,
-   "neighborhood": "Águas Claras",
-   "region": "",
-   "address": "Rua 16 Sul",
-   "images": [
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3037036452-ATLAS-54f78280-85f3-4a45-b80b-93a9f7d1df97.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a326d31.a66e8f89b6825202-ATLAS-4fdf4ee8-33cb-4cab-a21f-4d0778423473.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3037036452-ATLAS-654e2442-0d3f-4ff7-bff2-6dd5a64eff6d.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3037036452-ATLAS-70294f40-3174-444c-85ac-2e3f6ed00699.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3037036452-ATLAS-0a6de796-9598-4baf-a5fa-c9623a1fc0fc.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3037036452-ATLAS-1578f7b9-f84b-4294-abe2-4b2691c19486.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3037036452-ATLAS-3d647008-e59c-4c3b-a696-658501f1bcf4.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3037036452-ATLAS-e27b3f81-2783-463a-981d-b225a4454e5a.jpg"
-   ],
-   "description": "No QuintoAndar o aluguel é rápido, sem fiador e com segurança. Agende visitas online, feche negócio com o proprietário e assine um contrato digital.",
-   "features": "Pode ter animais de estimacao · Churrasqueira · Piscina · Academia · Salao de festas · Sauna · Gas encanado · Espaco gourmet na area comum · Perto de metro ou trem · Brinquedoteca · Playground · Salao de jogos · Area verde",
-   "published_at": null,
-   "tags": [
-    "CLASSIFIED"
-   ],
-   "tier": "atencao",
-   "total": 2600,
-   "notes": [
-    "Condomínio não informado no anúncio — confirme o valor antes.",
-    "Só o aluguel já é R$ 2.600, acima do ideal de R$ 2.570."
-   ],
-   "first_seen": "2026-12-02T20:49:49+00:00",
-   "last_seen": "2026-12-02T20:49:49+00:00",
-   "source_name": "QuintoAndar",
-   "detailed": true
-  },
-  {
-   "source": "quintoandar",
-   "id": "quintoandar-130067125",
-   "url": "https://www.quintoandar.com.br/imovel/130067125/alugar",
-   "title": "Apartamento — Rua Manacá",
-   "rent": 2000,
-   "condo": 560,
-   "condo_includes_iptu": true,
-   "iptu": null,
-   "total_site": 2560,
-   "area": 26,
-   "bedrooms": 1,
-   "parking": 1,
-   "neighborhood": "Águas Claras",
-   "region": "",
-   "address": "Rua Manacá",
-   "images": [
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a321a95.0909a905beee38c4-ATLAS-4e36416d-13d9-44a7-b0c2-2b3786a403b0.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3043392258-ATLAS-c0262166-51b1-4e21-ba05-2a5bcdbe1704.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3043392258-ATLAS-350a3873-96de-4b00-881c-09b4188d4087.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3043392258-ATLAS-c3b11802-2b7e-4dd6-8b94-74ef2084c29f.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3043392258-ATLAS-6140281b-a91c-4080-b327-0af785c7c059.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a321a95.0909a905beee38c4-ATLAS-7f8982f0-f002-4dab-8666-94b93c2f4dc6.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a321a95.0909a905beee38c4-ATLAS-6358dd1a-4c25-41eb-82d1-9a5498b06686.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a321a95.0909a905beee38c4-ATLAS-078af913-be3f-4711-bcd8-25b533092aad.jpg"
-   ],
-   "description": "No QuintoAndar o aluguel é rápido, sem fiador e com segurança. Agende visitas online, feche negócio com o proprietário e assine um contrato digital.",
-   "features": "Mobiliado · Pode ter animais de estimacao · Cozinha americana · Churrasqueira · Piscina · Quadra esportiva · Academia · Salao de festas · Sauna · Lavanderia no predio · Gas encanado · Espaco gourmet na area comum · Perto de metro ou trem · Brinquedoteca · Playground",
-   "published_at": null,
-   "tags": [
-    "CLASSIFIED"
-   ],
-   "tier": "ok",
-   "total": 2560,
-   "notes": [
-    "O QuintoAndar soma condomínio + IPTU (R$ 560). Sem o IPTU, o total real é um pouco menor."
-   ],
-   "first_seen": "2026-12-02T20:49:49+00:00",
-   "last_seen": "2026-12-02T20:49:49+00:00",
-   "source_name": "QuintoAndar",
-   "detailed": true
-  },
-  {
-   "source": "quintoandar",
-   "id": "quintoandar-130529245",
-   "url": "https://www.quintoandar.com.br/imovel/130529245/alugar",
-   "title": "Apartamento — AV. JACARANDÁ LOTE  22 TORRE A. APT",
-   "rent": 1800,
-   "condo": 590,
-   "condo_includes_iptu": true,
-   "iptu": null,
-   "total_site": 2390,
-   "area": 30,
-   "bedrooms": 1,
-   "parking": 1,
-   "neighborhood": "Águas Claras",
-   "region": "",
-   "address": "AV. JACARANDÁ LOTE  22 TORRE A. APT",
-   "images": [
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a327a3d.a66e8f89b6825202-ATLAS-bb100d19-fe56-4add-98fe-c8b93913f04b.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a327a3d.a66e8f89b6825202-ATLAS-517b8f51-455c-4671-90e2-c5f21ecd12fc.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a327a3d.a66e8f89b6825202-ATLAS-1eb69067-cce9-4cca-8266-7dc163f2c3cc.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a327a3d.a66e8f89b6825202-ATLAS-97f01428-0ff8-4a11-a11f-8b11ee6467ba.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a327a3d.a66e8f89b6825202-ATLAS-83da6a9c-42df-4b6f-ae9b-ac0566dbd5dd.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a327a3d.a66e8f89b6825202-ATLAS-870439b1-ccf3-459b-aaf9-106f5edc6a5a.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a327a3d.a66e8f89b6825202-ATLAS-e8ee67aa-3d61-46ac-817b-65d628815514.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a327a3d.a66e8f89b6825202-ATLAS-c830529a-70c3-4069-a965-0db335a653ea.jpg"
-   ],
-   "description": "No QuintoAndar o aluguel é rápido, sem fiador e com segurança. Agende visitas online, feche negócio com o proprietário e assine um contrato digital.",
-   "features": "Churrasqueira · Piscina · Academia · Salao de festas · Sauna · Lavanderia no predio · Espaco gourmet na area comum · Perto de metro ou trem · Salao de jogos",
-   "published_at": null,
-   "tags": [
-    "CLASSIFIED"
-   ],
-   "tier": "ok",
-   "total": 2390,
-   "notes": [
-    "O QuintoAndar soma condomínio + IPTU (R$ 590). Sem o IPTU, o total real é um pouco menor."
-   ],
-   "first_seen": "2026-12-02T20:49:49+00:00",
-   "last_seen": "2026-12-02T20:49:49+00:00",
-   "source_name": "QuintoAndar",
-   "detailed": true
-  },
-  {
-   "source": "quintoandar",
-   "id": "quintoandar-109251918",
-   "url": "https://www.quintoandar.com.br/imovel/109251918/alugar",
-   "title": "Apartamento — Av das Araucarias",
-   "rent": 2600,
-   "condo": 0,
-   "condo_includes_iptu": true,
-   "iptu": null,
-   "total_site": 2600,
-   "area": 35,
-   "bedrooms": 1,
-   "parking": 1,
-   "neighborhood": "Águas Claras",
-   "region": "",
-   "address": "Av das Araucarias",
-   "images": [
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:2989903361-ATLAS-f99d3315-d30f-4fce-8cf2-9cf28c4be69d.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:2989903361-ATLAS-a90a21c5-af32-4388-a0f8-988d761175f8.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:2989903361-ATLAS-d5344d19-7ae7-4d13-bae7-97d9a1209c24.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:2989903361-ATLAS-5f7ba519-630e-4fc8-8e2a-3b10860c6679.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:2989903361-ATLAS-e5ff8778-3eb3-4fac-a859-a61e4bec9fc6.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:2989903361-ATLAS-5366f15a-a034-4f71-bbda-a25cc6073b37.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:2989903361-ATLAS-a6ffca5f-9c31-4174-b88a-1d46225590be.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:2989903361-ATLAS-2af49f90-a862-48a4-a36c-dc4482aed1e9.jpg"
-   ],
-   "description": "No QuintoAndar o aluguel é rápido, sem fiador e com segurança. Agende visitas online, feche negócio com o proprietário e assine um contrato digital.",
-   "features": "Varanda · Pode ter animais de estimacao · Ar condicionado · Churrasqueira · Piscina · Quadra esportiva · Academia · Salao de festas · Sauna · Lavanderia no predio · Espaco gourmet na area comum · Perto de metro ou trem · Brinquedoteca · Playground · Salao de jogos",
-   "published_at": null,
-   "tags": [
-    "CLASSIFIED"
-   ],
-   "tier": "atencao",
-   "total": 2600,
-   "notes": [
-    "Condomínio não informado no anúncio — confirme o valor antes.",
-    "Só o aluguel já é R$ 2.600, acima do ideal de R$ 2.570."
-   ],
-   "first_seen": "2026-12-02T20:49:49+00:00",
-   "last_seen": "2026-12-02T20:49:49+00:00",
-   "source_name": "QuintoAndar",
-   "detailed": true
-  },
-  {
-   "source": "quintoandar",
-   "id": "quintoandar-153726147",
-   "url": "https://www.quintoandar.com.br/imovel/153726147/alugar",
-   "title": "Apartamento — QS 7 Qs 07",
-   "rent": 2200,
-   "condo": 0,
-   "condo_includes_iptu": true,
-   "iptu": null,
-   "total_site": 2200,
-   "area": 55,
-   "bedrooms": 2,
-   "parking": 1,
-   "neighborhood": "Águas Claras",
-   "region": "",
-   "address": "QS 7 Qs 07",
-   "images": [
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3051057860-ATLAS-97eb27a5-9e8e-447e-8008-0e2aa2cc1739.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3051057860-ATLAS-cc2a3e61-421c-437a-b650-4d08c9ab76ee.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3051057860-ATLAS-2702de7d-933b-4472-8fa3-f8fb3fec3a5b.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3051057860-ATLAS-31f038b5-7065-4b4b-a51e-65ed2a293fa2.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3051057860-ATLAS-17d4d8dd-ca0f-4a39-a9d7-855c1a50666f.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3051057860-ATLAS-a595bd0f-f783-4694-8191-a01fd4dcd98f.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3051057860-ATLAS-8e44dff8-ddda-4c05-837a-e88fcc1841a0.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3051057860-ATLAS-b8e12c4d-cbef-4643-b742-3c2d3b04c66a.jpg"
-   ],
-   "description": "No QuintoAndar o aluguel é rápido, sem fiador e com segurança. Agende visitas online, feche negócio com o proprietário e assine um contrato digital.",
-   "features": "Churrasqueira · Salao de festas",
-   "published_at": null,
-   "tags": [
-    "CLASSIFIED"
-   ],
-   "tier": "atencao",
-   "total": 2200,
-   "notes": [
-    "Condomínio não informado no anúncio — confirme o valor antes."
-   ],
-   "first_seen": "2026-12-02T20:49:49+00:00",
-   "last_seen": "2026-12-02T20:49:49+00:00",
-   "source_name": "QuintoAndar",
-   "detailed": true
-  },
-  {
-   "source": "quintoandar",
-   "id": "quintoandar-130717321",
-   "url": "https://www.quintoandar.com.br/imovel/130717321/alugar",
-   "title": "Apartamento — Rua 31",
-   "rent": 1600,
-   "condo": 690,
-   "condo_includes_iptu": true,
-   "iptu": null,
-   "total_site": 2290,
-   "area": 33,
-   "bedrooms": 1,
-   "parking": 1,
-   "neighborhood": "Águas Claras",
-   "region": "",
-   "address": "Rua 31",
-   "images": [
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3045167235-ATLAS-154554cf-8ccd-4a2e-adfb-a9c61cc8bf46.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3045167235-ATLAS-b78bb909-90bc-4715-b492-372b134f90d4.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3045167235-ATLAS-a673243c-78a7-4d92-ba94-925ed2601ec9.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3045167235-ATLAS-ac0524a0-f858-4649-bb6a-72c1f535277e.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3045167235-ATLAS-cdea6103-2880-40ba-ab75-95a59f1efc6e.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3045167235-ATLAS-958861bc-5849-4f5d-87f1-f3aa4832417a.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3045167235-ATLAS-edc520f9-576e-488e-8e5b-f66e8aef80cd.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3045167235-ATLAS-67421cc5-c60e-4414-a96d-d775489697ed.jpg"
-   ],
-   "description": "No QuintoAndar o aluguel é rápido, sem fiador e com segurança. Agende visitas online, feche negócio com o proprietário e assine um contrato digital.",
-   "features": "Churrasqueira · Piscina · Quadra esportiva · Academia · Salao de festas · Sauna · Espaco gourmet na area comum · Perto de metro ou trem · Brinquedoteca · Playground · Salao de jogos · Area verde",
-   "published_at": null,
-   "tags": [
-    "CLASSIFIED"
-   ],
-   "tier": "ok",
-   "total": 2290,
-   "notes": [
-    "O QuintoAndar soma condomínio + IPTU (R$ 690). Sem o IPTU, o total real é um pouco menor."
-   ],
-   "first_seen": "2026-12-02T20:49:49+00:00",
-   "last_seen": "2026-12-02T20:49:49+00:00",
-   "source_name": "QuintoAndar",
-   "detailed": true
-  },
-  {
-   "source": "quintoandar",
-   "id": "quintoandar-152382041",
-   "url": "https://www.quintoandar.com.br/imovel/152382041/alugar",
-   "title": "Apartamento — Condomínio Porto das Águas",
-   "rent": 2100,
-   "condo": 470,
-   "condo_includes_iptu": true,
-   "iptu": null,
-   "total_site": 2570,
-   "area": 30,
-   "bedrooms": 1,
-   "parking": 0,
-   "neighborhood": "Águas Claras",
-   "region": "",
-   "address": "Condomínio Porto das Águas",
-   "images": [
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3049115244-ATLAS-ddb4b41e-88bd-42ee-bd41-2ff246c244ee.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3049115244-ATLAS-e4ee6590-2fb1-4080-9c7c-c0e0a0a9787b.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3049115244-ATLAS-eec46267-cb11-430b-9860-6eb553f408db.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3049115244-ATLAS-443010bb-0919-4795-b70d-1173a30e2cab.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3049115244-ATLAS-762af5ed-d4f8-4cba-be73-4e38860c0415.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3049115244-ATLAS-a769fa98-bf77-43ca-8905-5257014492af.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3049115244-ATLAS-72276175-53de-45e8-a753-b2948a40e965.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3049115244-ATLAS-51ac3261-a6eb-41af-acba-9b9392fa88de.jpg"
-   ],
-   "description": "No QuintoAndar o aluguel é rápido, sem fiador e com segurança. Agende visitas online, feche negócio com o proprietário e assine um contrato digital.",
-   "features": "Mobiliado · Gas encanado · Perto de metro ou trem",
-   "published_at": null,
-   "tags": [
-    "CLASSIFIED"
-   ],
-   "tier": "ok",
-   "total": 2570,
-   "notes": [
-    "O QuintoAndar soma condomínio + IPTU (R$ 470). Sem o IPTU, o total real é um pouco menor."
-   ],
-   "first_seen": "2026-12-02T20:49:49+00:00",
-   "last_seen": "2026-12-02T20:49:49+00:00",
-   "source_name": "QuintoAndar",
-   "detailed": true
-  },
-  {
-   "source": "quintoandar",
-   "id": "quintoandar-128395042",
-   "url": "https://www.quintoandar.com.br/imovel/128395042/alugar",
-   "title": "Apartamento — Rua 16 Sul",
-   "rent": 2600,
-   "condo": 0,
-   "condo_includes_iptu": true,
-   "iptu": null,
-   "total_site": 2600,
-   "area": 37,
-   "bedrooms": 1,
-   "parking": 1,
-   "neighborhood": "Águas Claras",
-   "region": "",
-   "address": "Rua 16 Sul",
-   "images": [
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3037036452-ATLAS-54f78280-85f3-4a45-b80b-93a9f7d1df97.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a326d31.a66e8f89b6825202-ATLAS-4fdf4ee8-33cb-4cab-a21f-4d0778423473.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3037036452-ATLAS-654e2442-0d3f-4ff7-bff2-6dd5a64eff6d.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3037036452-ATLAS-70294f40-3174-444c-85ac-2e3f6ed00699.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3037036452-ATLAS-0a6de796-9598-4baf-a5fa-c9623a1fc0fc.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3037036452-ATLAS-1578f7b9-f84b-4294-abe2-4b2691c19486.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3037036452-ATLAS-3d647008-e59c-4c3b-a696-658501f1bcf4.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3037036452-ATLAS-e27b3f81-2783-463a-981d-b225a4454e5a.jpg"
-   ],
-   "description": "No QuintoAndar o aluguel é rápido, sem fiador e com segurança. Agende visitas online, feche negócio com o proprietário e assine um contrato digital.",
-   "features": "Pode ter animais de estimacao · Churrasqueira · Piscina · Academia · Salao de festas · Sauna · Gas encanado · Espaco gourmet na area comum · Perto de metro ou trem · Brinquedoteca · Playground · Salao de jogos · Area verde",
-   "published_at": null,
-   "tags": [
-    "CLASSIFIED"
-   ],
-   "tier": "atencao",
-   "total": 2600,
-   "notes": [
-    "Condomínio não informado no anúncio — confirme o valor antes.",
-    "Só o aluguel já é R$ 2.600, acima do ideal de R$ 2.570."
-   ],
-   "first_seen": "2026-12-02T20:49:49+00:00",
-   "last_seen": "2026-12-02T20:49:49+00:00",
-   "source_name": "QuintoAndar",
-   "detailed": true
-  },
-  {
-   "source": "quintoandar",
-   "id": "quintoandar-130067125",
-   "url": "https://www.quintoandar.com.br/imovel/130067125/alugar",
-   "title": "Apartamento — Rua Manacá",
-   "rent": 2000,
-   "condo": 560,
-   "condo_includes_iptu": true,
-   "iptu": null,
-   "total_site": 2560,
-   "area": 26,
-   "bedrooms": 1,
-   "parking": 1,
-   "neighborhood": "Águas Claras",
-   "region": "",
-   "address": "Rua Manacá",
-   "images": [
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a321a95.0909a905beee38c4-ATLAS-4e36416d-13d9-44a7-b0c2-2b3786a403b0.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3043392258-ATLAS-c0262166-51b1-4e21-ba05-2a5bcdbe1704.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3043392258-ATLAS-350a3873-96de-4b00-881c-09b4188d4087.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3043392258-ATLAS-c3b11802-2b7e-4dd6-8b94-74ef2084c29f.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3043392258-ATLAS-6140281b-a91c-4080-b327-0af785c7c059.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a321a95.0909a905beee38c4-ATLAS-7f8982f0-f002-4dab-8666-94b93c2f4dc6.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a321a95.0909a905beee38c4-ATLAS-6358dd1a-4c25-41eb-82d1-9a5498b06686.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a321a95.0909a905beee38c4-ATLAS-078af913-be3f-4711-bcd8-25b533092aad.jpg"
-   ],
-   "description": "No QuintoAndar o aluguel é rápido, sem fiador e com segurança. Agende visitas online, feche negócio com o proprietário e assine um contrato digital.",
-   "features": "Mobiliado · Pode ter animais de estimacao · Cozinha americana · Churrasqueira · Piscina · Quadra esportiva · Academia · Salao de festas · Sauna · Lavanderia no predio · Gas encanado · Espaco gourmet na area comum · Perto de metro ou trem · Brinquedoteca · Playground",
-   "published_at": null,
-   "tags": [
-    "CLASSIFIED"
-   ],
-   "tier": "ok",
-   "total": 2560,
-   "notes": [
-    "O QuintoAndar soma condomínio + IPTU (R$ 560). Sem o IPTU, o total real é um pouco menor."
-   ],
-   "first_seen": "2026-12-02T20:49:49+00:00",
-   "last_seen": "2026-12-02T20:49:49+00:00",
-   "source_name": "QuintoAndar",
-   "detailed": true
-  },
-  {
-   "source": "quintoandar",
-   "id": "quintoandar-128387346",
-   "url": "https://www.quintoandar.com.br/imovel/128387346/alugar",
-   "title": "Apartamento — 1",
-   "rent": 2136,
-   "condo": 582,
-   "condo_includes_iptu": true,
-   "iptu": null,
-   "total_site": 2718,
-   "area": 45,
-   "bedrooms": 2,
-   "parking": 0,
-   "neighborhood": "Águas Claras",
-   "region": "",
-   "address": "1",
-   "images": [
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3032936484-ATLAS-4105523c-7dad-4132-ad05-5802612cb5f0.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3032936484-ATLAS-b1f56738-43d1-49b1-89ed-773546d41108.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3032936484-ATLAS-d33dd360-1935-4b87-b431-7553629dfbb4.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3032936484-ATLAS-5d6f854d-d8b5-41b4-8b21-1a59c1f6bf4c.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3032936484-ATLAS-4a4d1108-7c25-497d-8a64-9723fcc07ab8.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3032936484-ATLAS-2ff6041a-c056-4c0a-90cb-8ec9c9c7dab5.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3032936484-ATLAS-3c6bc4ee-af02-447d-b477-b05b25ba24a2.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3032936484-ATLAS-ed1eb991-c3d9-43c0-ba0f-c77a71c88ebc.jpg"
-   ],
-   "description": "No QuintoAndar o aluguel é rápido, sem fiador e com segurança. Agende visitas online, feche negócio com o proprietário e assine um contrato digital.",
-   "features": "Pode ter animais de estimacao · Churrasqueira · Piscina · Academia · Salao de festas · Sauna · Lavanderia no predio · Espaco gourmet na area comum · Perto de metro ou trem · Brinquedoteca · Playground · Salao de jogos · Area verde",
-   "published_at": null,
-   "tags": [
-    "CLASSIFIED"
-   ],
-   "tier": "atencao",
-   "total": 2718,
-   "notes": [
-    "O QuintoAndar soma condomínio + IPTU (R$ 582). Sem o IPTU, o total real é um pouco menor.",
-    "Com IPTU dá R$ 2.718; confira se sem o IPTU fica até R$ 2.600."
-   ],
-   "first_seen": "2026-12-02T20:49:49+00:00",
-   "last_seen": "2026-12-02T20:49:49+00:00",
-   "source_name": "QuintoAndar",
-   "detailed": true
-  },
-  {
-   "source": "quintoandar",
-   "id": "quintoandar-130529245",
-   "url": "https://www.quintoandar.com.br/imovel/130529245/alugar",
-   "title": "Apartamento — AV. JACARANDÁ LOTE  22 TORRE A. APT",
-   "rent": 1800,
-   "condo": 590,
-   "condo_includes_iptu": true,
-   "iptu": null,
-   "total_site": 2390,
-   "area": 30,
-   "bedrooms": 1,
-   "parking": 1,
-   "neighborhood": "Águas Claras",
-   "region": "",
-   "address": "AV. JACARANDÁ LOTE  22 TORRE A. APT",
-   "images": [
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a327a3d.a66e8f89b6825202-ATLAS-bb100d19-fe56-4add-98fe-c8b93913f04b.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a327a3d.a66e8f89b6825202-ATLAS-517b8f51-455c-4671-90e2-c5f21ecd12fc.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a327a3d.a66e8f89b6825202-ATLAS-1eb69067-cce9-4cca-8266-7dc163f2c3cc.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a327a3d.a66e8f89b6825202-ATLAS-97f01428-0ff8-4a11-a11f-8b11ee6467ba.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a327a3d.a66e8f89b6825202-ATLAS-83da6a9c-42df-4b6f-ae9b-ac0566dbd5dd.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a327a3d.a66e8f89b6825202-ATLAS-870439b1-ccf3-459b-aaf9-106f5edc6a5a.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a327a3d.a66e8f89b6825202-ATLAS-e8ee67aa-3d61-46ac-817b-65d628815514.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/935a327a3d.a66e8f89b6825202-ATLAS-c830529a-70c3-4069-a965-0db335a653ea.jpg"
-   ],
-   "description": "No QuintoAndar o aluguel é rápido, sem fiador e com segurança. Agende visitas online, feche negócio com o proprietário e assine um contrato digital.",
-   "features": "Churrasqueira · Piscina · Academia · Salao de festas · Sauna · Lavanderia no predio · Espaco gourmet na area comum · Perto de metro ou trem · Salao de jogos",
-   "published_at": null,
-   "tags": [
-    "CLASSIFIED"
-   ],
-   "tier": "ok",
-   "total": 2390,
-   "notes": [
-    "O QuintoAndar soma condomínio + IPTU (R$ 590). Sem o IPTU, o total real é um pouco menor."
-   ],
-   "first_seen": "2026-12-02T20:49:49+00:00",
-   "last_seen": "2026-12-02T20:49:49+00:00",
-   "source_name": "QuintoAndar",
-   "detailed": true
   },
   {
    "source": "olx",
@@ -866,7 +400,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 456). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "QuintoAndar",
    "published_text": "13 dias",
    "detailed": true,
@@ -895,9 +429,9 @@
     "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892991227-22.368985864471558DSC8844.jpg",
     "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892991227-823.3690587537384DSC8848.jpg"
    ],
-   "description": "",
+   "description": "Alugue sem depender de ninguém! São 32m², com 1 banheiro e sem vagas de garagem, não mobiliado, não aceita animais de estimação, e fica próximo ao metrô.",
    "features": "Energia · Tomadas novas · Armarios nos banheiros · Ar condicionado · Box · Armarios embutidos no quarto · Sol da manha · Armarios na cozinha · Sol da tarde · Chuveiro eletrico · Lavanderia no predio · Perto de metro ou trem",
-   "published_at": null,
+   "published_at": "2026-12-02T19:13:35.000Z",
    "tags": [
     "NEW_AD"
    ],
@@ -907,8 +441,11 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 522). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
-   "source_name": "QuintoAndar"
+   "last_seen": "2026-12-02T21:07:53+00:00",
+   "source_name": "QuintoAndar",
+   "published_text": "2 horas",
+   "detailed": true,
+   "checked_at": "2026-12-02T21:07:53+00:00"
   },
   {
    "source": "quintoandar",
@@ -948,7 +485,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 548). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "QuintoAndar"
   },
   {
@@ -990,7 +527,7 @@
     "Condomínio não informado no anúncio — confirme o valor antes."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "QuintoAndar"
   },
   {
@@ -1031,7 +568,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 880). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "QuintoAndar"
   },
   {
@@ -1154,7 +691,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 170). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "QuintoAndar"
   },
   {
@@ -1277,7 +814,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 160). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "QuintoAndar"
   },
   {
@@ -1358,7 +895,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 218). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "QuintoAndar"
   },
   {
@@ -1399,7 +936,7 @@
     "Condomínio não informado no anúncio — confirme o valor antes."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "QuintoAndar"
   },
   {
@@ -1440,7 +977,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 456). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "QuintoAndar"
   },
   {
@@ -1478,7 +1015,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 522). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "QuintoAndar"
   },
   {
@@ -1520,7 +1057,7 @@
     "Com IPTU dá R$ 2.776; confira se sem o IPTU fica até R$ 2.600."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "QuintoAndar"
   },
   {
@@ -1561,7 +1098,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 548). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "QuintoAndar"
   },
   {
@@ -1603,7 +1140,7 @@
     "Com IPTU dá R$ 2.780; confira se sem o IPTU fica até R$ 2.600."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "QuintoAndar"
   },
   {
@@ -1643,7 +1180,7 @@
     "Com IPTU dá R$ 2.638; confira se sem o IPTU fica até R$ 2.600."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "QuintoAndar"
   },
   {
@@ -1685,7 +1222,7 @@
     "Condomínio não informado no anúncio — confirme o valor antes."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "QuintoAndar"
   },
   {
@@ -1726,7 +1263,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 880). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "QuintoAndar"
   },
   {
@@ -1850,7 +1387,7 @@
     "Com IPTU dá R$ 2.800; confira se sem o IPTU fica até R$ 2.600."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
+   "last_seen": "2026-12-02T21:07:53+00:00",
    "source_name": "QuintoAndar"
   }
  ],
@@ -1904,15 +1441,16 @@
   "chavesnamao-48902585": "2026-12-02T21:01:20+00:00",
   "chavesnamao-48382593": "2026-12-02T21:01:20+00:00",
   "chavesnamao-49079879": "2026-12-02T21:01:20+00:00",
-  "chavesnamao-48831228": "2026-12-02T21:01:20+00:00"
+  "chavesnamao-48831228": "2026-12-02T21:01:20+00:00",
+  "quintoandar-128286131": "2026-12-02T21:07:53+00:00"
  },
  "sources": {
   "olx": {
    "name": "OLX",
    "status": "bloqueado",
-   "checked_at": "2026-12-02T21:01:20+00:00",
+   "checked_at": "2026-12-02T21:07:53+00:00",
    "last_ok": "2026-12-02T20:21:37+00:00",
-   "fails": 2,
+   "fails": 3,
    "read": 0,
    "in_area": 0,
    "alerted": false
@@ -1920,19 +1458,19 @@
   "quintoandar": {
    "name": "QuintoAndar",
    "status": "ok",
-   "checked_at": "2026-12-02T21:01:20+00:00",
-   "last_ok": "2026-12-02T21:01:20+00:00",
+   "checked_at": "2026-12-02T21:07:53+00:00",
+   "last_ok": "2026-12-02T21:07:53+00:00",
    "fails": 0,
    "read": 48,
-   "in_area": 27,
+   "in_area": 29,
    "alerted": false
   },
   "zap": {
    "name": "ZAP Imóveis",
    "status": "bloqueado",
-   "checked_at": "2026-12-02T21:01:20+00:00",
+   "checked_at": "2026-12-02T21:07:53+00:00",
    "last_ok": null,
-   "fails": 1,
+   "fails": 2,
    "read": 0,
    "in_area": 0,
    "alerted": false
@@ -1940,15 +1478,15 @@
   "chavesnamao": {
    "name": "Chaves na Mão",
    "status": "ok",
-   "checked_at": "2026-12-02T21:01:20+00:00",
-   "last_ok": "2026-12-02T21:01:20+00:00",
+   "checked_at": "2026-12-02T21:07:53+00:00",
+   "last_ok": "2026-12-02T21:07:53+00:00",
    "fails": 0,
    "read": 30,
    "in_area": 8,
    "alerted": false
   }
  },
- "updated_at": "2026-12-02T21:01:20+00:00",
+ "updated_at": "2026-12-02T21:07:53+00:00",
  "seeded": true,
  "config": {
   "ideal": 2570,
