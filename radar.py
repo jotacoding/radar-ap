@@ -31,6 +31,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 EXTRACTORS = ROOT / "extractors"
 DATA_FILE = ROOT / "docs" / "data" / "listings.json"
+IMG_DIR = ROOT / "docs" / "img"
+IMGS_PER_LISTING = 6
 CONFIG_FILE = ROOT / "config.json"
 
 SOURCE_NAMES = {"dfimoveis": "DF Imóveis", "olx": "OLX", "quintoandar": "QuintoAndar",
@@ -392,6 +394,55 @@ def enrich(br: Browser, item: dict) -> None:
     fill_published(item)
 
 
+# ----------------------------------------------------------------------------- fotos
+
+def cache_images(br: Browser, item: dict) -> int:
+    """Baixa uma cópia leve das fotos para docs/img, servida junto com o site.
+
+    Assim as fotos sempre carregam, mesmo quando o site de origem recusa fotos
+    pedidas de outro endereço (o que quebrava as imagens em alguns celulares).
+    Devolve quantas fotos novas foram baixadas.
+    """
+    from io import BytesIO
+    from PIL import Image
+
+    IMG_DIR.mkdir(parents=True, exist_ok=True)
+    local, fetched = [], 0
+    for i, url in enumerate((item.get("images") or [])[:IMGS_PER_LISTING]):
+        name = f"{re.sub(r'[^A-Za-z0-9_-]', '_', item['id'])}-{i}.webp"
+        path = IMG_DIR / name
+        if not path.exists():
+            try:
+                resp = br.ctx.request.get(url, timeout=20000)
+                ctype = (resp.headers.get("content-type") or "").lower()
+                if not resp.ok or not ctype.startswith("image/"):
+                    continue
+                img = Image.open(BytesIO(resp.body()))
+                img = img.convert("RGB")
+                img.thumbnail((800, 600))
+                img.save(path, "WEBP", quality=68, method=4)
+                fetched += 1
+            except Exception as e:
+                log(f"  foto falhou {item['id']}#{i}: {e.__class__.__name__}")
+                continue
+        local.append(f"img/{name}")
+    item["images_local"] = local
+    return fetched
+
+
+def prune_images(keep_ids: set[str]) -> int:
+    """Apaga fotos de anúncios que saíram do site."""
+    if not IMG_DIR.exists():
+        return 0
+    keep = {re.sub(r"[^A-Za-z0-9_-]", "_", i) for i in keep_ids}
+    removed = 0
+    for f in IMG_DIR.glob("*.webp"):
+        if f.stem.rsplit("-", 1)[0] not in keep:
+            f.unlink()
+            removed += 1
+    return removed
+
+
 # ----------------------------------------------------------------------------- WhatsApp
 
 def whatsapp_recipients() -> list[tuple[str, str, str]]:
@@ -581,6 +632,15 @@ def main() -> int:
             old["checked_at"] = run_at
         for it in new_found:
             fill_published(it)
+
+        # Cópias locais das fotos (novos primeiro); no máximo ~150 downloads por execução
+        downloaded = 0
+        for it in new_found + state["listings"]:
+            if it.get("unavailable") or downloaded >= 150:
+                continue
+            downloaded += cache_images(br, it)
+        if downloaded:
+            log(f"{downloaded} fotos novas guardadas no site")
     finally:
         br.close()
 
@@ -592,6 +652,9 @@ def main() -> int:
     new_found = [x for x in new_found if not x.get("unavailable")]
     state["listings"] = new_found + [x for x in state["listings"]
                                      if x.get("last_seen", "") >= cutoff and not x.get("unavailable")]
+    pruned = prune_images({x["id"] for x in state["listings"]})
+    if pruned:
+        log(f"{pruned} fotos de anúncios antigos apagadas")
     state["listings"].sort(key=lambda x: x.get("first_seen", ""), reverse=True)
     old_seen_cut = (datetime.now(timezone.utc) - timedelta(days=90)).isoformat()
     state["seen"] = {k: v for k, v in seen.items() if v >= old_seen_cut}

@@ -65,7 +65,7 @@ jobs:
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
-          git add docs/data/listings.json
+          git add -A docs
           if git diff --cached --quiet; then
             echo "Nada mudou."
           else

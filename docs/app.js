@@ -206,10 +206,20 @@ function syncFilterControls() {
 }
 
 // ------------------------------------------------------------------ cards
+// Fotos: primeiro a cópia guardada pelo radar no próprio site; se faltar, a original.
+function photoList(it, all) {
+  const remote = it.images || [];
+  const local = it.images_local || [];
+  const list = local.length ? local.map((src, i) => ({ src, fallback: remote[i] || '' })) : remote.map(src => ({ src, fallback: '' }));
+  if (all && local.length) remote.slice(local.length).forEach(src => list.push({ src, fallback: '' }));
+  return all ? list : list.slice(0, 8);
+}
+const EMPTY_PHOTO = '<div class="empty-photo">Fotos disponíveis no anúncio original</div>';
+
 function mediaHTML(it, { all = false, eager = false } = {}) {
-  const imgs = all ? it.images : it.images.slice(0, 8);
-  if (!imgs.length) return `<div class="media"><div class="empty-photo">Anúncio sem fotos</div></div>`;
-  const pics = imgs.map((src, i) => `<img src="${esc(src)}" alt="Foto ${i + 1} de ${imgs.length}" ${eager && i === 0 ? '' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" draggable="false">`).join('');
+  const imgs = photoList(it, all);
+  if (!imgs.length) return `<div class="media">${EMPTY_PHOTO}</div>`;
+  const pics = imgs.map((p, i) => `<img src="${esc(p.src)}" ${p.fallback ? `data-fallback="${esc(p.fallback)}"` : ''} alt="" ${eager && i === 0 ? '' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" draggable="false">`).join('');
   const dots = imgs.length > 1 && imgs.length <= 8 ? `<div class="dots">${imgs.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div>` : '';
   const counter = imgs.length > 8 ? `<span class="counter">1/${imgs.length}</span>` : '';
   const nav = imgs.length > 1
@@ -309,6 +319,29 @@ function wireCarousels(root) {
     });
   });
 }
+// Foto que não carrega: tenta a original; se ainda falhar, some do carrossel (nunca mostra o "?")
+function onImgError(img) {
+  const fb = img.dataset.fallback;
+  if (fb && img.getAttribute('src') !== fb) { img.removeAttribute('data-fallback'); img.src = fb; return; }
+  const media = img.closest('.media');
+  if (!media) { img.remove(); return; }
+  const track = $('.track', media);
+  const idx = $$('img', track).indexOf(img);
+  img.remove();
+  const dots = $$('.dots i', media);
+  if (dots[idx]) dots[idx].remove();
+  const left = $$('img', track);
+  if (!left.length) {
+    media.innerHTML = EMPTY_PHOTO;
+    return;
+  }
+  if (left.length < 2) $$('.nav, .dots', media).forEach(el => el.remove());
+  const counter = $('.counter', media);
+  if (counter) counter.textContent = `1/${left.length}`;
+  track.dispatchEvent(new Event('scroll'));
+}
+document.addEventListener('error', e => { if (e.target && e.target.tagName === 'IMG' && e.target.closest('.media, .thumbs')) { if (e.target.closest('.thumbs')) e.target.closest('button')?.remove(); else onImgError(e.target); } }, true);
+
 function go(media, dir) {
   const track = $('.track', media);
   if (!track) return;
@@ -424,7 +457,7 @@ function openDetail(id, startAt = 0) {
   dlg.innerHTML = `
     <div style="position:relative">${mediaHTML(it, { all: true, eager: true })}
       <button class="icon-btn close-float" data-close type="button" aria-label="Fechar">${icon('x')}</button></div>
-    ${it.images.length > 1 ? `<div class="thumbs">${it.images.map((s, i) => `<button type="button" data-thumb="${i}" aria-label="Ver foto ${i + 1}"><img src="${esc(s)}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join('')}</div>` : ''}
+    ${photoList(it, true).length > 1 ? `<div class="thumbs">${photoList(it, true).map((p, i) => `<button type="button" data-thumb="${i}" aria-label="Ver foto ${i + 1}"><img src="${esc(p.src)}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join('')}</div>` : ''}
     <div class="detail-grid">
       <div style="display:grid;gap:14px;align-content:start">
         <h3>${esc(niceTitle(it))}</h3>
