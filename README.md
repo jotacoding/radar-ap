@@ -61,7 +61,8 @@ Pronto: ele roda sozinho a cada 15 minutos, mesmo com seu computador desligado.
   Ficam salvos no aparelho.
 - **Configurações** (engrenagem): com um token do GitHub guardado só no aparelho, dá para mudar os
   critérios dos avisos, ligar/desligar sites, adicionar ou remover números de WhatsApp, enviar teste e
-  rodar a busca na hora. Cada número vira um segredo criptografado `WHATSAPP_<ID>` no repositório.
+  rodar a busca na hora. Cabem até 5 números; cada um vira um segredo criptografado
+  `WHATSAPP_1` … `WHATSAPP_5` no repositório.
 
 ## Ajustes
 Também dá para editar direto o `config.json`:

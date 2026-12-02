@@ -34,12 +34,16 @@ jobs:
           pip install -r requirements.txt
           python -m playwright install --with-deps chromium
 
-      # Os números de WhatsApp cadastrados pelo site ficam em segredos WHATSAPP_*;
-      # SECRETS_JSON entrega todos eles ao radar sem precisar listar um por um aqui.
+      # Até 5 números de WhatsApp, cadastrados pelo site como segredos WHATSAPP_1 … WHATSAPP_5
+      # (valor "telefone:apikey"). Só esses segredos chegam ao radar.
       - name: Teste do WhatsApp
         if: ${{ format('{0}', inputs.teste_whatsapp) == 'true' }}
         env:
-          SECRETS_JSON: ${{ toJSON(secrets) }}
+          WHATSAPP_1: ${{ secrets.WHATSAPP_1 }}
+          WHATSAPP_2: ${{ secrets.WHATSAPP_2 }}
+          WHATSAPP_3: ${{ secrets.WHATSAPP_3 }}
+          WHATSAPP_4: ${{ secrets.WHATSAPP_4 }}
+          WHATSAPP_5: ${{ secrets.WHATSAPP_5 }}
           CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
         run: python radar.py --teste-whatsapp
@@ -47,7 +51,11 @@ jobs:
       - name: Rodar o radar
         if: ${{ format('{0}', inputs.teste_whatsapp) != 'true' }}
         env:
-          SECRETS_JSON: ${{ toJSON(secrets) }}
+          WHATSAPP_1: ${{ secrets.WHATSAPP_1 }}
+          WHATSAPP_2: ${{ secrets.WHATSAPP_2 }}
+          WHATSAPP_3: ${{ secrets.WHATSAPP_3 }}
+          WHATSAPP_4: ${{ secrets.WHATSAPP_4 }}
+          WHATSAPP_5: ${{ secrets.WHATSAPP_5 }}
           CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
         run: python radar.py

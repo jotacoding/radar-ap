@@ -326,17 +326,13 @@ def enrich(br: Browser, item: dict) -> None:
 def whatsapp_recipients() -> list[tuple[str, str, str]]:
     """Lista (nome, telefone, apikey) de quem recebe os avisos.
 
-    Cada número cadastrado pelo site vira um segredo do GitHub chamado WHATSAPP_<ID>
-    com o valor "telefone:apikey". O workflow repassa todos os segredos em SECRETS_JSON.
+    Cada número cadastrado pelo site vira um segredo do GitHub WHATSAPP_1 … WHATSAPP_5
+    com o valor "telefone:apikey"; o workflow repassa esses cinco como variáveis de ambiente.
     Os segredos antigos CALLMEBOT_PHONE / CALLMEBOT_APIKEY continuam valendo.
     """
     found: list[tuple[str, str, str]] = []
-    try:
-        secrets = json.loads(os.environ.get("SECRETS_JSON") or "{}")
-    except json.JSONDecodeError:
-        secrets = {}
-    for name, value in sorted(secrets.items()):
-        if not name.startswith("WHATSAPP_") or ":" not in str(value):
+    for name, value in sorted(os.environ.items()):
+        if not re.fullmatch(r"WHATSAPP_\d", name) or ":" not in str(value):
             continue
         phone, key = str(value).split(":", 1)
         phone = re.sub(r"\D", "", phone)

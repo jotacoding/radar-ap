@@ -714,7 +714,7 @@ const Settings = (() => {
       </div>
       <button class="btn btn-primary" type="button" data-s="addContact">${icon('plus')}Adicionar número</button>` : '<p class="hint">Conecte ao GitHub acima para adicionar ou remover números.</p>';
     return `<section class="s-section"><h3>WhatsApp</h3>
-      <p>Todos os números abaixo recebem os avisos de anúncios novos.</p>
+      <p>Todos os números abaixo recebem os avisos de anúncios novos. Cabem até 5.</p>
       ${contacts}${form}
       <p class="hint">O número completo e a apikey ficam guardados como segredo criptografado no GitHub; nem o site nem o repositório mostram esses dados.</p>
     </section>`;
@@ -800,7 +800,10 @@ const Settings = (() => {
       if (fone.length === 10 || fone.length === 11) fone = '55' + fone; // só DDD + número
       if (fone.length < 12 || fone.length > 13) { toast('Digite o WhatsApp com DDD, por exemplo (61) 99999-8888.', true); return; }
       if (!/^[A-Za-z0-9]{4,}$/.test(key)) { toast('Cole a apikey que o CallMeBot enviou (só números e letras).', true); return; }
-      const id = Array.from(crypto.getRandomValues(new Uint8Array(4)), b => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[b % 32]).join('');
+      // cada número ocupa uma das 5 vagas fixas (o workflow só lê WHATSAPP_1 … WHATSAPP_5)
+      const used = new Set(((cfg && cfg.contatos) || []).map(c => String(c.id)));
+      const id = ['1', '2', '3', '4', '5'].find(s => !used.has(s));
+      if (!id) { toast('Já são 5 números, o máximo. Remova um para adicionar outro.', true); return; }
       await busy(btn, async () => {
         await setSecret(`WHATSAPP_${id}`, `${fone}:${key}`);
         await saveConfig(c => { c.contatos = [...(c.contatos || []), { id, nome, final: fone.slice(-4) }]; }, `WhatsApp adicionado: ${nome}`);
