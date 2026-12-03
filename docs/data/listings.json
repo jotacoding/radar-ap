@@ -1,6 +1,60 @@
 {
  "listings": [
   {
+   "source": "quintoandar",
+   "id": "quintoandar-895898437",
+   "url": "https://www.quintoandar.com.br/imovel/895898437/alugar",
+   "title": "Apartamento — Avenida Jacarandá",
+   "rent": 2350,
+   "condo": 449,
+   "condo_includes_iptu": true,
+   "iptu": null,
+   "total_site": 2899,
+   "area": 33,
+   "bedrooms": 1,
+   "parking": 1,
+   "neighborhood": "Águas Claras",
+   "region": "Águas Claras",
+   "address": "Avenida Jacarandá",
+   "images": [
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895898437-773.8157262851366DSC0001.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895898437-310.80288531593845DSC0009.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895898437-495.12129338214726IMG1119.JPG",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895898437-899.667700237778DSC0015.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895898437-641.8552258582286DSC0018.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895898437-368.22259690898227DSC0029.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895898437-634.4955208261009DSC0002.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895898437-661.2108973754672IMG1498.JPG"
+   ],
+   "description": "Alugue sem depender de ninguém! São 33m², com 1 banheiro e 1 vaga de garagem, não mobiliado, aceita animais de estimação, e fica próximo ao metrô.",
+   "features": "Vista livre · Quartos e corredores com portas amplas · Cozinha americana · Armarios nos banheiros · Box · Area de servico · Pode ter animais de estimacao · Tanque · Varanda · Rua silenciosa · Armarios embutidos no quarto · Sol da manha · Armarios na cozinha · Luminosidade natural · Salao de festas",
+   "published_at": "2026-12-03T18:08:33.000Z",
+   "tags": [
+    "RENT_PRICE_DECREASED",
+    "NEW_AD"
+   ],
+   "published_text": "2 horas",
+   "detailed": true,
+   "checked_at": "2026-12-03T20:05:01+00:00",
+   "tier": "atencao",
+   "total": 2799,
+   "notes": [
+    "O QuintoAndar soma condomínio + IPTU (R$ 449). Sem o IPTU, o total real é um pouco menor.",
+    "Com IPTU dá R$ 2.799; confira se sem o IPTU fica até R$ 2.600."
+   ],
+   "first_seen": "2026-12-03T20:03:18+00:00",
+   "last_seen": "2026-12-03T20:03:18+00:00",
+   "source_name": "QuintoAndar",
+   "images_local": [
+    "img/quintoandar-895898437-0.webp",
+    "img/quintoandar-895898437-1.webp",
+    "img/quintoandar-895898437-2.webp",
+    "img/quintoandar-895898437-3.webp",
+    "img/quintoandar-895898437-4.webp",
+    "img/quintoandar-895898437-5.webp"
+   ]
+  },
+  {
    "source": "chavesnamao",
    "id": "chavesnamao-42934989",
    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-com-garagem-df-brasilia-aguas-claras-33m2-RS2150/id-42934989/",
@@ -30,7 +84,8 @@
    "images_local": [
     "img/chavesnamao-42934989-0.webp",
     "img/chavesnamao-42934989-1.webp"
-   ]
+   ],
+   "checked_at": "2026-12-03T20:03:18+00:00"
   },
   {
    "source": "chavesnamao",
@@ -476,7 +531,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 456). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:14:11+00:00",
+   "last_seen": "2026-12-03T20:03:18+00:00",
    "source_name": "QuintoAndar",
    "published_text": "13 dias",
    "detailed": true,
@@ -525,7 +580,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 522). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:14:11+00:00",
+   "last_seen": "2026-12-03T20:03:18+00:00",
    "source_name": "QuintoAndar",
    "published_text": "2 horas",
    "detailed": true,
@@ -576,7 +631,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 548). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:14:11+00:00",
+   "last_seen": "2026-12-03T20:03:18+00:00",
    "source_name": "QuintoAndar",
    "published_text": "8 dias",
    "detailed": true,
@@ -629,7 +684,7 @@
     "Condomínio não informado no anúncio — confirme o valor antes."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:14:11+00:00",
+   "last_seen": "2026-12-03T20:03:18+00:00",
    "source_name": "QuintoAndar",
    "published_text": "6 dias",
    "detailed": true,
@@ -669,9 +724,9 @@
     "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895777135-714.7938528710915895777135_2.jpg",
     "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895777135-779.8138540354128895777135_3.jpg"
    ],
-   "description": "",
+   "description": "Alugue sem depender de ninguém! São 30m², com 1 banheiro e 1 vaga de garagem, mobiliado, aceita animais de estimação, e fica próximo ao metrô.",
    "features": "Mobiliado · Armarios na cozinha · Pode ter animais de estimacao · Perto de metro ou trem",
-   "published_at": null,
+   "published_at": "2026-11-19T15:49:55.000Z",
    "tags": [
     "NEW_AD"
    ],
@@ -681,7 +736,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 456). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:14:11+00:00",
+   "last_seen": "2026-12-03T20:03:18+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-895777135-0.webp",
@@ -690,7 +745,10 @@
     "img/quintoandar-895777135-3.webp",
     "img/quintoandar-895777135-4.webp",
     "img/quintoandar-895777135-5.webp"
-   ]
+   ],
+   "published_text": "14 dias",
+   "detailed": true,
+   "checked_at": "2026-12-03T20:03:18+00:00"
   },
   {
    "source": "quintoandar",
@@ -715,9 +773,9 @@
     "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892991227-22.368985864471558DSC8844.jpg",
     "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892991227-823.3690587537384DSC8848.jpg"
    ],
-   "description": "",
+   "description": "Alugue sem depender de ninguém! São 32m², com 1 banheiro e sem vagas de garagem, não mobiliado, não aceita animais de estimação, e fica próximo ao metrô.",
    "features": "Energia · Tomadas novas · Armarios nos banheiros · Ar condicionado · Box · Armarios embutidos no quarto · Sol da manha · Armarios na cozinha · Sol da tarde · Chuveiro eletrico · Lavanderia no predio · Perto de metro ou trem",
-   "published_at": null,
+   "published_at": "2026-12-02T19:13:35.000Z",
    "tags": [
     "NEW_AD"
    ],
@@ -727,7 +785,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 522). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:14:11+00:00",
+   "last_seen": "2026-12-03T20:03:18+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-892991227-0.webp",
@@ -735,7 +793,10 @@
     "img/quintoandar-892991227-2.webp",
     "img/quintoandar-892991227-3.webp",
     "img/quintoandar-892991227-4.webp"
-   ]
+   ],
+   "published_text": "1 dia",
+   "detailed": true,
+   "checked_at": "2026-12-03T20:03:18+00:00"
   },
   {
    "source": "quintoandar",
@@ -763,9 +824,9 @@
     "https://www.quintoandar.com.br/img/crop/landscape/540x360/892944912-840.4196150176165DSC2477.jpg",
     "https://www.quintoandar.com.br/img/crop/landscape/540x360/892944912-403.8141219080793DSC2478.jpg"
    ],
-   "description": "",
+   "description": "Alugue sem depender de ninguém! São 39m², com 1 banheiro e sem vagas de garagem, não mobiliado, não aceita animais de estimação, e fica próximo ao metrô.",
    "features": "Acesso sem degraus · Armarios embutidos no quarto · Armarios na cozinha · Armarios nos banheiros · Ar condicionado · Box · Espelho no banheiro · Luminosidade natural · Rua silenciosa · Tomadas novas · Vista livre · Perto de metro ou trem · Lavanderia no predio",
-   "published_at": null,
+   "published_at": "2026-12-02T10:00:28.000Z",
    "tags": [
     "NEW_AD"
    ],
@@ -776,7 +837,7 @@
     "Com IPTU dá R$ 2.776; confira se sem o IPTU fica até R$ 2.600."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:14:11+00:00",
+   "last_seen": "2026-12-03T20:03:18+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-892944912-0.webp",
@@ -785,7 +846,10 @@
     "img/quintoandar-892944912-3.webp",
     "img/quintoandar-892944912-4.webp",
     "img/quintoandar-892944912-5.webp"
-   ]
+   ],
+   "published_text": "1 dia",
+   "detailed": true,
+   "checked_at": "2026-12-03T20:03:18+00:00"
   },
   {
    "source": "quintoandar",
@@ -813,9 +877,9 @@
     "https://www.quintoandar.com.br/img/crop/landscape/540x360/original894967476-501.2525548518828IMG9961.JPG",
     "https://www.quintoandar.com.br/img/crop/landscape/540x360/original894967476-644.9212081062693IMG9977.JPG"
    ],
-   "description": "",
+   "description": "Alugue sem depender de ninguém! São 28m², com 1 banheiro e 1 vaga de garagem, mobiliado, aceita animais de estimação, e fica próximo ao metrô.",
    "features": "Mobiliado · Vista livre · Cooktop · Quartos e corredores com portas amplas · Cozinha americana · Microondas · Armarios nos banheiros · Ar condicionado · Box · Fogao incluso · Sol da tarde · Pode ter animais de estimacao · Sofa · Armarios embutidos no quarto · Geladeira incluso",
-   "published_at": null,
+   "published_at": "2026-11-24T13:26:46.000Z",
    "tags": [
     "NEW_AD"
    ],
@@ -825,7 +889,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 548). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:14:11+00:00",
+   "last_seen": "2026-12-03T20:03:18+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-894967476-0.webp",
@@ -834,7 +898,10 @@
     "img/quintoandar-894967476-3.webp",
     "img/quintoandar-894967476-4.webp",
     "img/quintoandar-894967476-5.webp"
-   ]
+   ],
+   "published_text": "9 dias",
+   "detailed": true,
+   "checked_at": "2026-12-03T20:03:18+00:00"
   },
   {
    "source": "quintoandar",
@@ -862,9 +929,9 @@
     "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895867409-901.4647840559262IMG8963.jpeg",
     "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895867409-282.1292660208714IMG8962.jpeg"
    ],
-   "description": "",
+   "description": "Alugue sem depender de ninguém! São 33m², com 1 banheiro e 1 vaga de garagem, mobiliado, aceita animais de estimação, e fica próximo ao metrô.",
    "features": "Mobiliado · Vista livre · Cooktop · Quartos e corredores com portas amplas · Cozinha americana · Armarios nos banheiros · Box · Fogao incluso · Cama de casal · Area de servico · Utensilios de cozinha · Pode ter animais de estimacao · Tanque · Sofa · Rua silenciosa",
-   "published_at": null,
+   "published_at": "2026-11-17T22:06:36.000Z",
    "tags": [
     "NEW_AD"
    ],
@@ -875,7 +942,7 @@
     "Com IPTU dá R$ 2.780; confira se sem o IPTU fica até R$ 2.600."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:14:11+00:00",
+   "last_seen": "2026-12-03T20:03:18+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-895867409-0.webp",
@@ -884,7 +951,10 @@
     "img/quintoandar-895867409-3.webp",
     "img/quintoandar-895867409-4.webp",
     "img/quintoandar-895867409-5.webp"
-   ]
+   ],
+   "published_text": "15 dias",
+   "detailed": true,
+   "checked_at": "2026-12-03T20:03:18+00:00"
   },
   {
    "source": "quintoandar",
@@ -912,9 +982,9 @@
     "https://www.quintoandar.com.br/img/crop/landscape/540x360/893262900-841.1942059535213IMG8050.JPG",
     "https://www.quintoandar.com.br/img/crop/landscape/540x360/893262900-253.370729021459081047943023.jpg"
    ],
-   "description": "",
+   "description": "Alugue sem depender de ninguém! São 33m², com 1 banheiro e 1 vaga de garagem, não mobiliado, aceita animais de estimação, e fica próximo ao metrô.",
    "features": "Vista livre · Fechadura eletronica · Tomadas novas · Janela anti ruido · Espelho no banheiro · Cortinas black out · Armarios nos banheiros · Ar condicionado · Box · Chuveiro a gas · Pode ter animais de estimacao · Cortinas decorativas · Energia · Varanda · Rua silenciosa",
-   "published_at": null,
+   "published_at": "2026-10-29T11:29:49.000Z",
    "tags": [],
    "tier": "atencao",
    "total": 2638,
@@ -923,7 +993,7 @@
     "Com IPTU dá R$ 2.638; confira se sem o IPTU fica até R$ 2.600."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:14:11+00:00",
+   "last_seen": "2026-12-03T20:03:18+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-893262900-0.webp",
@@ -932,7 +1002,10 @@
     "img/quintoandar-893262900-3.webp",
     "img/quintoandar-893262900-4.webp",
     "img/quintoandar-893262900-5.webp"
-   ]
+   ],
+   "published_text": "1 mês",
+   "detailed": true,
+   "checked_at": "2026-12-03T20:03:18+00:00"
   },
   {
    "source": "quintoandar",
@@ -960,9 +1033,9 @@
     "https://www.quintoandar.com.br/img/crop/landscape/540x360/original893920388-973.6950721931803IMG6209.JPG",
     "https://www.quintoandar.com.br/img/crop/landscape/540x360/original893920388-551.5094924290288IMG6216.JPG"
    ],
-   "description": "",
+   "description": "Alugue sem depender de ninguém! São 39m², com 1 banheiro e sem vagas de garagem, não mobiliado, não aceita animais de estimação, e fica próximo ao metrô.",
    "features": "Vista livre · Fechadura eletronica · Churrasqueira · Tomadas novas · Janela anti ruido · Cortinas black out · Espelho no banheiro · Varal de roupas · Area de servico · Tanque · Cortinas decorativas · Energia · Varanda · Rede de protecao · Sol da manha",
-   "published_at": null,
+   "published_at": "2026-11-26T14:18:51.000Z",
    "tags": [
     "RENT_ON_TERMINATION",
     "RENT_ON_TERMINATION_RENTFLOW_ENABLED"
@@ -973,7 +1046,7 @@
     "Condomínio não informado no anúncio — confirme o valor antes."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:14:11+00:00",
+   "last_seen": "2026-12-03T20:03:18+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-893920388-0.webp",
@@ -982,176 +1055,10 @@
     "img/quintoandar-893920388-3.webp",
     "img/quintoandar-893920388-4.webp",
     "img/quintoandar-893920388-5.webp"
-   ]
-  },
-  {
-   "source": "quintoandar",
-   "id": "quintoandar-154534620",
-   "url": "https://www.quintoandar.com.br/imovel/154534620/alugar",
-   "title": "Apartamento — RUA DAS Carnaúbas",
-   "rent": 1580,
-   "condo": 880,
-   "condo_includes_iptu": true,
-   "iptu": null,
-   "total_site": 2460,
-   "area": 30,
-   "bedrooms": 1,
-   "parking": 1,
-   "neighborhood": "Águas Claras",
-   "region": "",
-   "address": "RUA DAS Carnaúbas",
-   "images": [
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3052552412-ATLAS-2ce26332-319a-48b2-8a77-1c63905e951c.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3052552412-ATLAS-9fa5636a-f8f1-447f-8a3c-a93ba28d2bf0.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3052552412-ATLAS-6826adfd-8b87-4a35-b1cb-6289f8a5b4ac.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3052552412-ATLAS-effe0f95-22a7-48a3-82ad-43244329c021.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3052552412-ATLAS-d30c23e2-8e43-4a5c-a792-63fa79cc502b.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3052552412-ATLAS-957c6af4-00f4-4507-ab1b-44605b83064b.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3052552412-ATLAS-05e32eb2-a89f-4491-aed0-fc6658ba1b24.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3052552412-ATLAS-40dcc047-3962-48da-b107-80f8a43f4d50.jpg"
    ],
-   "description": "",
-   "features": "Cozinha americana · Churrasqueira · Piscina · Quadra esportiva · Academia · Salao de festas · Sauna · Espaco gourmet na area comum · Perto de metro ou trem · Playground",
-   "published_at": null,
-   "tags": [
-    "CLASSIFIED"
-   ],
-   "tier": "ok",
-   "total": 2460,
-   "notes": [
-    "O QuintoAndar soma condomínio + IPTU (R$ 880). Sem o IPTU, o total real é um pouco menor."
-   ],
-   "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:07:53+00:00",
-   "source_name": "QuintoAndar",
-   "images_local": []
-  },
-  {
-   "source": "quintoandar",
-   "id": "quintoandar-154519457",
-   "url": "https://www.quintoandar.com.br/imovel/154519457/alugar",
-   "title": "Apartamento — Rua 3 Norte",
-   "rent": 1900,
-   "condo": 428,
-   "condo_includes_iptu": true,
-   "iptu": null,
-   "total_site": 2328,
-   "area": 36,
-   "bedrooms": 1,
-   "parking": 1,
-   "neighborhood": "Águas Claras",
-   "region": "",
-   "address": "Rua 3 Norte",
-   "images": [
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3052501750-ATLAS-cf4d048a-5eaa-4a98-89d4-f83d9f0cf051.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3052501750-ATLAS-6dacc91c-170b-4e48-b260-b7c28dd09dfe.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3052501750-ATLAS-8b7cc1a7-4b61-47fb-ace7-563a576067ce.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3052501750-ATLAS-96e19a80-ce1a-4e95-8aaa-ac1a9969091d.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3052501750-ATLAS-48ed9eaf-89be-4158-b014-dacf2e8a6f90.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3052501750-ATLAS-63eddd6c-019d-4a86-a798-ce5bed2034b6.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3052501750-ATLAS-0a165252-4c30-4d06-89eb-2a63d0b82fbb.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3052501750-ATLAS-427582f5-f284-4edf-948e-27d15a67f31c.jpg"
-   ],
-   "description": "",
-   "features": "Varanda · Churrasqueira · Piscina · Quadra esportiva · Academia · Salao de festas · Sauna · Gas encanado · Espaco gourmet na area comum · Perto de metro ou trem · Brinquedoteca · Playground · Salao de jogos",
-   "published_at": null,
-   "tags": [
-    "CLASSIFIED"
-   ],
-   "tier": "ok",
-   "total": 2328,
-   "notes": [
-    "O QuintoAndar soma condomínio + IPTU (R$ 428). Sem o IPTU, o total real é um pouco menor."
-   ],
-   "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
-   "source_name": "QuintoAndar",
-   "images_local": []
-  },
-  {
-   "source": "quintoandar",
-   "id": "quintoandar-128823106",
-   "url": "https://www.quintoandar.com.br/imovel/128823106/alugar",
-   "title": "Apartamento — Av. Araucarias lt 1735",
-   "rent": 1400,
-   "condo": 1070,
-   "condo_includes_iptu": true,
-   "iptu": null,
-   "total_site": 2470,
-   "area": 30,
-   "bedrooms": 1,
-   "parking": 1,
-   "neighborhood": "Águas Claras",
-   "region": "",
-   "address": "Av. Araucarias lt 1735",
-   "images": [
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:2960032724-ATLAS-56559015-ce9e-4461-bdce-e4b5a32e49f4.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:2960032724-ATLAS-64213c35-e851-40db-ac0d-0efb27c54a2f.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:2960032724-ATLAS-dc11e027-1a26-4cab-9537-a154b3eb2fb0.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:2960032724-ATLAS-20ac3e7d-e94f-4b11-baf6-694bb85977ab.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:2960032724-ATLAS-d4f01a17-89ad-46b4-a51f-8bef84bef502.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:2960032724-ATLAS-88e36f52-b65d-4e48-91ad-6b7d826c654f.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:2960032724-ATLAS-9c0ef87b-48b1-42e3-bc6b-70fe96312241.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:2960032724-ATLAS-4dcaa6ac-92f5-4e01-9bbe-a0c839f0e67f.jpg"
-   ],
-   "description": "",
-   "features": "Pode ter animais de estimacao · Cozinha americana · Piscina · Academia · Salao de festas · Sauna · Lavanderia no predio · Perto de metro ou trem",
-   "published_at": null,
-   "tags": [
-    "CLASSIFIED"
-   ],
-   "tier": "ok",
-   "total": 2470,
-   "notes": [
-    "O QuintoAndar soma condomínio + IPTU (R$ 1.070). Sem o IPTU, o total real é um pouco menor."
-   ],
-   "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:01:20+00:00",
-   "source_name": "QuintoAndar",
-   "images_local": []
-  },
-  {
-   "source": "quintoandar",
-   "id": "quintoandar-153284991",
-   "url": "https://www.quintoandar.com.br/imovel/153284991/alugar",
-   "title": "Apartamento — Avenida Avenida DAS Araucarias",
-   "rent": 2200,
-   "condo": 600,
-   "condo_includes_iptu": true,
-   "iptu": null,
-   "total_site": 2800,
-   "area": 40,
-   "bedrooms": 1,
-   "parking": 1,
-   "neighborhood": "Águas Claras",
-   "region": "",
-   "address": "Avenida Avenida DAS Araucarias",
-   "images": [
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3050416854-ATLAS-c0c5da8e-d7b3-4fe1-a85f-d9ce9a994efd.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3050416854-ATLAS-f80d4d2e-fe82-49d3-ab94-775bab922a4f.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3050416854-ATLAS-6cf1f2f7-3c23-40f7-be98-18720d44421f.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3050416854-ATLAS-aa8cea3e-8f36-4c22-a193-d49914df1f7e.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3050416854-ATLAS-4f7cd45e-77f8-4587-b4be-a37b2d7d139c.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3050416854-ATLAS-f5678f00-a46f-470e-8399-096a62db6f4d.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3050416854-ATLAS-e9ff1d5b-1dbb-45ae-b484-1db752555dab.jpg",
-    "https://www.quintoandar.com.br/img/crop/landscape/540x360/https://quintoandar.com.br/img/v2/med/photo/navent_houses:3050416854-ATLAS-fa38f054-d0a6-4bbd-92b8-9a0883fdd569.jpg"
-   ],
-   "description": "",
-   "features": "Varanda · Pode ter animais de estimacao · Ar condicionado · Churrasqueira · Piscina · Quadra esportiva · Academia · Salao de festas · Sauna · Lavanderia no predio · Espaco gourmet na area comum · Perto de metro ou trem · Brinquedoteca · Playground · Salao de jogos",
-   "published_at": null,
-   "tags": [
-    "CLASSIFIED"
-   ],
-   "tier": "atencao",
-   "total": 2800,
-   "notes": [
-    "O QuintoAndar soma condomínio + IPTU (R$ 600). Sem o IPTU, o total real é um pouco menor.",
-    "Com IPTU dá R$ 2.800; confira se sem o IPTU fica até R$ 2.600."
-   ],
-   "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-02T21:14:11+00:00",
-   "source_name": "QuintoAndar",
-   "images_local": []
+   "published_text": "7 dias",
+   "detailed": true,
+   "checked_at": "2026-12-03T20:03:18+00:00"
   }
  ],
  "seen": {
@@ -1206,15 +1113,24 @@
   "chavesnamao-49079879": "2026-12-02T21:01:20+00:00",
   "chavesnamao-48831228": "2026-12-02T21:01:20+00:00",
   "quintoandar-128286131": "2026-12-02T21:07:53+00:00",
-  "quintoandar-154105803": "2026-12-02T21:14:11+00:00"
+  "quintoandar-154105803": "2026-12-02T21:14:11+00:00",
+  "quintoandar-111184546": "2026-12-03T20:03:18+00:00",
+  "quintoandar-101673031": "2026-12-03T20:03:18+00:00",
+  "quintoandar-128263476": "2026-12-03T20:03:18+00:00",
+  "quintoandar-128263479": "2026-12-03T20:03:18+00:00",
+  "quintoandar-128263475": "2026-12-03T20:03:18+00:00",
+  "quintoandar-128263477": "2026-12-03T20:03:18+00:00",
+  "quintoandar-128263482": "2026-12-03T20:03:18+00:00",
+  "quintoandar-895898437": "2026-12-03T20:03:18+00:00",
+  "quintoandar-151767241": "2026-12-03T20:03:18+00:00"
  },
  "sources": {
   "olx": {
    "name": "OLX",
    "status": "bloqueado",
-   "checked_at": "2026-12-02T21:14:11+00:00",
+   "checked_at": "2026-12-03T20:03:18+00:00",
    "last_ok": "2026-12-02T20:21:37+00:00",
-   "fails": 4,
+   "fails": 5,
    "read": 0,
    "in_area": 0,
    "alerted": true
@@ -1222,35 +1138,35 @@
   "quintoandar": {
    "name": "QuintoAndar",
    "status": "ok",
-   "checked_at": "2026-12-02T21:14:11+00:00",
-   "last_ok": "2026-12-02T21:14:11+00:00",
+   "checked_at": "2026-12-03T20:03:18+00:00",
+   "last_ok": "2026-12-03T20:03:18+00:00",
    "fails": 0,
    "read": 48,
-   "in_area": 29,
+   "in_area": 31,
    "alerted": false
   },
   "zap": {
    "name": "ZAP Imóveis",
    "status": "bloqueado",
-   "checked_at": "2026-12-02T21:14:11+00:00",
+   "checked_at": "2026-12-03T20:03:18+00:00",
    "last_ok": null,
-   "fails": 3,
+   "fails": 4,
    "read": 0,
    "in_area": 0,
-   "alerted": false
+   "alerted": true
   },
   "chavesnamao": {
    "name": "Chaves na Mão",
-   "status": "ok",
-   "checked_at": "2026-12-02T21:14:11+00:00",
+   "status": "bloqueado",
+   "checked_at": "2026-12-03T20:03:18+00:00",
    "last_ok": "2026-12-02T21:14:11+00:00",
-   "fails": 0,
-   "read": 30,
-   "in_area": 8,
+   "fails": 1,
+   "read": 0,
+   "in_area": 0,
    "alerted": false
   }
  },
- "updated_at": "2026-12-02T21:14:11+00:00",
+ "updated_at": "2026-12-03T20:03:18+00:00",
  "seeded": true,
  "config": {
   "ideal": 2570,
