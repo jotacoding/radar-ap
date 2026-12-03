@@ -232,12 +232,14 @@ function montarAnuncio(site, url, depois, bloco, blocoHtml, recebido) {
   const quartos = achar(/(\d+)\s*(?:quartos?|qtos?|dorm)/i);
   const vagas = achar(/(\d+)\s*vagas?/i);
   const area = achar(/(\d{2,3})\s*m(?:²|2\b|\s+2\b)/i);
-  // endereço: o trecho antes de ", Brasília" (sem os preços)
+  // endereço: depois do preço vem "Rua/Quadra Bairro, Cidade" e logo em seguida a área ou os quartos.
+  // Ex.: "R$ 2.400 + 621 condominio C 6 Taguatinga Centro, Taguatinga 62 m 2 2 dorm."
   const semPreco = depois.replace(/R\$\s*[\d.,]+(?:\s*\+\s*(?:R\$\s*)?[\d.,]+\s*(?:de\s+)?condom[ií]nio)?\s*\+?/gi, '|');
-  const end = (semPreco.match(/\|\s*([^|]{3,90}?),\s*(?:Bras[ií]lia|DF)\b/i) || [])[1] || '';
-  const endereco = end.replace(/n[ãa]o especificado/i, '').replace(/\s+/g, ' ').trim();
-  const local = (endereco + ' ' + depois).toLowerCase();
-  const ehAguasClaras = /[áa]guas claras/.test(local);
+  const loc = semPreco.match(/\|\s*([^|,]{2,80}?(?:,[^|,]{2,60}?)?),\s*([A-Za-zÀ-ÿ'. ]{3,40}?)\s*(?=\d+\s*(?:m\s*2\b|m²|dorm|quartos?|ban|vagas?)|Veja|Ver an|$)/i);
+  const rua = loc ? loc[1].replace(/n[ãa]o especificado/i, '').replace(/\s+/g, ' ').trim() : '';
+  const cidade = loc ? loc[2].trim() : '';
+  const endereco = loc ? [rua, cidade].filter(Boolean).join(', ') : '';
+  const ehAguasClaras = /[áa]guas claras/i.test(loc ? loc[0] : depois);
   // foto: imagens do bloco do anúncio, ignorando logos e ícones
   const imgs = [];
   const imgRe = /<img[^>]+src\s*=\s*["']([^"']+)["'][^>]*>/gi;
@@ -266,10 +268,10 @@ function montarAnuncio(site, url, depois, bloco, blocoHtml, recebido) {
     bedrooms: quartos ? Number(quartos[1]) : null,
     parking: vagas ? Number(vagas[1]) : null,
     area: area ? Number(area[1]) : null,
-    neighborhood: ehAguasClaras ? 'Águas Claras' : (endereco.split(',').pop() || '').trim(),
+    neighborhood: ehAguasClaras ? 'Águas Claras' : cidade,
     address: endereco,
     em_aguas_claras: ehAguasClaras,
-    local_conhecido: !!endereco,
+    local_conhecido: !!cidade,
     images: imgs.slice(0, 3),
     description: '',
     features: '',
