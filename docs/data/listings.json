@@ -1,6 +1,39 @@
 {
  "listings": [
   {
+   "source": "chavesnamao",
+   "id": "chavesnamao-41000986",
+   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-df-brasilia-aguas-claras-32m2-RS1890/id-41000986/",
+   "title": "Apartamento para Aluguel - Águas Claras, 1 Quarto,  32 m² - Brasília",
+   "rent": 1890,
+   "condo": 465,
+   "iptu": null,
+   "area": 32,
+   "bedrooms": 1,
+   "parking": null,
+   "neighborhood": "Águas Claras, Brasília",
+   "address": "Rua Babaçu",
+   "images": [
+    "https://www.chavesnamao.com.br/imn/0400X0262/N/60/imoveis/889845/41000986/df-brasilia-aguas-claras-rua-babacu-apartamento-para-alugar-1-quarto-6adc4522-1.jpg",
+    "https://www.chavesnamao.com.br/imn/0400x0262/N/75/imoveis/889845/41000986/df-brasilia-aguas-claras-rua-babacu-apartamento-para-alugar-1-quarto-6adc4522-2.jpg"
+   ],
+   "description": "Alugar Apartamento na Rua Babaçu, Águas Claras em Brasília por R$ 1.890 com 1 quarto e com 32m². Falar com QUINTOANDAR, ref: 892991227.",
+   "features": "",
+   "published_at": "2026-03-31T14:27:48.000Z",
+   "detailed": true,
+   "checked_at": "2026-12-03T20:21:28+00:00",
+   "tier": "ok",
+   "total": 2355,
+   "notes": [],
+   "first_seen": "2026-12-03T20:19:57+00:00",
+   "last_seen": "2026-12-03T20:19:57+00:00",
+   "source_name": "Chaves na Mão",
+   "images_local": [
+    "img/chavesnamao-41000986-0.webp",
+    "img/chavesnamao-41000986-1.webp"
+   ]
+  },
+  {
    "source": "quintoandar",
    "id": "quintoandar-895898437",
    "url": "https://www.quintoandar.com.br/imovel/895898437/alugar",
@@ -43,7 +76,7 @@
     "Com IPTU dá R$ 2.799; confira se sem o IPTU fica até R$ 2.600."
    ],
    "first_seen": "2026-12-03T20:03:18+00:00",
-   "last_seen": "2026-12-03T20:03:18+00:00",
+   "last_seen": "2026-12-03T20:19:57+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-895898437-0.webp",
@@ -79,7 +112,7 @@
    "total": 2569,
    "notes": [],
    "first_seen": "2026-12-02T21:01:20+00:00",
-   "last_seen": "2026-12-02T21:14:11+00:00",
+   "last_seen": "2026-12-03T20:19:57+00:00",
    "source_name": "Chaves na Mão",
    "images_local": [
     "img/chavesnamao-42934989-0.webp",
@@ -112,12 +145,13 @@
    "total": 2409,
    "notes": [],
    "first_seen": "2026-12-02T21:01:20+00:00",
-   "last_seen": "2026-12-02T21:14:11+00:00",
+   "last_seen": "2026-12-03T20:19:57+00:00",
    "source_name": "Chaves na Mão",
    "images_local": [
     "img/chavesnamao-43642163-0.webp",
     "img/chavesnamao-43642163-1.webp"
-   ]
+   ],
+   "checked_at": "2026-12-03T20:19:57+00:00"
   },
   {
    "source": "chavesnamao",
@@ -144,12 +178,13 @@
    "total": 2447,
    "notes": [],
    "first_seen": "2026-12-02T21:01:20+00:00",
-   "last_seen": "2026-12-02T21:14:11+00:00",
+   "last_seen": "2026-12-03T20:19:57+00:00",
    "source_name": "Chaves na Mão",
    "images_local": [
     "img/chavesnamao-47637612-0.webp",
     "img/chavesnamao-47637612-1.webp"
-   ]
+   ],
+   "checked_at": "2026-12-03T20:19:57+00:00"
   },
   {
    "source": "olx",
@@ -191,7 +226,8 @@
     "img/olx-1557971012-3.webp",
     "img/olx-1557971012-4.webp",
     "img/olx-1557971012-5.webp"
-   ]
+   ],
+   "checked_at": "2026-12-03T20:19:57+00:00"
   },
   {
    "source": "olx",
@@ -233,7 +269,8 @@
     "img/olx-1557779989-3.webp",
     "img/olx-1557779989-4.webp",
     "img/olx-1557779989-5.webp"
-   ]
+   ],
+   "checked_at": "2026-12-03T20:19:57+00:00"
   },
   {
    "source": "olx",
@@ -277,7 +314,8 @@
     "img/olx-1556923706-3.webp",
     "img/olx-1556923706-4.webp",
     "img/olx-1556923706-5.webp"
-   ]
+   ],
+   "checked_at": "2026-12-03T20:19:57+00:00"
   },
   {
    "source": "olx",
@@ -319,7 +357,8 @@
     "img/olx-1557563376-3.webp",
     "img/olx-1557563376-4.webp",
     "img/olx-1557563376-5.webp"
-   ]
+   ],
+   "checked_at": "2026-12-03T20:19:57+00:00"
   },
   {
    "source": "olx",
@@ -361,7 +400,8 @@
     "img/olx-1557557658-3.webp",
     "img/olx-1557557658-4.webp",
     "img/olx-1557557658-5.webp"
-   ]
+   ],
+   "checked_at": "2026-12-03T20:19:57+00:00"
   },
   {
    "source": "olx",
@@ -403,7 +443,8 @@
     "img/olx-1557506983-3.webp",
     "img/olx-1557506983-4.webp",
     "img/olx-1557506983-5.webp"
-   ]
+   ],
+   "checked_at": "2026-12-03T20:19:57+00:00"
   },
   {
    "source": "olx",
@@ -447,7 +488,8 @@
     "img/olx-1535340674-3.webp",
     "img/olx-1535340674-4.webp",
     "img/olx-1535340674-5.webp"
-   ]
+   ],
+   "checked_at": "2026-12-03T20:19:57+00:00"
   },
   {
    "source": "olx",
@@ -491,7 +533,8 @@
     "img/olx-1557338666-3.webp",
     "img/olx-1557338666-4.webp",
     "img/olx-1557338666-5.webp"
-   ]
+   ],
+   "checked_at": "2026-12-03T20:19:57+00:00"
   },
   {
    "source": "quintoandar",
@@ -531,7 +574,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 456). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-03T20:03:18+00:00",
+   "last_seen": "2026-12-03T20:19:57+00:00",
    "source_name": "QuintoAndar",
    "published_text": "13 dias",
    "detailed": true,
@@ -543,7 +586,8 @@
     "img/quintoandar-895777135-3.webp",
     "img/quintoandar-895777135-4.webp",
     "img/quintoandar-895777135-5.webp"
-   ]
+   ],
+   "checked_at": "2026-12-03T20:19:57+00:00"
   },
   {
    "source": "quintoandar",
@@ -580,7 +624,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 522). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-03T20:03:18+00:00",
+   "last_seen": "2026-12-03T20:19:57+00:00",
    "source_name": "QuintoAndar",
    "published_text": "2 horas",
    "detailed": true,
@@ -631,7 +675,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 548). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-03T20:03:18+00:00",
+   "last_seen": "2026-12-03T20:19:57+00:00",
    "source_name": "QuintoAndar",
    "published_text": "8 dias",
    "detailed": true,
@@ -684,7 +728,7 @@
     "Condomínio não informado no anúncio — confirme o valor antes."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-03T20:03:18+00:00",
+   "last_seen": "2026-12-03T20:19:57+00:00",
    "source_name": "QuintoAndar",
    "published_text": "6 dias",
    "detailed": true,
@@ -736,7 +780,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 456). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-03T20:03:18+00:00",
+   "last_seen": "2026-12-03T20:19:57+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-895777135-0.webp",
@@ -785,7 +829,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 522). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-03T20:03:18+00:00",
+   "last_seen": "2026-12-03T20:19:57+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-892991227-0.webp",
@@ -837,7 +881,7 @@
     "Com IPTU dá R$ 2.776; confira se sem o IPTU fica até R$ 2.600."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-03T20:03:18+00:00",
+   "last_seen": "2026-12-03T20:19:57+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-892944912-0.webp",
@@ -889,7 +933,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 548). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-03T20:03:18+00:00",
+   "last_seen": "2026-12-03T20:19:57+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-894967476-0.webp",
@@ -942,7 +986,7 @@
     "Com IPTU dá R$ 2.780; confira se sem o IPTU fica até R$ 2.600."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-03T20:03:18+00:00",
+   "last_seen": "2026-12-03T20:19:57+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-895867409-0.webp",
@@ -993,7 +1037,7 @@
     "Com IPTU dá R$ 2.638; confira se sem o IPTU fica até R$ 2.600."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-03T20:03:18+00:00",
+   "last_seen": "2026-12-03T20:19:57+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-893262900-0.webp",
@@ -1046,7 +1090,7 @@
     "Condomínio não informado no anúncio — confirme o valor antes."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-03T20:03:18+00:00",
+   "last_seen": "2026-12-03T20:19:57+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-893920388-0.webp",
@@ -1122,15 +1166,16 @@
   "quintoandar-128263477": "2026-12-03T20:03:18+00:00",
   "quintoandar-128263482": "2026-12-03T20:03:18+00:00",
   "quintoandar-895898437": "2026-12-03T20:03:18+00:00",
-  "quintoandar-151767241": "2026-12-03T20:03:18+00:00"
+  "quintoandar-151767241": "2026-12-03T20:03:18+00:00",
+  "chavesnamao-41000986": "2026-12-03T20:19:57+00:00"
  },
  "sources": {
   "olx": {
    "name": "OLX",
    "status": "bloqueado",
-   "checked_at": "2026-12-03T20:03:18+00:00",
+   "checked_at": "2026-12-03T20:19:57+00:00",
    "last_ok": "2026-12-02T20:21:37+00:00",
-   "fails": 5,
+   "fails": 6,
    "read": 0,
    "in_area": 0,
    "alerted": true
@@ -1138,8 +1183,8 @@
   "quintoandar": {
    "name": "QuintoAndar",
    "status": "ok",
-   "checked_at": "2026-12-03T20:03:18+00:00",
-   "last_ok": "2026-12-03T20:03:18+00:00",
+   "checked_at": "2026-12-03T20:19:57+00:00",
+   "last_ok": "2026-12-03T20:19:57+00:00",
    "fails": 0,
    "read": 48,
    "in_area": 31,
@@ -1148,25 +1193,25 @@
   "zap": {
    "name": "ZAP Imóveis",
    "status": "bloqueado",
-   "checked_at": "2026-12-03T20:03:18+00:00",
+   "checked_at": "2026-12-03T20:19:57+00:00",
    "last_ok": null,
-   "fails": 4,
+   "fails": 5,
    "read": 0,
    "in_area": 0,
    "alerted": true
   },
   "chavesnamao": {
    "name": "Chaves na Mão",
-   "status": "bloqueado",
-   "checked_at": "2026-12-03T20:03:18+00:00",
-   "last_ok": "2026-12-02T21:14:11+00:00",
-   "fails": 1,
-   "read": 0,
-   "in_area": 0,
+   "status": "ok",
+   "checked_at": "2026-12-03T20:19:57+00:00",
+   "last_ok": "2026-12-03T20:19:57+00:00",
+   "fails": 0,
+   "read": 30,
+   "in_area": 9,
    "alerted": false
   }
  },
- "updated_at": "2026-12-03T20:03:18+00:00",
+ "updated_at": "2026-12-03T20:19:57+00:00",
  "seeded": true,
  "config": {
   "ideal": 2570,
