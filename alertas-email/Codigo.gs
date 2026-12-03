@@ -97,6 +97,8 @@ function extrairAnuncios(msg) {
     const href = m[1].replace(/&amp;/g, '&');
     links.push({ href: href, pos: m.index });
   }
+  // Descobre, em ordem, a que anúncio cada link leva
+  const ocorrencias = [];
   links.forEach(l => {
     let url = l.href;
     let site = casarSite(url);
@@ -104,13 +106,34 @@ function extrairAnuncios(msg) {
       url = resolverRedirecionamento(url);
       site = url && casarSite(url);
     }
-    if (!site) return;
-    const id = site.fonte + '-' + site.id;
-    if (encontrados[id]) return;
-    const trecho = textoEmVolta(html, l.pos);
-    encontrados[id] = montarAnuncio(site, url, trecho, html, l.pos, recebido);
+    if (site) ocorrencias.push({ site: site, id: site.fonte + '-' + site.id, pos: l.pos });
   });
-  return Object.keys(encontrados).map(k => encontrados[k]);
+
+  // Agrupa: cada anúncio vai da 1ª à última menção dele no e-mail
+  const ordem = [];
+  ocorrencias.forEach(o => {
+    if (!encontrados[o.id]) { encontrados[o.id] = { site: o.site, ini: o.pos, fim: o.pos }; ordem.push(o.id); }
+    else encontrados[o.id].fim = o.pos;
+  });
+
+  // O bloco de cada anúncio vai do fim do anterior até o começo do próximo,
+  // para o preço e a foto de um não se misturarem com os do vizinho
+  return ordem.map((id, k) => {
+    const e = encontrados[id];
+    const ant = k > 0 ? encontrados[ordem[k - 1]].fim : Math.max(0, e.ini - 2500);
+    const prox = k < ordem.length - 1 ? encontrados[ordem[k + 1]].ini : Math.min(html.length, e.fim + 3000);
+    const depois = limparHtml(html.slice(e.ini, prox));
+    const bloco = limparHtml(html.slice(ant, prox));
+    return montarAnuncio(e.site, e.site.url, depois, bloco, html.slice(ant, prox), recebido);
+  });
+}
+
+function limparHtml(s) {
+  return s
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#36;/g, '$')
+    .replace(/\s+/g, ' ').trim();
 }
 
 function casarSite(url) {
@@ -144,44 +167,35 @@ function resolverRedirecionamento(url) {
   return ok || null;
 }
 
-/** Texto do "card" do anúncio no e-mail: o trecho de HTML em volta do link, sem tags. */
-function textoEmVolta(html, pos) {
-  const ini = Math.max(0, html.lastIndexOf('<table', Math.max(0, pos - 200)) - 1500);
-  const fim = Math.min(html.length, pos + 2500);
-  return html.slice(ini, fim)
-    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#36;/g, '$')
-    .replace(/\s+/g, ' ').trim();
-}
-
 function numero(s) {
   if (!s) return null;
   const n = Number(String(s).replace(/\./g, '').replace(/,\d{1,2}$/, '').replace(/\D/g, ''));
   return isNaN(n) || !n ? null : n;
 }
 
-function montarAnuncio(site, url, texto, html, pos, recebido) {
-  const condo = texto.match(/cond(?:om[ií]nio|\.)?\s*:?\s*R\$\s*([\d.,]+)/i);
-  const iptu = texto.match(/IPTU\s*:?\s*R\$\s*([\d.,]+)/i);
+function montarAnuncio(site, url, depois, bloco, blocoHtml, recebido) {
+  // preço: primeiro no texto logo depois do link; se não tiver, no bloco inteiro do anúncio
+  const achar = re => depois.match(re) || bloco.match(re);
+  const condo = achar(/cond(?:om[ií]nio|\.)?\s*:?\s*R\$\s*([\d.,]+)/i);
+  const iptu = achar(/IPTU\s*:?\s*R\$\s*([\d.,]+)/i);
   // aluguel: o primeiro R$ que não é condomínio nem IPTU
-  const semExtras = texto.replace(/(cond(?:om[ií]nio|\.)?|IPTU)\s*:?\s*R\$\s*[\d.,]+/gi, ' ');
-  const aluguel = semExtras.match(/R\$\s*([\d.,]+)/);
-  const quartos = texto.match(/(\d+)\s*(?:quartos?|qtos?|dorm)/i);
-  const vagas = texto.match(/(\d+)\s*vagas?/i);
-  const area = texto.match(/(\d{2,3})\s*m²/i);
-  // foto: a imagem mais próxima antes do link, ignorando logos e ícones
-  const antes = html.slice(Math.max(0, pos - 3000), pos + 600);
+  const tira = s => s.replace(/(cond(?:om[ií]nio|\.)?|IPTU)\s*:?\s*R\$\s*[\d.,]+/gi, ' ');
+  const aluguel = tira(depois).match(/R\$\s*([\d.,]+)/) || tira(bloco).match(/R\$\s*([\d.,]+)/);
+  const quartos = achar(/(\d+)\s*(?:quartos?|qtos?|dorm)/i);
+  const vagas = achar(/(\d+)\s*vagas?/i);
+  const area = achar(/(\d{2,3})\s*m²/i);
+  const texto = bloco;
+  // foto: imagens do bloco do anúncio, ignorando logos e ícones
   const imgs = [];
   const imgRe = /<img[^>]+src\s*=\s*["']([^"']+)["'][^>]*>/gi;
   let im;
-  while ((im = imgRe.exec(antes)) !== null) {
+  while ((im = imgRe.exec(blocoHtml)) !== null) {
     const src = im[1].replace(/&amp;/g, '&');
     if (/logo|icon|pixel|tracking|spacer|badge|app-?store|google-?play|1x1/i.test(src)) continue;
     if (/width\s*=\s*["']?(\d+)/i.test(im[0]) && Number(RegExp.$1) < 80) continue;
     imgs.push(src);
   }
-  const titulo = (texto.match(/((?:Apartamento|Kitnet|Studio|Cobertura|Flat)[^R$]{5,90})/i) || [])[1] || ('Anúncio no ' + site.nome);
+  const titulo = (depois.match(/((?:Apartamento|Apto|Kitnet|Studio|Cobertura|Flat)[^R$]{5,90})/i) || texto.match(/((?:Apartamento|Kitnet|Studio|Cobertura|Flat)[^R$]{5,90})/i) || [])[1] || ('Anúncio no ' + site.nome);
   return {
     source: site.fonte,
     source_name: site.nome,
@@ -196,7 +210,7 @@ function montarAnuncio(site, url, texto, html, pos, recebido) {
     area: area ? Number(area[1]) : null,
     neighborhood: /águas claras|aguas claras/i.test(texto) ? 'Águas Claras' : '',
     address: '',
-    images: imgs.slice(-3).reverse(),
+    images: imgs.slice(0, 3),
     description: '',
     features: '',
     published_at: recebido,
