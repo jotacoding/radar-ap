@@ -199,7 +199,9 @@ function montarAnuncio(site, url, depois, bloco, blocoHtml, recebido) {
     if (/width\s*=\s*["']?(\d+)/i.test(im[0]) && Number(RegExp.$1) < 80) continue;
     imgs.push(src);
   }
-  const titulo = (depois.match(/((?:Apartamento|Apto|Kitnet|Studio|Cobertura|Flat)(?:(?!R$)[^|]){5,90}?(?=s+R$|s*$|s+d+s*m²))/i) || texto.match(/((?:Apartamento|Kitnet|Studio|Cobertura|Flat)(?:(?!R$)[^|]){5,90}?(?=s+R$|s*$|s+d+s*m²))/i) || [])[1] || ('Anúncio no ' + site.nome);
+  // título: do tipo do imóvel até o primeiro preço (R$), no máximo 90 letras
+  const TITULO_RE = /((?:Apartamento|Apto|Kitnet|Studio|Cobertura|Flat)[\s\S]{3,90}?)(?=\s*R\$|$)/i;
+  const titulo = ((depois.match(TITULO_RE) || [])[1] || ('Anúncio no ' + site.nome)).trim();
   return {
     source: site.fonte,
     source_name: site.nome,
