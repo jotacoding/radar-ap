@@ -122,7 +122,9 @@ function extrairAnuncios(msg) {
     const e = encontrados[id];
     const ant = k > 0 ? encontrados[ordem[k - 1]].fim : Math.max(0, e.ini - 2500);
     const prox = k < ordem.length - 1 ? encontrados[ordem[k + 1]].ini : Math.min(html.length, e.fim + 3000);
-    const depois = limparHtml(html.slice(e.ini, prox));
+    // começa depois do fechamento da tag <a ...> (senão o endereço do link vira "texto")
+    const fimTag = html.indexOf('>', e.ini);
+    const depois = limparHtml(html.slice(fimTag > 0 && fimTag < prox ? fimTag + 1 : e.ini, prox));
     const bloco = limparHtml(html.slice(ant, prox));
     return montarAnuncio(e.site, e.site.url, depois, bloco, html.slice(ant, prox), recebido);
   });
@@ -175,7 +177,9 @@ function numero(s) {
 
 function montarAnuncio(site, url, depois, bloco, blocoHtml, recebido) {
   // preço: primeiro no texto logo depois do link; se não tiver, no bloco inteiro do anúncio
-  const achar = re => depois.match(re) || bloco.match(re);
+  // Os dados do anúncio vêm depois do link dele; o bloco inteiro (que pode ter sobras do
+  // anúncio anterior) só é usado para o aluguel, quando nada aparece depois do link.
+  const achar = re => depois.match(re);
   const condo = achar(/cond(?:om[ií]nio|\.)?\s*:?\s*R\$\s*([\d.,]+)/i);
   const iptu = achar(/IPTU\s*:?\s*R\$\s*([\d.,]+)/i);
   // aluguel: o primeiro R$ que não é condomínio nem IPTU
