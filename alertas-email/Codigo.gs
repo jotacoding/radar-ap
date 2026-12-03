@@ -163,7 +163,7 @@ function extrairAnuncios(msg) {
   return ordem.map((id, k) => {
     const e = encontrados[id];
     const ant = k > 0 ? encontrados[ordem[k - 1]].fim : Math.max(0, e.ini - 2500);
-    const prox = k < ordem.length - 1 ? encontrados[ordem[k + 1]].ini : Math.min(html.length, e.fim + 3000);
+    const prox = k < ordem.length - 1 ? encontrados[ordem[k + 1]].ini : Math.min(html.length, e.fim + 12000);
     // começa depois do fechamento da tag <a ...> (senão o endereço do link vira "texto")
     const fimTag = html.indexOf('>', e.ini);
     const depois = limparHtml(html.slice(fimTag > 0 && fimTag < prox ? fimTag + 1 : e.ini, prox));
@@ -350,7 +350,7 @@ function salvarNoSite(novos) {
     const limite = new Date(Date.now() - 30 * 24 * 3600 * 1000).toISOString();
     const porId = {};
     (dados.listings || []).filter(x => (x.first_seen || '') >= limite).forEach(x => { porId[x.id] = x; });
-    novos.forEach(n => { if (!porId[n.id]) porId[n.id] = Object.assign({ first_seen: agora, last_seen: agora }, n); });
+    novos.forEach(n => { const v = porId[n.id]; porId[n.id] = Object.assign({ first_seen: v ? v.first_seen : agora, last_seen: agora }, n); });
     dados.listings = Object.keys(porId).map(k => porId[k]).sort((a, b) => (b.first_seen || '').localeCompare(a.first_seen || ''));
     dados.updated_at = agora;
     const corpo = { message: 'alertas por e-mail: ' + novos.length + ' anúncio(s)', content: Utilities.base64Encode(JSON.stringify(dados, null, 1), Utilities.Charset.UTF_8) };
