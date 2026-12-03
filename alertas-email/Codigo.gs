@@ -2,7 +2,7 @@
  * Radar Águas Claras — leitor dos alertas por e-mail
  * ==================================================
  * Roda na sua conta Google (Google Apps Script), de graça, 24 horas.
- * A cada 5 minutos lê os e-mails de alerta que o DF Imóveis, a OLX, o ZAP e o
+ * A cada 5 minutos lê os e-mails de alerta que o DF Imóveis, a OLX, o ZAP, o Imóvelweb e o
  * Viva Real mandam para você, aplica a regra de preço (aluguel + condomínio,
  * IPTU fora), avisa no WhatsApp e coloca o anúncio no site do radar.
  *
@@ -22,13 +22,14 @@ const URL_SITE = 'https://jotacoding.github.io/radar-ap/';
 const ETIQUETA = 'radar-processado';
 
 // Remetentes dos alertas. Se algum alerta chegar de outro endereço, acrescente aqui.
-const BUSCA = '(from:dfimoveis.com.br OR from:olx.com.br OR from:zapimoveis.com.br OR from:vivareal.com.br OR from:grupozap.com OR from:olxbrasil.com.br) newer_than:3d -label:' + ETIQUETA;
+const BUSCA = '(from:dfimoveis.com.br OR from:olx.com.br OR from:zapimoveis.com.br OR from:vivareal.com.br OR from:grupozap.com OR from:olxbrasil.com.br OR from:imovelweb.com.br OR from:navent.com) newer_than:3d -label:' + ETIQUETA;
 
 const SITES = [
   { fonte: 'dfimoveis', nome: 'DF Imóveis', re: /https?:\/\/(?:www\.)?dfimoveis\.com\.br\/imovel\/[^\s"'<>?#]+?-(\d+)(?=[\/?#"'<\s]|$)/i },
   { fonte: 'olx', nome: 'OLX', re: /https?:\/\/[a-z]{2}\.olx\.com\.br\/[^\s"'<>?#]+?-(\d{8,})(?=[\/?#"'<\s]|$)/i },
   { fonte: 'zap', nome: 'ZAP Imóveis', re: /https?:\/\/(?:www\.)?zapimoveis\.com\.br\/imovel\/[^\s"'<>?#]*?id-(\d+)/i },
   { fonte: 'vivareal', nome: 'Viva Real', re: /https?:\/\/(?:www\.)?vivareal\.com\.br\/imovel\/[^\s"'<>?#]*?id-(\d+)/i },
+  { fonte: 'imovelweb', nome: 'Imóvelweb', re: /https?:\/\/(?:www\.)?imovelweb\.com\.br\/propriedades\/[^\s"'<>?#]+?-(\d{6,})\.html/i },
 ];
 
 // ------------------------------------------------------------------ instalação

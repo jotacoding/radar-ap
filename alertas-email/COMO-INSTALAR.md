@@ -1,6 +1,6 @@
-# DF Imóveis, OLX e ZAP no WhatsApp, 24 horas
+# DF Imóveis, OLX, ZAP e Imóvelweb no WhatsApp, 24 horas
 
-Esses três sites bloqueiam robôs, mas **eles mesmos mandam alertas de anúncios novos por e-mail**.
+Esses sites bloqueiam robôs, mas **eles mesmos mandam alertas de anúncios novos por e-mail**.
 O script `Codigo.gs` roda de graça na sua conta Google, lê esses e-mails a cada 5 minutos, aplica a
 regra de preço (aluguel + condomínio até R$ 2.570; até R$ 2.600 com observação; IPTU fora), avisa no
 WhatsApp e coloca o anúncio no site do radar. Ele não acessa os sites dos anúncios, então não é bloqueado.
@@ -13,6 +13,7 @@ Busca em todos: **Águas Claras, aluguel, apartamento, até R$ 2.600**.
 - **OLX:** faça a busca, clique em **Salvar busca** e ligue as notificações **por e-mail**.
 - **ZAP Imóveis:** faça a busca e clique em **Criar alerta** (ou "Salvar busca", com aviso por e-mail).
 - **Viva Real** (opcional, mesmo grupo do ZAP): igual ao ZAP.
+- **Imóvelweb:** faça a busca e clique em **Criar alerta** (o sininho), com aviso por e-mail.
 
 Se puder, escolha a frequência **imediata**/"assim que houver novidade".
 

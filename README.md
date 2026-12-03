@@ -55,7 +55,7 @@ Pronto: ele roda sozinho a cada 15 minutos, mesmo com seu computador desligado.
 
 ---
 
-## DF Imóveis, OLX e ZAP pelos alertas por e-mail
+## DF Imóveis, OLX, ZAP e Imóvelweb pelos alertas por e-mail
 Esses sites bloqueiam robôs. Para eles, o caminho é o alerta oficial que cada site manda por e-mail,
 lido 24 horas por um script na sua conta Google: veja [alertas-email/COMO-INSTALAR.md](alertas-email/COMO-INSTALAR.md).
 

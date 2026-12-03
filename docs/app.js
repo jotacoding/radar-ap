@@ -57,7 +57,7 @@ const icon = (name, extra = '') => `<span data-icon="${name}" ${extra}><svg view
 const hydrateIcons = (root = document) => $$('[data-icon]:empty', root).forEach(el => { el.outerHTML = icon(el.dataset.icon); });
 
 // ------------------------------------------------------------------ estado
-const SOURCE_NAMES = { dfimoveis: 'DF Imóveis', olx: 'OLX', quintoandar: 'QuintoAndar', zap: 'ZAP Imóveis', chavesnamao: 'Chaves na Mão' };
+const SOURCE_NAMES = { dfimoveis: 'DF Imóveis', olx: 'OLX', quintoandar: 'QuintoAndar', zap: 'ZAP Imóveis', chavesnamao: 'Chaves na Mão', vivareal: 'Viva Real', imovelweb: 'Imóvelweb' };
 
 // Datas sempre no horário de Brasília
 const TZ = 'America/Sao_Paulo';
@@ -913,7 +913,7 @@ async function init() {
     DATA = { listings: [], sources: {}, config: { ideal: 2570, limite: 2600 } };
   }
   DATA.config = Object.assign({ ideal: 2570, limite: 2600 }, DATA.config || {});
-  // anúncios que chegaram pelos alertas por e-mail (DF Imóveis, OLX, ZAP, Viva Real)
+  // anúncios que chegaram pelos alertas por e-mail (DF Imóveis, OLX, ZAP, Viva Real, Imóvelweb)
   try {
     const r2 = await fetch(`data/email_listings.json?t=${Date.now()}`);
     if (r2.ok) {
