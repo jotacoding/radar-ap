@@ -71,7 +71,7 @@ function diagnostico() {
     Logger.log('== ' + msg.getFrom() + ' | ' + msg.getSubject());
     extrairAnuncios(msg).slice(0, 8).forEach(a => {
       const v = classificar(a, c);
-      Logger.log([v ? v.tier : 'descartado', a.source, a.rent, a.condo, a.bedrooms, a.area, a.title, a.images.length + ' foto(s)'].join(' | '));
+      Logger.log([v ? v.tier : 'descartado', a.rent, a.condo, a.title, a.address || '(sem endereço)', a.images.length + ' foto(s)'].join(' | '));
     });
   });
 }
@@ -175,6 +175,7 @@ function extrairAnuncios(msg) {
 function limparHtml(s) {
   return s
     .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/^[^<]*?>/, ' ').replace(/<[^>]*$/, ' ') // pedaços de tag cortados nas pontas
     .replace(/<[^>]+>/g, ' ')
     .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#36;/g, '$')
     .replace(/\s+/g, ' ').trim();
@@ -218,19 +219,25 @@ function numero(s) {
 }
 
 function montarAnuncio(site, url, depois, bloco, blocoHtml, recebido) {
-  // preço: primeiro no texto logo depois do link; se não tiver, no bloco inteiro do anúncio
   // Os dados do anúncio vêm depois do link dele; o bloco inteiro (que pode ter sobras do
   // anúncio anterior) só é usado para o aluguel, quando nada aparece depois do link.
   const achar = re => depois.match(re);
-  const condo = achar(/cond(?:om[ií]nio|\.)?\s*:?\s*R\$\s*([\d.,]+)/i);
+  // condomínio: "Condomínio R$ 450", "Cond. R$ 450" ou (Imóvelweb) "R$ 2.000 + 450 condomínio"
+  const condo = achar(/cond(?:om[ií]nio|\.)?\s*:?\s*R\$\s*([\d.,]+)/i) ||
+                achar(/\+\s*(?:R\$\s*)?([\d.,]+)\s*(?:de\s+)?cond/i);
   const iptu = achar(/IPTU\s*:?\s*R\$\s*([\d.,]+)/i);
   // aluguel: o primeiro R$ que não é condomínio nem IPTU
   const tira = s => s.replace(/(cond(?:om[ií]nio|\.)?|IPTU)\s*:?\s*R\$\s*[\d.,]+/gi, ' ');
   const aluguel = tira(depois).match(/R\$\s*([\d.,]+)/) || tira(bloco).match(/R\$\s*([\d.,]+)/);
   const quartos = achar(/(\d+)\s*(?:quartos?|qtos?|dorm)/i);
   const vagas = achar(/(\d+)\s*vagas?/i);
-  const area = achar(/(\d{2,3})\s*m²/i);
-  const texto = bloco;
+  const area = achar(/(\d{2,3})\s*m(?:²|2\b|\s+2\b)/i);
+  // endereço: o trecho antes de ", Brasília" (sem os preços)
+  const semPreco = depois.replace(/R\$\s*[\d.,]+(?:\s*\+\s*(?:R\$\s*)?[\d.,]+\s*(?:de\s+)?condom[ií]nio)?\s*\+?/gi, '|');
+  const end = (semPreco.match(/\|\s*([^|]{3,90}?),\s*(?:Bras[ií]lia|DF)\b/i) || [])[1] || '';
+  const endereco = end.replace(/n[ãa]o especificado/i, '').replace(/\s+/g, ' ').trim();
+  const local = (endereco + ' ' + depois).toLowerCase();
+  const ehAguasClaras = /[áa]guas claras/.test(local);
   // foto: imagens do bloco do anúncio, ignorando logos e ícones
   const imgs = [];
   const imgRe = /<img[^>]+src\s*=\s*["']([^"']+)["'][^>]*>/gi;
@@ -241,23 +248,28 @@ function montarAnuncio(site, url, depois, bloco, blocoHtml, recebido) {
     if (/width\s*=\s*["']?(\d+)/i.test(im[0]) && Number(RegExp.$1) < 80) continue;
     imgs.push(src);
   }
-  // título: do tipo do imóvel até o primeiro preço (R$), no máximo 90 letras
-  const TITULO_RE = /((?:Apartamento|Apto|Kitnet|Studio|Cobertura|Flat)[\s\S]{3,90}?)(?=\s*R\$|$)/i;
-  const titulo = ((depois.match(TITULO_RE) || [])[1] || ('Anúncio no ' + site.nome)).trim();
+  // título montado com o que se sabe: tipo, quartos, área
+  const tipo = (depois.match(/\b(Apartamento|Apto|Kitnet|Kitinete|Studio|Cobertura|Flat|Casa)\b/i) || [])[1];
+  const partes = [(tipo ? tipo.replace(/^apto$/i, 'Apartamento') : 'Imóvel')];
+  if (quartos) partes.push(quartos[1] + (quartos[1] === '1' ? ' quarto' : ' quartos'));
+  if (area) partes.push(area[1] + ' m²');
+  const titulo = partes.join(' · ');
   return {
     source: site.fonte,
     source_name: site.nome,
     id: site.fonte + '-' + site.id,
     url: site.url,
-    title: titulo.trim(),
+    title: titulo,
     rent: aluguel ? numero(aluguel[1]) : null,
     condo: condo ? numero(condo[1]) : null,
     iptu: iptu ? numero(iptu[1]) : null,
     bedrooms: quartos ? Number(quartos[1]) : null,
     parking: vagas ? Number(vagas[1]) : null,
     area: area ? Number(area[1]) : null,
-    neighborhood: /águas claras|aguas claras/i.test(texto) ? 'Águas Claras' : '',
-    address: '',
+    neighborhood: ehAguasClaras ? 'Águas Claras' : (endereco.split(',').pop() || '').trim(),
+    address: endereco,
+    em_aguas_claras: ehAguasClaras,
+    local_conhecido: !!endereco,
     images: imgs.slice(0, 3),
     description: '',
     features: '',
@@ -283,9 +295,12 @@ function brl(v) { return v == null ? '?' : 'R$ ' + Math.round(v).toLocaleString(
 
 function classificar(a, c) {
   const notas = [];
+  // Fora de Águas Claras: descarta. (Alguns e-mails, como os do Imóvelweb, trazem sugestões de outros bairros.)
+  if (!a.em_aguas_claras && a.local_conhecido) return null;
+  if (!a.em_aguas_claras) notas.push('O alerta não mostrou o bairro. Confira se é em Águas Claras.');
   if (!a.rent) {
     // O e-mail não trouxe o preço: avisa mesmo assim, porque o alerta já veio filtrado pelo site.
-    return { tier: 'atencao', total: null, notes: ['O e-mail do alerta não mostrou o preço. Confira no anúncio.'] };
+    return { tier: 'atencao', total: null, notes: ['O e-mail do alerta não mostrou o preço. Confira no anúncio.'].concat(notas) };
   }
   if (a.rent > c.limite) return null;
   if (!a.condo) {
@@ -298,7 +313,7 @@ function classificar(a, c) {
     notas.push('Total ' + brl(total) + ': acima do ideal (' + brl(c.ideal) + '), mas dentro do limite de ' + brl(c.limite) + '.');
     return { tier: 'atencao', total: total, notes: notas };
   }
-  return { tier: 'ok', total: total, notes: notas };
+  return { tier: notas.length ? 'atencao' : 'ok', total: total, notes: notas };
 }
 
 // ------------------------------------------------------------------ memória dos anúncios já vistos
