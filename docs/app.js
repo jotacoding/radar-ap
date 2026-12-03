@@ -116,7 +116,7 @@ function enrich(it) {
   it._text = t;
   it._furnished = /mobiliad/.test(t);
   it._pets = /\bpets?\b|animais|aceita animal/.test(t);
-  it._sqm = it.area ? it.total / it.area : null;
+  it._sqm = it.area && it.total ? it.total / it.area : null;
   it.images = (it.images || []).filter(Boolean);
   return it;
 }
@@ -160,7 +160,7 @@ function applyFilters() {
     // com data primeiro (mais nova no topo); sem data depois, pela chegada no radar
     published: (a, b) => (!!b.published_at - !!a.published_at)
       || (b.published_at || b.first_seen || '').localeCompare(a.published_at || a.first_seen || ''),
-    cheap: (a, b) => a.total - b.total,
+    cheap: (a, b) => (a.total ?? 1e9) - (b.total ?? 1e9),
     sqm: (a, b) => (a._sqm ?? 1e9) - (b._sqm ?? 1e9),
     area: (a, b) => (b.area || 0) - (a.area || 0),
   };
@@ -230,7 +230,8 @@ function mediaHTML(it, { all = false, eager = false } = {}) {
 
 function rulerHTML(it) {
   const { ideal = 2570, limite = 2600 } = DATA.config;
-  const scale = Math.max(limite * 1.06, it.total * 1.02);
+  if (!it.rent) return `<div class="ruler"><div class="ruler-legend"><span class="over">O alerta não trouxe o preço. Confira no anúncio.</span></div></div>`;
+  const scale = Math.max(limite * 1.06, (it.total || it.rent) * 1.02);
   const pct = v => `${Math.max(0, Math.min(100, (v / scale) * 100)).toFixed(2)}%`;
   const condoKnown = it.condo != null && it.condo > 0;
   const condoLabel = it.condo_includes_iptu ? 'cond. + IPTU' : 'condomínio';
@@ -912,6 +913,15 @@ async function init() {
     DATA = { listings: [], sources: {}, config: { ideal: 2570, limite: 2600 } };
   }
   DATA.config = Object.assign({ ideal: 2570, limite: 2600 }, DATA.config || {});
+  // anúncios que chegaram pelos alertas por e-mail (DF Imóveis, OLX, ZAP, Viva Real)
+  try {
+    const r2 = await fetch(`data/email_listings.json?t=${Date.now()}`);
+    if (r2.ok) {
+      const extra = (await r2.json()).listings || [];
+      const have = new Set((DATA.listings || []).map(x => x.id));
+      DATA.listings = (DATA.listings || []).concat(extra.filter(x => !have.has(x.id)));
+    }
+  } catch { /* ainda não há alertas */ }
   DATA.listings = (DATA.listings || []).map(enrich);
   byId = new Map(DATA.listings.map(it => [it.id, it]));
   renderHeader();
