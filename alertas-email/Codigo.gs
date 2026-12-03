@@ -63,6 +63,27 @@ function dispararRadar() {
   if (r.getResponseCode() !== 204) Logger.log('GitHub não acionou o radar (' + r.getResponseCode() + '): ' + r.getContentText().slice(0, 200));
 }
 
+/** Mostra no registro o que o script lê dos alertas (sem salvar nem avisar). */
+function diagnostico() {
+  const c = lerCriterios();
+  GmailApp.search(BUSCA.replace(/ -label:\S+/, '').replace('newer_than:3d', 'newer_than:7d'), 0, 5).forEach(t => {
+    const msg = t.getMessages().pop();
+    Logger.log('== ' + msg.getFrom() + ' | ' + msg.getSubject());
+    extrairAnuncios(msg).slice(0, 8).forEach(a => {
+      const v = classificar(a, c);
+      Logger.log([v ? v.tier : 'descartado', a.source, a.rent, a.condo, a.bedrooms, a.area, a.title, a.images.length + ' foto(s)'].join(' | '));
+    });
+  });
+}
+
+/** Lê de novo os alertas dos últimos 3 dias (por exemplo, depois de colocar o token ou os números). */
+function reprocessar() {
+  PropertiesService.getScriptProperties().deleteProperty('VISTOS');
+  const etiqueta = GmailApp.getUserLabelByName(ETIQUETA);
+  if (etiqueta) GmailApp.search('label:' + ETIQUETA + ' newer_than:3d', 0, 50).forEach(t => t.removeLabel(etiqueta));
+  verificarAlertas();
+}
+
 /** Manda uma mensagem de teste para os números configurados. */
 function testarWhatsApp() {
   enviarWhatsApp('🏠 Teste do leitor de alertas do Radar Águas Claras: funcionando!');
