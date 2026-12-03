@@ -22,14 +22,16 @@ Se puder, escolha a frequência **imediata**/"assim que houver novidade".
 3. Clique na engrenagem **Configurações do projeto** → **Propriedades do script** → **Adicionar propriedade**:
    - `WHATSAPP` → `5561999998888:APIKEY` (com 55 + DDD). Para mais de um número, separe por vírgula:
      `5561999998888:111111,5561988887777:222222`. A apikey vem do CallMeBot.
-   - `GITHUB_TOKEN` → o mesmo tipo de token usado nas Configurações do site
-     (acesso ao repositório `radar-ap`, **Contents: Read and write**).
+   - `GITHUB_TOKEN` → o mesmo token usado nas Configurações do site
+     (acesso ao repositório `radar-ap`, com **Contents**, **Actions** e **Secrets** em **Read and write**).
+     Com ele o script também aciona o radar a cada 15 minutos, porque o agendador do GitHub não está
+     disparando nesta conta.
 4. Volte ao editor, escolha a função **instalar** na lista do topo e clique em **Executar**.
    O Google vai pedir permissão para ler o Gmail e acessar a internet: é o próprio script lendo os seus
    e-mails de alerta. Autorize.
 5. Para testar o WhatsApp, escolha **testarWhatsApp** e clique em **Executar**.
 
-Pronto. A partir daí, cada alerta que chegar vira mensagem no WhatsApp e card no site em até 5 minutos.
+Pronto. A partir daí, cada alerta que chegar vira mensagem no WhatsApp e card no site em até 5 minutos, e o radar do QuintoAndar e do Chaves na Mão roda a cada 15.
 
 ## Se algo não funcionar
 - Em **Execuções** (menu da esquerda) aparece o que o script fez em cada rodada.

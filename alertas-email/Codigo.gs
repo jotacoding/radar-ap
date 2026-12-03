@@ -33,13 +33,33 @@ const SITES = [
 
 // ------------------------------------------------------------------ instalação
 
-/** Rode uma vez: cria a etiqueta e agenda a leitura a cada 5 minutos. */
+/** Rode uma vez: cria a etiqueta, agenda a leitura dos alertas (5 min) e o radar (15 min). */
 function instalar() {
   GmailApp.getUserLabelByName(ETIQUETA) || GmailApp.createLabel(ETIQUETA);
-  ScriptApp.getProjectTriggers().forEach(t => { if (t.getHandlerFunction() === 'verificarAlertas') ScriptApp.deleteTrigger(t); });
+  ScriptApp.getProjectTriggers().forEach(t => {
+    if (['verificarAlertas', 'dispararRadar'].indexOf(t.getHandlerFunction()) >= 0) ScriptApp.deleteTrigger(t);
+  });
   ScriptApp.newTrigger('verificarAlertas').timeBased().everyMinutes(5).create();
+  ScriptApp.newTrigger('dispararRadar').timeBased().everyMinutes(15).create();
   verificarAlertas();
-  Logger.log('Pronto: os alertas serão lidos a cada 5 minutos.');
+  dispararRadar();
+  Logger.log('Pronto: alertas lidos a cada 5 minutos e radar acionado a cada 15.');
+}
+
+/**
+ * Aciona o radar do GitHub (QuintoAndar, Chaves na Mão e os outros) a cada 15 minutos.
+ * O agendador do próprio GitHub atrasa ou nem dispara em repositórios novos; este é o "relógio"
+ * confiável. Precisa que o GITHUB_TOKEN tenha também "Actions: Read and write".
+ */
+function dispararRadar() {
+  const token = PropertiesService.getScriptProperties().getProperty('GITHUB_TOKEN');
+  if (!token) { Logger.log('Sem GITHUB_TOKEN: radar não foi acionado.'); return; }
+  const r = UrlFetchApp.fetch('https://api.github.com/repos/' + REPO + '/actions/workflows/radar.yml/dispatches', {
+    method: 'post', contentType: 'application/json', muteHttpExceptions: true,
+    headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' },
+    payload: JSON.stringify({ ref: 'main', inputs: { teste_whatsapp: 'false' } }),
+  });
+  if (r.getResponseCode() !== 204) Logger.log('GitHub não acionou o radar (' + r.getResponseCode() + '): ' + r.getContentText().slice(0, 200));
 }
 
 /** Manda uma mensagem de teste para os números configurados. */
