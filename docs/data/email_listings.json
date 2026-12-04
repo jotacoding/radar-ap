@@ -1,6 +1,238 @@
 {
  "listings": [
   {
+   "first_seen": "2026-12-04T20:49:49.264Z",
+   "last_seen": "2026-12-04T20:49:49.264Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-3027275638",
+   "url": "https://www.imovelweb.com.br/propriedades/otima-localizacao-em-um-dos-bairros-tradicionais-do-3027275638.html",
+   "title": "Apartamento · 1 quarto · 34 m²",
+   "rent": 1700,
+   "condo": null,
+   "iptu": null,
+   "bedrooms": 1,
+   "parking": null,
+   "area": 34,
+   "neighborhood": "",
+   "address": "",
+   "em_aguas_claras": false,
+   "local_conhecido": false,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/30/27/27/56/38/360x266/6035203364.jpg"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-04T20:48:01.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "atencao",
+   "total": 1700,
+   "notes": [
+    "O alerta não mostrou o bairro. Confira se é em Águas Claras.",
+    "Condomínio não informado no alerta. Confirme o valor antes."
+   ]
+  },
+  {
+   "first_seen": "2026-12-04T20:49:49.264Z",
+   "last_seen": "2026-12-04T20:49:49.264Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-2954592654",
+   "url": "https://www.imovelweb.com.br/propriedades/rua-36-sul-edificio-joy-com-varanda-e-armarios-2954592654.html",
+   "title": "Apartamento · 2 quartos · 50 m²",
+   "rent": 2450,
+   "condo": null,
+   "iptu": null,
+   "bedrooms": 2,
+   "parking": 1,
+   "area": 50,
+   "neighborhood": "",
+   "address": "",
+   "em_aguas_claras": false,
+   "local_conhecido": false,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/29/54/59/26/54/360x266/2164296181.jpg"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-04T20:48:01.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "atencao",
+   "total": 2450,
+   "notes": [
+    "O alerta não mostrou o bairro. Confira se é em Águas Claras.",
+    "Condomínio não informado no alerta. Confirme o valor antes."
+   ]
+  },
+  {
+   "first_seen": "2026-12-04T20:49:49.264Z",
+   "last_seen": "2026-12-04T20:49:49.264Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-3023256996",
+   "url": "https://www.imovelweb.com.br/propriedades/kitnet-nascente-de-30-m-com-vaga-coberta-qmsw-6-3023256996.html",
+   "title": "Apartamento · 30 m²",
+   "rent": 2000,
+   "condo": null,
+   "iptu": null,
+   "bedrooms": null,
+   "parking": 1,
+   "area": 30,
+   "neighborhood": "",
+   "address": "",
+   "em_aguas_claras": false,
+   "local_conhecido": false,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/30/23/25/69/96/360x266/7619539902.jpg"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-04T20:48:01.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "atencao",
+   "total": 2000,
+   "notes": [
+    "O alerta não mostrou o bairro. Confira se é em Águas Claras.",
+    "Condomínio não informado no alerta. Confirme o valor antes."
+   ]
+  },
+  {
+   "first_seen": "2026-12-04T20:49:49.264Z",
+   "last_seen": "2026-12-04T20:49:49.264Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-3047592511",
+   "url": "https://www.imovelweb.com.br/propriedades/412-norte-condominio-fechado-kitinete-lindamente-3047592511.html",
+   "title": "Apartamento · 1 quarto · 30 m²",
+   "rent": 2100,
+   "condo": null,
+   "iptu": null,
+   "bedrooms": 1,
+   "parking": null,
+   "area": 30,
+   "neighborhood": "",
+   "address": "",
+   "em_aguas_claras": false,
+   "local_conhecido": false,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/30/47/59/25/11/360x266/7311428803.jpg"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-04T20:48:01.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "atencao",
+   "total": 2100,
+   "notes": [
+    "O alerta não mostrou o bairro. Confira se é em Águas Claras.",
+    "Condomínio não informado no alerta. Confirme o valor antes."
+   ]
+  },
+  {
+   "first_seen": "2026-12-04T20:49:49.264Z",
+   "last_seen": "2026-12-04T20:49:49.264Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-3003967766",
+   "url": "https://www.imovelweb.com.br/propriedades/apartamento-para-aluguel-na-asa-norte-3003967766.html",
+   "title": "Apartamento · 1 quarto · 30 m²",
+   "rent": 2100,
+   "condo": null,
+   "iptu": null,
+   "bedrooms": 1,
+   "parking": null,
+   "area": 30,
+   "neighborhood": "",
+   "address": "",
+   "em_aguas_claras": false,
+   "local_conhecido": false,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/30/03/96/77/66/360x266/4722180491.jpg"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-04T20:48:01.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "atencao",
+   "total": 2100,
+   "notes": [
+    "O alerta não mostrou o bairro. Confira se é em Águas Claras.",
+    "Condomínio não informado no alerta. Confirme o valor antes."
+   ]
+  },
+  {
+   "first_seen": "2026-12-04T20:49:49.264Z",
+   "last_seen": "2026-12-04T20:49:49.264Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-3019831909",
+   "url": "https://www.imovelweb.com.br/propriedades/apartamento-1-quarto-em-aguas-claras-3019831909.html",
+   "title": "Apartamento · 1 quarto · 40 m²",
+   "rent": 1950,
+   "condo": null,
+   "iptu": null,
+   "bedrooms": 1,
+   "parking": 1,
+   "area": 40,
+   "neighborhood": "",
+   "address": "",
+   "em_aguas_claras": false,
+   "local_conhecido": false,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/30/19/83/19/09/360x266/5598062686.jpg"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-04T20:48:01.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "atencao",
+   "total": 1950,
+   "notes": [
+    "O alerta não mostrou o bairro. Confira se é em Águas Claras.",
+    "Condomínio não informado no alerta. Confirme o valor antes."
+   ]
+  },
+  {
+   "first_seen": "2026-12-04T20:49:49.264Z",
+   "last_seen": "2026-12-04T20:49:49.264Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-2958283727",
+   "url": "https://www.imovelweb.com.br/propriedades/qd-205-paco-linea-reformado-semi-mobiliado-1-2958283727.html",
+   "title": "Apartamento · 1 quarto · 33 m²",
+   "rent": 1900,
+   "condo": null,
+   "iptu": null,
+   "bedrooms": 1,
+   "parking": 1,
+   "area": 33,
+   "neighborhood": "",
+   "address": "",
+   "em_aguas_claras": false,
+   "local_conhecido": false,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/29/58/28/37/27/360x266/7166325621.jpg",
+    "https://delivery.imovelweb.com.br/OCUQVS?id=181977=K0tRBg9SWlRUHkFDEUMSRBAYRUITFRIRFxMTExFFQhVEF0EXF0NDQ0NCQUMRQxJEEAgZCEVWCgkGc1ReUAwOGwdYDEsGVFpVV1JYWgdRA10CDFRVAklaRUNDQAkeSgZQCF4XUkUaTQoODRcGXRRXBh5bCg8dV0AeeHBmYmc2XVwASxcE"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-04T20:48:01.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "atencao",
+   "total": 1900,
+   "notes": [
+    "O alerta não mostrou o bairro. Confira se é em Águas Claras.",
+    "Condomínio não informado no alerta. Confirme o valor antes."
+   ]
+  },
+  {
    "first_seen": "2026-12-04T11:24:46.156Z",
    "last_seen": "2026-12-04T11:24:46.156Z",
    "source": "imovelweb",
@@ -428,5 +660,5 @@
    "notes": []
   }
  ],
- "updated_at": "2026-12-04T11:24:46.156Z"
+ "updated_at": "2026-12-04T20:49:49.264Z"
 }
