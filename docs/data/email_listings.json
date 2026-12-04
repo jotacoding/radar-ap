@@ -1,6 +1,70 @@
 {
  "listings": [
   {
+   "first_seen": "2026-12-04T11:24:46.156Z",
+   "last_seen": "2026-12-04T11:24:46.156Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-3049259336",
+   "url": "https://www.imovelweb.com.br/propriedades/av.-jacaranda-ed.-you-life-style-mobiliado-1-quarto-3049259336.html",
+   "title": "Apartamento · 1 quarto · 35 m²",
+   "rent": 1900,
+   "condo": 378,
+   "iptu": null,
+   "bedrooms": 1,
+   "parking": 1,
+   "area": 35,
+   "neighborhood": "Águas Claras",
+   "address": "Águas Claras, Distrito Federal",
+   "em_aguas_claras": true,
+   "local_conhecido": true,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/30/47/19/97/84/290x230/7289293960.jpg",
+    "https://storage.googleapis.com/leads_statics_resources/mails/templates/cards/caracteristicas/metros.png",
+    "https://storage.googleapis.com/leads_statics_resources/mails/templates/cards/caracteristicas/ambientes.png"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-04T11:21:32.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "ok",
+   "total": 2278,
+   "notes": []
+  },
+  {
+   "first_seen": "2026-12-04T11:24:46.156Z",
+   "last_seen": "2026-12-04T11:24:46.156Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-3052501750",
+   "url": "https://www.imovelweb.com.br/propriedades/ed.-piazza-di-spagna-varanda-01-quarto-armarios-3052501750.html",
+   "title": "Apartamento · 1 quarto · 36 m²",
+   "rent": 1900,
+   "condo": 428,
+   "iptu": null,
+   "bedrooms": 1,
+   "parking": 1,
+   "area": 36,
+   "neighborhood": "Águas Claras",
+   "address": "Rua 3 Norte Aguas Norte, Águas Claras",
+   "em_aguas_claras": true,
+   "local_conhecido": true,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/30/45/16/72/35/290x230/7175967119.jpg",
+    "https://storage.googleapis.com/leads_statics_resources/mails/templates/cards/caracteristicas/metros.png",
+    "https://storage.googleapis.com/leads_statics_resources/mails/templates/cards/caracteristicas/ambientes.png"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-04T11:21:32.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "ok",
+   "total": 2328,
+   "notes": []
+  },
+  {
    "first_seen": "2026-12-04T10:29:46.635Z",
    "last_seen": "2026-12-04T10:29:46.635Z",
    "source": "imovelweb",
@@ -364,5 +428,5 @@
    "notes": []
   }
  ],
- "updated_at": "2026-12-04T10:29:46.635Z"
+ "updated_at": "2026-12-04T11:24:46.156Z"
 }
