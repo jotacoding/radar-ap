@@ -1,6 +1,112 @@
 {
  "listings": [
   {
+   "source": "quintoandar",
+   "id": "quintoandar-892961065",
+   "url": "https://www.quintoandar.com.br/imovel/892961065/alugar",
+   "title": "Apartamento — Quadra 205",
+   "rent": 1591,
+   "condo": 352,
+   "condo_includes_iptu": true,
+   "iptu": null,
+   "total_site": 2011,
+   "area": 35,
+   "bedrooms": 1,
+   "parking": 1,
+   "neighborhood": "Águas Claras · Sul (águas Claras)",
+   "region": "Águas Claras",
+   "address": "Quadra 205",
+   "images": [
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892961065-304.96600847170595DSC3748.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892961065-941.2090242849681DSC3749.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892961065-908.4884842161789DSC3751.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892961065-134.86885042390162DSC3760.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892961065-975.5700755255924DSC3750.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892961065-902.0776468199276DSC3758.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892961065-192.6324916679937DSC3755.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892961065-832.2520707289128DSC3766.jpg"
+   ],
+   "description": "Alugue sem depender de ninguém! São 35m², com 1 banheiro e 1 vaga de garagem, não mobiliado, aceita animais de estimação, e fica próximo ao metrô.",
+   "features": "Acesso sem degraus · Armarios embutidos no quarto · Armarios na cozinha · Armarios nos banheiros · Box · Chuveiro eletrico · Espelho no banheiro · Pode ter animais de estimacao · Tanque · Tomadas novas · Perto de metro ou trem · Salao de festas · Academia · Churrasqueira",
+   "published_at": "2026-12-04T15:50:54.000Z",
+   "tags": [
+    "RENT_ON_TERMINATION",
+    "RENT_ON_TERMINATION_RENTFLOW_ENABLED"
+   ],
+   "published_text": "1 hora",
+   "detailed": true,
+   "checked_at": "2026-12-04T16:05:52+00:00",
+   "tier": "ok",
+   "total": 1943,
+   "notes": [
+    "O QuintoAndar soma condomínio + IPTU (R$ 352). Sem o IPTU, o total real é um pouco menor."
+   ],
+   "first_seen": "2026-12-04T16:04:50+00:00",
+   "last_seen": "2026-12-04T16:04:50+00:00",
+   "source_name": "QuintoAndar",
+   "images_local": [
+    "img/quintoandar-892961065-0.webp",
+    "img/quintoandar-892961065-1.webp",
+    "img/quintoandar-892961065-2.webp",
+    "img/quintoandar-892961065-3.webp",
+    "img/quintoandar-892961065-4.webp",
+    "img/quintoandar-892961065-5.webp"
+   ]
+  },
+  {
+   "source": "quintoandar",
+   "id": "quintoandar-892961065",
+   "url": "https://www.quintoandar.com.br/imovel/892961065/alugar",
+   "title": "Apartamento — Quadra 205",
+   "rent": 1591,
+   "condo": 352,
+   "condo_includes_iptu": true,
+   "iptu": null,
+   "total_site": 2011,
+   "area": 35,
+   "bedrooms": 1,
+   "parking": 1,
+   "neighborhood": "Águas Claras · Sul (águas Claras)",
+   "region": "Águas Claras",
+   "address": "Quadra 205",
+   "images": [
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892961065-304.96600847170595DSC3748.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892961065-941.2090242849681DSC3749.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892961065-908.4884842161789DSC3751.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892961065-134.86885042390162DSC3760.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892961065-975.5700755255924DSC3750.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892961065-902.0776468199276DSC3758.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892961065-192.6324916679937DSC3755.jpg",
+    "https://www.quintoandar.com.br/img/crop/landscape/540x360/original892961065-832.2520707289128DSC3766.jpg"
+   ],
+   "description": "Alugue sem depender de ninguém! São 35m², com 1 banheiro e 1 vaga de garagem, não mobiliado, aceita animais de estimação, e fica próximo ao metrô.",
+   "features": "Acesso sem degraus · Armarios embutidos no quarto · Armarios na cozinha · Armarios nos banheiros · Box · Chuveiro eletrico · Espelho no banheiro · Pode ter animais de estimacao · Tanque · Tomadas novas · Perto de metro ou trem · Salao de festas · Academia · Churrasqueira",
+   "published_at": "2026-12-04T15:50:54.000Z",
+   "tags": [
+    "RENT_ON_TERMINATION",
+    "RENT_ON_TERMINATION_RENTFLOW_ENABLED"
+   ],
+   "published_text": "1 hora",
+   "detailed": true,
+   "checked_at": "2026-12-04T16:05:54+00:00",
+   "tier": "ok",
+   "total": 1943,
+   "notes": [
+    "O QuintoAndar soma condomínio + IPTU (R$ 352). Sem o IPTU, o total real é um pouco menor."
+   ],
+   "first_seen": "2026-12-04T16:04:50+00:00",
+   "last_seen": "2026-12-04T16:04:50+00:00",
+   "source_name": "QuintoAndar",
+   "images_local": [
+    "img/quintoandar-892961065-0.webp",
+    "img/quintoandar-892961065-1.webp",
+    "img/quintoandar-892961065-2.webp",
+    "img/quintoandar-892961065-3.webp",
+    "img/quintoandar-892961065-4.webp",
+    "img/quintoandar-892961065-5.webp"
+   ]
+  },
+  {
    "source": "chavesnamao",
    "id": "chavesnamao-41000986",
    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-df-brasilia-aguas-claras-32m2-RS1890/id-41000986/",
@@ -26,7 +132,7 @@
    "total": 2355,
    "notes": [],
    "first_seen": "2026-12-03T20:19:57+00:00",
-   "last_seen": "2026-12-04T15:49:52+00:00",
+   "last_seen": "2026-12-04T16:04:50+00:00",
    "source_name": "Chaves na Mão",
    "images_local": [
     "img/chavesnamao-41000986-0.webp",
@@ -76,7 +182,7 @@
     "Com IPTU dá R$ 2.799; confira se sem o IPTU fica até R$ 2.600."
    ],
    "first_seen": "2026-12-03T20:03:18+00:00",
-   "last_seen": "2026-12-04T15:49:52+00:00",
+   "last_seen": "2026-12-04T16:04:50+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-895898437-0.webp",
@@ -112,7 +218,7 @@
    "total": 2569,
    "notes": [],
    "first_seen": "2026-12-02T21:01:20+00:00",
-   "last_seen": "2026-12-04T15:49:52+00:00",
+   "last_seen": "2026-12-04T16:04:50+00:00",
    "source_name": "Chaves na Mão",
    "images_local": [
     "img/chavesnamao-42934989-0.webp",
@@ -145,7 +251,7 @@
    "total": 2409,
    "notes": [],
    "first_seen": "2026-12-02T21:01:20+00:00",
-   "last_seen": "2026-12-04T15:49:52+00:00",
+   "last_seen": "2026-12-04T16:04:50+00:00",
    "source_name": "Chaves na Mão",
    "images_local": [
     "img/chavesnamao-43642163-0.webp",
@@ -178,7 +284,7 @@
    "total": 2447,
    "notes": [],
    "first_seen": "2026-12-02T21:01:20+00:00",
-   "last_seen": "2026-12-04T15:49:52+00:00",
+   "last_seen": "2026-12-04T16:04:50+00:00",
    "source_name": "Chaves na Mão",
    "images_local": [
     "img/chavesnamao-47637612-0.webp",
@@ -574,7 +680,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 456). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-04T15:49:52+00:00",
+   "last_seen": "2026-12-04T16:04:50+00:00",
    "source_name": "QuintoAndar",
    "published_text": "13 dias",
    "detailed": true,
@@ -624,7 +730,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 522). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-04T15:49:52+00:00",
+   "last_seen": "2026-12-04T16:04:50+00:00",
    "source_name": "QuintoAndar",
    "published_text": "2 horas",
    "detailed": true,
@@ -675,7 +781,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 548). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-04T15:49:52+00:00",
+   "last_seen": "2026-12-04T16:04:50+00:00",
    "source_name": "QuintoAndar",
    "published_text": "8 dias",
    "detailed": true,
@@ -728,7 +834,7 @@
     "Condomínio não informado no anúncio — confirme o valor antes."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-04T15:49:52+00:00",
+   "last_seen": "2026-12-04T16:04:50+00:00",
    "source_name": "QuintoAndar",
    "published_text": "6 dias",
    "detailed": true,
@@ -780,7 +886,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 456). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-04T15:49:52+00:00",
+   "last_seen": "2026-12-04T16:04:50+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-895777135-0.webp",
@@ -829,7 +935,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 522). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-04T15:49:52+00:00",
+   "last_seen": "2026-12-04T16:04:50+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-892991227-0.webp",
@@ -881,7 +987,7 @@
     "Com IPTU dá R$ 2.776; confira se sem o IPTU fica até R$ 2.600."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-04T15:49:52+00:00",
+   "last_seen": "2026-12-04T16:04:50+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-892944912-0.webp",
@@ -933,7 +1039,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 548). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-04T15:49:52+00:00",
+   "last_seen": "2026-12-04T16:04:50+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-894967476-0.webp",
@@ -986,7 +1092,7 @@
     "Com IPTU dá R$ 2.780; confira se sem o IPTU fica até R$ 2.600."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-04T15:49:52+00:00",
+   "last_seen": "2026-12-04T16:04:50+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-895867409-0.webp",
@@ -1037,7 +1143,7 @@
     "Com IPTU dá R$ 2.638; confira se sem o IPTU fica até R$ 2.600."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-04T15:49:52+00:00",
+   "last_seen": "2026-12-04T16:04:50+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-893262900-0.webp",
@@ -1090,7 +1196,7 @@
     "Condomínio não informado no anúncio — confirme o valor antes."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-04T15:49:52+00:00",
+   "last_seen": "2026-12-04T16:04:50+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-893920388-0.webp",
@@ -1179,15 +1285,17 @@
   "quintoandar-153869028": "2026-12-04T11:20:01+00:00",
   "quintoandar-128961264": "2026-12-04T13:20:17+00:00",
   "quintoandar-154816660": "2026-12-04T13:20:17+00:00",
-  "quintoandar-154816622": "2026-12-04T13:49:56+00:00"
+  "quintoandar-154816622": "2026-12-04T13:49:56+00:00",
+  "quintoandar-892961065": "2026-12-04T16:04:50+00:00",
+  "chavesnamao-49541476": "2026-12-04T16:04:50+00:00"
  },
  "sources": {
   "olx": {
    "name": "OLX",
    "status": "bloqueado",
-   "checked_at": "2026-12-04T15:49:52+00:00",
+   "checked_at": "2026-12-04T16:04:50+00:00",
    "last_ok": "2026-12-02T20:21:37+00:00",
-   "fails": 80,
+   "fails": 81,
    "read": 0,
    "in_area": 0,
    "alerted": true
@@ -1195,19 +1303,19 @@
   "quintoandar": {
    "name": "QuintoAndar",
    "status": "ok",
-   "checked_at": "2026-12-04T15:49:52+00:00",
-   "last_ok": "2026-12-04T15:49:52+00:00",
+   "checked_at": "2026-12-04T16:04:50+00:00",
+   "last_ok": "2026-12-04T16:04:50+00:00",
    "fails": 0,
-   "read": 24,
-   "in_area": 14,
+   "read": 48,
+   "in_area": 29,
    "alerted": false
   },
   "zap": {
    "name": "ZAP Imóveis",
    "status": "bloqueado",
-   "checked_at": "2026-12-04T15:49:52+00:00",
+   "checked_at": "2026-12-04T16:04:50+00:00",
    "last_ok": null,
-   "fails": 79,
+   "fails": 80,
    "read": 0,
    "in_area": 0,
    "alerted": true
@@ -1215,15 +1323,15 @@
   "chavesnamao": {
    "name": "Chaves na Mão",
    "status": "ok",
-   "checked_at": "2026-12-04T15:49:52+00:00",
-   "last_ok": "2026-12-04T15:49:52+00:00",
+   "checked_at": "2026-12-04T16:04:50+00:00",
+   "last_ok": "2026-12-04T16:04:50+00:00",
    "fails": 0,
    "read": 30,
-   "in_area": 9,
+   "in_area": 10,
    "alerted": false
   }
  },
- "updated_at": "2026-12-04T15:49:52+00:00",
+ "updated_at": "2026-12-04T16:04:50+00:00",
  "seeded": true,
  "config": {
   "ideal": 2570,
