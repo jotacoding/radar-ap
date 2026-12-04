@@ -1,6 +1,237 @@
 {
  "listings": [
   {
+   "first_seen": "2026-12-04T10:29:46.635Z",
+   "last_seen": "2026-12-04T10:29:46.635Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-3047199784",
+   "url": "https://www.imovelweb.com.br/propriedades/apartamento-1-quarto-mobiliado-rua-manaca-3047199784.html",
+   "title": "Apartamento · 1 quarto · 31 m²",
+   "rent": 2300,
+   "condo": null,
+   "iptu": null,
+   "bedrooms": 1,
+   "parking": 1,
+   "area": 31,
+   "neighborhood": "",
+   "address": "",
+   "em_aguas_claras": false,
+   "local_conhecido": false,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/30/47/19/97/84/360x266/7289293960.jpg"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-04T10:26:17.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "atencao",
+   "total": 2300,
+   "notes": [
+    "O alerta não mostrou o bairro. Confira se é em Águas Claras.",
+    "Condomínio não informado no alerta. Confirme o valor antes."
+   ]
+  },
+  {
+   "first_seen": "2026-12-04T10:29:46.635Z",
+   "last_seen": "2026-12-04T10:29:46.635Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-3046506653",
+   "url": "https://www.imovelweb.com.br/propriedades/crs-503-bl.-b-ap.-107-c-silvania-61-99557-9631-3046506653.html",
+   "title": "Apartamento · 1 quarto · 40 m²",
+   "rent": 2100,
+   "condo": null,
+   "iptu": null,
+   "bedrooms": 1,
+   "parking": null,
+   "area": 40,
+   "neighborhood": "",
+   "address": "",
+   "em_aguas_claras": false,
+   "local_conhecido": false,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/30/46/50/66/53/360x266/7250759060.jpg"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-04T10:26:17.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "atencao",
+   "total": 2100,
+   "notes": [
+    "O alerta não mostrou o bairro. Confira se é em Águas Claras.",
+    "Condomínio não informado no alerta. Confirme o valor antes."
+   ]
+  },
+  {
+   "first_seen": "2026-12-04T10:29:46.635Z",
+   "last_seen": "2026-12-04T10:29:46.635Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-3047961767",
+   "url": "https://www.imovelweb.com.br/propriedades/kitnet-reformada-no-meio-da-asa-norte-seja-o-3047961767.html",
+   "title": "Apartamento · 1 quarto · 42 m²",
+   "rent": 2015,
+   "condo": null,
+   "iptu": null,
+   "bedrooms": 1,
+   "parking": null,
+   "area": 42,
+   "neighborhood": "",
+   "address": "",
+   "em_aguas_claras": false,
+   "local_conhecido": false,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/30/47/96/17/67/360x266/7333204791.jpg"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-04T10:26:17.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "atencao",
+   "total": 2015,
+   "notes": [
+    "O alerta não mostrou o bairro. Confira se é em Águas Claras.",
+    "Condomínio não informado no alerta. Confirme o valor antes."
+   ]
+  },
+  {
+   "first_seen": "2026-12-04T10:29:46.635Z",
+   "last_seen": "2026-12-04T10:29:46.635Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-3025186780",
+   "url": "https://www.imovelweb.com.br/propriedades/apartamento-1-quarto-andar-alto-nascente-aguas-3025186780.html",
+   "title": "Apartamento · 1 quarto · 34 m²",
+   "rent": 2500,
+   "condo": null,
+   "iptu": null,
+   "bedrooms": 1,
+   "parking": 1,
+   "area": 34,
+   "neighborhood": "",
+   "address": "",
+   "em_aguas_claras": false,
+   "local_conhecido": false,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/30/25/18/67/80/360x266/7585925991.jpg"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-04T10:26:17.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "atencao",
+   "total": 2500,
+   "notes": [
+    "O alerta não mostrou o bairro. Confira se é em Águas Claras.",
+    "Condomínio não informado no alerta. Confirme o valor antes."
+   ]
+  },
+  {
+   "first_seen": "2026-12-04T10:29:46.635Z",
+   "last_seen": "2026-12-04T10:29:46.635Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-3051654767",
+   "url": "https://www.imovelweb.com.br/propriedades/apartamento-para-aluguel-aguas-claras-1-quarto-33-3051654767.html",
+   "title": "Apartamento · 1 quarto · 33 m²",
+   "rent": 2210,
+   "condo": null,
+   "iptu": 67,
+   "bedrooms": 1,
+   "parking": 1,
+   "area": 33,
+   "neighborhood": "",
+   "address": "",
+   "em_aguas_claras": false,
+   "local_conhecido": false,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/30/51/65/47/67/360x266/7560986637.jpg"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-04T10:26:17.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "atencao",
+   "total": 2210,
+   "notes": [
+    "O alerta não mostrou o bairro. Confira se é em Águas Claras.",
+    "Condomínio não informado no alerta. Confirme o valor antes."
+   ]
+  },
+  {
+   "first_seen": "2026-12-04T10:29:46.635Z",
+   "last_seen": "2026-12-04T10:29:46.635Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-3042073053",
+   "url": "https://www.imovelweb.com.br/propriedades/-imob-bem-localizado-moderno-e-aconchegante:-conheca-3042073053.html",
+   "title": "Apartamento · 1 quarto · 38 m²",
+   "rent": 2200,
+   "condo": null,
+   "iptu": null,
+   "bedrooms": 1,
+   "parking": 1,
+   "area": 38,
+   "neighborhood": "",
+   "address": "",
+   "em_aguas_claras": false,
+   "local_conhecido": false,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/30/42/07/30/53/360x266/7040981387.jpg"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-04T10:26:17.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "atencao",
+   "total": 2200,
+   "notes": [
+    "O alerta não mostrou o bairro. Confira se é em Águas Claras.",
+    "Condomínio não informado no alerta. Confirme o valor antes."
+   ]
+  },
+  {
+   "first_seen": "2026-12-04T10:29:46.635Z",
+   "last_seen": "2026-12-04T10:29:46.635Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-3046329756",
+   "url": "https://www.imovelweb.com.br/propriedades/rua-07-norte-ed.-max-home-e-mall-andar-alto-1-3046329756.html",
+   "title": "Apartamento · 1 quarto · 46 m²",
+   "rent": 2300,
+   "condo": null,
+   "iptu": null,
+   "bedrooms": 1,
+   "parking": 1,
+   "area": 46,
+   "neighborhood": "",
+   "address": "",
+   "em_aguas_claras": false,
+   "local_conhecido": false,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/30/46/32/97/56/360x266/7243340589.jpg"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-04T10:26:17.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "atencao",
+   "total": 2300,
+   "notes": [
+    "O alerta não mostrou o bairro. Confira se é em Águas Claras.",
+    "Condomínio não informado no alerta. Confirme o valor antes."
+   ]
+  },
+  {
    "first_seen": "2026-12-03T20:01:49.153Z",
    "last_seen": "2026-12-03T20:02:35.357Z",
    "source": "imovelweb",
@@ -133,5 +364,5 @@
    "notes": []
   }
  ],
- "updated_at": "2026-12-03T20:02:35.357Z"
+ "updated_at": "2026-12-04T10:29:46.635Z"
 }
