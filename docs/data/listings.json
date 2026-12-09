@@ -1,6 +1,37 @@
 {
  "listings": [
   {
+   "source": "chavesnamao",
+   "id": "chavesnamao-49064265",
+   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-com-garagem-df-brasilia-norte-aguas-claras-35m2-RS1850/id-49064265/",
+   "title": "Apartamento 1 quarto para Locação Norte (Águas Claras), Brasília",
+   "rent": 1850,
+   "condo": 371,
+   "iptu": null,
+   "area": 35,
+   "bedrooms": 1,
+   "parking": 1,
+   "neighborhood": "Norte (Águas Claras), Brasília",
+   "address": "Rua 24",
+   "images": [
+    "https://www.chavesnamao.com.br/imn/0400x0262/N/75/imoveis/1408904/49064265/df-brasilia-norte-aguas-claras-rua-24-apartamento-para-alugar-1-quarto-6aff8bd2-1.jpg"
+   ],
+   "description": "Alugar Apartamento na Rua 24, Norte (Águas Claras) em Brasília por R$ 1.850 com 1 quarto, 1 garagem e com 35m². Falar com VISÃO IMÓVEIS, ref: AP1539L-VIR.",
+   "features": "",
+   "published_at": "2026-11-19T23:52:50.000Z",
+   "detailed": true,
+   "checked_at": "2026-12-09T14:51:22+00:00",
+   "tier": "ok",
+   "total": 2221,
+   "notes": [],
+   "first_seen": "2026-12-09T14:49:54+00:00",
+   "last_seen": "2026-12-09T14:49:54+00:00",
+   "source_name": "Chaves na Mão",
+   "images_local": [
+    "img/chavesnamao-49064265-0.webp"
+   ]
+  },
+  {
    "source": "quintoandar",
    "id": "quintoandar-895520454",
    "url": "https://www.quintoandar.com.br/imovel/895520454/alugar",
@@ -41,7 +72,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 449). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-08T11:20:07+00:00",
-   "last_seen": "2026-12-09T14:34:49+00:00",
+   "last_seen": "2026-12-09T14:49:54+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-895520454-0.webp",
@@ -93,7 +124,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 449). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-08T11:20:07+00:00",
-   "last_seen": "2026-12-09T14:34:49+00:00",
+   "last_seen": "2026-12-09T14:49:54+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-895520454-0.webp",
@@ -210,7 +241,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 47). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-05T18:50:12+00:00",
-   "last_seen": "2026-12-09T14:34:49+00:00",
+   "last_seen": "2026-12-09T14:49:54+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-893260959-0.webp",
@@ -263,7 +294,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 47). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-05T18:50:12+00:00",
-   "last_seen": "2026-12-09T14:34:49+00:00",
+   "last_seen": "2026-12-09T14:49:54+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-893260959-0.webp",
@@ -679,7 +710,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 394). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-04T17:49:51+00:00",
-   "last_seen": "2026-12-09T14:34:49+00:00",
+   "last_seen": "2026-12-09T14:49:54+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-892935203-0.webp",
@@ -822,7 +853,7 @@
    "total": 2355,
    "notes": [],
    "first_seen": "2026-12-03T20:19:57+00:00",
-   "last_seen": "2026-12-09T14:34:49+00:00",
+   "last_seen": "2026-12-09T14:49:54+00:00",
    "source_name": "Chaves na Mão",
    "images_local": [
     "img/chavesnamao-41000986-0.webp",
@@ -941,7 +972,7 @@
    "total": 2409,
    "notes": [],
    "first_seen": "2026-12-02T21:01:20+00:00",
-   "last_seen": "2026-12-09T14:34:49+00:00",
+   "last_seen": "2026-12-09T14:49:54+00:00",
    "source_name": "Chaves na Mão",
    "images_local": [
     "img/chavesnamao-43642163-0.webp",
@@ -974,7 +1005,7 @@
    "total": 2447,
    "notes": [],
    "first_seen": "2026-12-02T21:01:20+00:00",
-   "last_seen": "2026-12-09T14:34:49+00:00",
+   "last_seen": "2026-12-09T14:49:54+00:00",
    "source_name": "Chaves na Mão",
    "images_local": [
     "img/chavesnamao-47637612-0.webp",
@@ -1370,7 +1401,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 456). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-09T14:34:49+00:00",
+   "last_seen": "2026-12-09T14:49:54+00:00",
    "source_name": "QuintoAndar",
    "published_text": "13 dias",
    "detailed": true,
@@ -1420,7 +1451,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 522). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-09T14:34:49+00:00",
+   "last_seen": "2026-12-09T14:49:54+00:00",
    "source_name": "QuintoAndar",
    "published_text": "2 horas",
    "detailed": true,
@@ -1471,7 +1502,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 548). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-09T14:34:49+00:00",
+   "last_seen": "2026-12-09T14:49:54+00:00",
    "source_name": "QuintoAndar",
    "published_text": "8 dias",
    "detailed": true,
@@ -1524,7 +1555,7 @@
     "Condomínio não informado no anúncio — confirme o valor antes."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-09T14:34:49+00:00",
+   "last_seen": "2026-12-09T14:49:54+00:00",
    "source_name": "QuintoAndar",
    "published_text": "6 dias",
    "detailed": true,
@@ -1576,7 +1607,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 456). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-09T14:34:49+00:00",
+   "last_seen": "2026-12-09T14:49:54+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-895777135-0.webp",
@@ -1625,7 +1656,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 522). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-09T14:34:49+00:00",
+   "last_seen": "2026-12-09T14:49:54+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-892991227-0.webp",
@@ -1677,7 +1708,7 @@
     "Com IPTU dá R$ 2.776; confira se sem o IPTU fica até R$ 2.600."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-09T14:34:49+00:00",
+   "last_seen": "2026-12-09T14:49:54+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-892944912-0.webp",
@@ -1729,7 +1760,7 @@
     "O QuintoAndar soma condomínio + IPTU (R$ 548). Sem o IPTU, o total real é um pouco menor."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-09T14:34:49+00:00",
+   "last_seen": "2026-12-09T14:49:54+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-894967476-0.webp",
@@ -1782,7 +1813,7 @@
     "Com IPTU dá R$ 2.780; confira se sem o IPTU fica até R$ 2.600."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-09T14:34:49+00:00",
+   "last_seen": "2026-12-09T14:49:54+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-895867409-0.webp",
@@ -1886,7 +1917,7 @@
     "Condomínio não informado no anúncio — confirme o valor antes."
    ],
    "first_seen": "2026-12-02T20:21:37+00:00",
-   "last_seen": "2026-12-09T14:34:49+00:00",
+   "last_seen": "2026-12-09T14:49:54+00:00",
    "source_name": "QuintoAndar",
    "images_local": [
     "img/quintoandar-893920388-0.webp",
@@ -2005,15 +2036,17 @@
   "quintoandar-895520454": "2026-12-08T11:20:07+00:00",
   "quintoandar-895674300": "2026-12-09T03:20:30+00:00",
   "quintoandar-154877857": "2026-12-09T10:49:50+00:00",
-  "quintoandar-155008229": "2026-12-09T14:20:01+00:00"
+  "quintoandar-155008229": "2026-12-09T14:20:01+00:00",
+  "chavesnamao-47730500": "2026-12-09T14:49:54+00:00",
+  "chavesnamao-49064265": "2026-12-09T14:49:54+00:00"
  },
  "sources": {
   "olx": {
    "name": "OLX",
    "status": "bloqueado",
-   "checked_at": "2026-12-09T14:34:49+00:00",
+   "checked_at": "2026-12-09T14:49:54+00:00",
    "last_ok": "2026-12-02T20:21:37+00:00",
-   "fails": 560,
+   "fails": 561,
    "read": 0,
    "in_area": 0,
    "alerted": true
@@ -2021,8 +2054,8 @@
   "quintoandar": {
    "name": "QuintoAndar",
    "status": "ok",
-   "checked_at": "2026-12-09T14:34:49+00:00",
-   "last_ok": "2026-12-09T14:34:49+00:00",
+   "checked_at": "2026-12-09T14:49:54+00:00",
+   "last_ok": "2026-12-09T14:49:54+00:00",
    "fails": 0,
    "read": 48,
    "in_area": 33,
@@ -2031,9 +2064,9 @@
   "zap": {
    "name": "ZAP Imóveis",
    "status": "bloqueado",
-   "checked_at": "2026-12-09T14:34:49+00:00",
+   "checked_at": "2026-12-09T14:49:54+00:00",
    "last_ok": null,
-   "fails": 559,
+   "fails": 560,
    "read": 0,
    "in_area": 0,
    "alerted": true
@@ -2041,15 +2074,15 @@
   "chavesnamao": {
    "name": "Chaves na Mão",
    "status": "ok",
-   "checked_at": "2026-12-09T14:34:49+00:00",
-   "last_ok": "2026-12-09T14:34:49+00:00",
+   "checked_at": "2026-12-09T14:49:54+00:00",
+   "last_ok": "2026-12-09T14:49:54+00:00",
    "fails": 0,
    "read": 30,
-   "in_area": 11,
+   "in_area": 13,
    "alerted": false
   }
  },
- "updated_at": "2026-12-09T14:34:49+00:00",
+ "updated_at": "2026-12-09T14:49:54+00:00",
  "seeded": true,
  "config": {
   "ideal": 2570,
