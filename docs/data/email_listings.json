@@ -1,6 +1,139 @@
 {
  "listings": [
   {
+   "first_seen": "2026-12-23T11:44:41.533Z",
+   "last_seen": "2026-12-23T11:44:41.533Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-3005151826",
+   "url": "https://www.imovelweb.com.br/propriedades/apartamento-para-aluguel-aguas-claras-1-quarto-28-3005151826.html",
+   "title": "Apartamento · 1 quarto · 28 m²",
+   "rent": 1850,
+   "condo": null,
+   "iptu": null,
+   "bedrooms": 1,
+   "parking": 1,
+   "area": 28,
+   "neighborhood": "",
+   "address": "",
+   "em_aguas_claras": false,
+   "local_conhecido": false,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/30/05/15/18/26/360x266/7419609677.jpg"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-23T11:42:23.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "atencao",
+   "total": 1850,
+   "notes": [
+    "O alerta não mostrou o bairro. Confira se é em Águas Claras.",
+    "Condomínio não informado no alerta. Confirme o valor antes."
+   ]
+  },
+  {
+   "first_seen": "2026-12-23T11:44:41.533Z",
+   "last_seen": "2026-12-23T11:44:41.533Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-3054174832",
+   "url": "https://www.imovelweb.com.br/propriedades/aluguel-1-quarto-mobiliado-df-plaza-aguas-3054174832.html",
+   "title": "Apartamento · 1 quarto · 72 m²",
+   "rent": 2000,
+   "condo": null,
+   "iptu": null,
+   "bedrooms": 1,
+   "parking": 1,
+   "area": 72,
+   "neighborhood": "",
+   "address": "",
+   "em_aguas_claras": false,
+   "local_conhecido": false,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/30/54/17/48/32/360x266/7709460268.jpg"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-23T11:42:23.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "atencao",
+   "total": 2000,
+   "notes": [
+    "O alerta não mostrou o bairro. Confira se é em Águas Claras.",
+    "Condomínio não informado no alerta. Confirme o valor antes."
+   ]
+  },
+  {
+   "first_seen": "2026-12-23T11:44:41.533Z",
+   "last_seen": "2026-12-23T11:44:41.533Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-3054170525",
+   "url": "https://www.imovelweb.com.br/propriedades/apartamento-para-aluguel-em-aguas-claras-norte-3054170525.html",
+   "title": "Apartamento · 1 quarto · 28 m²",
+   "rent": 1500,
+   "condo": null,
+   "iptu": null,
+   "bedrooms": 1,
+   "parking": 1,
+   "area": 28,
+   "neighborhood": "",
+   "address": "",
+   "em_aguas_claras": false,
+   "local_conhecido": false,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/30/54/17/05/25/360x266/7709075585.jpg"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-23T11:42:23.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "atencao",
+   "total": 1500,
+   "notes": [
+    "O alerta não mostrou o bairro. Confira se é em Águas Claras.",
+    "Condomínio não informado no alerta. Confirme o valor antes."
+   ]
+  },
+  {
+   "first_seen": "2026-12-23T11:44:41.533Z",
+   "last_seen": "2026-12-23T11:44:41.533Z",
+   "source": "imovelweb",
+   "source_name": "Imóvelweb",
+   "id": "imovelweb-3052913423",
+   "url": "https://www.imovelweb.com.br/propriedades/soffisticato-aguas-claras-apto-nascente-c-lazer-3052913423.html",
+   "title": "Apartamento · 1 quarto · 37 m²",
+   "rent": 2000,
+   "condo": null,
+   "iptu": null,
+   "bedrooms": 1,
+   "parking": 1,
+   "area": 37,
+   "neighborhood": "",
+   "address": "",
+   "em_aguas_claras": false,
+   "local_conhecido": false,
+   "images": [
+    "https://imgbr.imovelwebcdn.com/avisos/2/30/52/91/34/23/360x266/7628103692.jpg",
+    "https://delivery.imovelweb.com.br/OCUQVS?id=181977=K0tRBg9SWlRUHkFDEUMSRBAYRUITFRIRFxMTExFFQhVEF0EXF0NDQ0NCQUMRQxJEEAgZCEVWCgkGc1ReUAwOGwdYDEsGVFpUWlRUUgZUBFUHDl1QAklaRUNDQAkeSgZQCF4XUkUaTQoODRcGXRRXBh5bCg8dV0AeeHBmYmc2XVwASxcE"
+   ],
+   "description": "",
+   "features": "",
+   "published_at": "2026-12-23T11:42:23.000Z",
+   "published_approx": true,
+   "via": "alerta",
+   "tier": "atencao",
+   "total": 2000,
+   "notes": [
+    "O alerta não mostrou o bairro. Confira se é em Águas Claras.",
+    "Condomínio não informado no alerta. Confirme o valor antes."
+   ]
+  },
+  {
    "first_seen": "2026-12-04T20:49:49.264Z",
    "last_seen": "2026-12-04T20:49:49.264Z",
    "source": "imovelweb",
@@ -660,5 +793,5 @@
    "notes": []
   }
  ],
- "updated_at": "2026-12-04T20:49:49.264Z"
+ "updated_at": "2026-12-23T11:44:41.533Z"
 }
